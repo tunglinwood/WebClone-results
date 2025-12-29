@@ -1,0 +1,43 @@
+Downloading main HTML from: https://www.starbucks.com
+Extracting HTML from -->  https://www.starbucks.com
+Css found --> /_next/static/css/a238819714180add.css
+Extracting -->  https://www.starbucks.com/_next/static/css/a238819714180add.css
+Css found --> /_next/static/css/2106d8714ee3f9ec.css
+Extracting -->  https://www.starbucks.com/_next/static/css/2106d8714ee3f9ec.css
+Css found --> /_next/static/css/0e845821f88d49e2.css
+Extracting -->  https://www.starbucks.com/_next/static/css/0e845821f88d49e2.css
+Js found --> https://cdn.optimizely.com/js/13849340212.js
+Extracting -->  https://cdn.optimizely.com/js/13849340212.js
+warning: failed to extract https://cdn.optimizely.com/js/13849340212.js: failed to GET https://cdn.optimizely.com/js/13849340212.js: Get "https://cdn.optimizely.com/js/13849340212.js": remote error: tls: handshake failure
+Js found --> /_next/static/chunks/polyfills-42372ed130431b0a.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/polyfills-42372ed130431b0a.js
+Js found --> /_next/static/chunks/webpack-a339f4a57035852b.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/webpack-a339f4a57035852b.js
+Js found --> /_next/static/chunks/framework-4c8e7e593a0ef696.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/framework-4c8e7e593a0ef696.js
+Js found --> /_next/static/chunks/main-b5e0d2f10933d8fd.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/main-b5e0d2f10933d8fd.js
+Js found --> /_next/static/chunks/pages/_app-7886fb00c501f60f.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/pages/_app-7886fb00c501f60f.js
+Js found --> /_next/static/chunks/697-2cdc50b75818ed62.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/697-2cdc50b75818ed62.js
+Js found --> /_next/static/chunks/896-8249f163277578c1.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/896-8249f163277578c1.js
+Js found --> /_next/static/chunks/pages/%5B%5B...page%5D%5D-2c154c0fbadc6237.js
+Extracting -->  https://www.starbucks.com/_next/static/chunks/pages/%5B%5B...page%5D%5D-2c154c0fbadc6237.js
+Js found --> /_next/static/QveSVllN7n6CVBkV4Bz_g/_buildManifest.js
+Extracting -->  https://www.starbucks.com/_next/static/QveSVllN7n6CVBkV4Bz_g/_buildManifest.js
+Js found --> /_next/static/QveSVllN7n6CVBkV4Bz_g/_ssgManifest.js
+Extracting -->  https://www.starbucks.com/_next/static/QveSVllN7n6CVBkV4Bz_g/_ssgManifest.js
+Js found --> //consent.trustarc.com/notice?domain=app.starbucks.com&gtm=1&ostype=mobile&pcookie&oc=1&c=teconsent&text=true&js=nj&noticeType=bb&pn=1&country=us&language=en_us
+Extracting -->  https://consent.trustarc.com/notice?domain=app.starbucks.com&gtm=1&ostype=mobile&pcookie&oc=1&c=teconsent&text=true&js=nj&noticeType=bb&pn=1&country=us&language=en_us
+Img found --> https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-104933.jpg
+Extracting -->  https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-104933.jpg
+Img found --> https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-103839.jpg
+Extracting -->  https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-103839.jpg
+Img found --> https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-103236.jpg
+Extracting -->  https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-103236.jpg
+Img found --> https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-103392.jpg
+Extracting -->  https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-103392.jpg
+Img found --> https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-104895.jpg
+Extracting -->  https://content-prod-live.cert.starbucks.com/binary/v2/asset/137-104895.jpg

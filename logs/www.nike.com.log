@@ -1,0 +1,150 @@
+Downloading main HTML from: https://www.nike.com
+Extracting HTML from -->  https://www.nike.com
+Css found --> //www.nike.com/assets/ncss/glyphs/2.6/css/glyphs.min.css
+Extracting -->  https://www.nike.com/assets/ncss/glyphs/2.6/css/glyphs.min.css
+Css found --> //www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.ja-jp.min.css
+Extracting -->  https://www.nike.com/static/ncss/5.0/dotcom/desktop/css/ncss.ja-jp.min.css
+Css found --> https://static-assets.nike.com/video-player/2.1.2/nike-one-video-player.min.css
+Extracting -->  https://static-assets.nike.com/video-player/2.1.2/nike-one-video-player.min.css
+Css found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/b9ed4a7f1377ade3.css
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/b9ed4a7f1377ade3.css
+Css found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/da34564a9ac5fe15.css
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/da34564a9ac5fe15.css
+Js found --> https://www.nike.com/static/privacy-core/public/privacy-core.js
+Extracting -->  https://www.nike.com/static/privacy-core/public/privacy-core.js
+Js found --> https://www.nike.com/static/analytics-client/public/analytics-client.min.js
+Extracting -->  https://www.nike.com/static/analytics-client/public/analytics-client.min.js
+Js found --> https://www.nike.com/static/uxf/web-shell-client/v1/bundle.umd.js
+Extracting -->  https://www.nike.com/static/uxf/web-shell-client/v1/bundle.umd.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/lcp-image-loader.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/lcp-image-loader.js
+Js found --> https://www.nike.com/assets/vendor/adobe-alloy/2.32.1/alloy.js
+Extracting -->  https://www.nike.com/assets/vendor/adobe-alloy/2.32.1/alloy.js
+Js found --> https://www.nike.com/static/experience/experimentation-eng/bellotti/playmaker/bundle.js
+Extracting -->  https://www.nike.com/static/experience/experimentation-eng/bellotti/playmaker/bundle.js
+Js found --> https://www.nike.com/static/experience/experimentation-eng/optimization-client/bundle.js
+Extracting -->  https://www.nike.com/static/experience/experimentation-eng/optimization-client/bundle.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/479.1bb30a5b87b4f032.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/479.1bb30a5b87b4f032.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/504.7718eca1ecc58e9d.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/504.7718eca1ecc58e9d.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/webpack-13e011870a410566.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/webpack-13e011870a410566.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/main-bb0fb08cc5703d73.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/main-bb0fb08cc5703d73.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/framework-f5bac9606c6cb942.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/framework-f5bac9606c6cb942.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/pages/_app-cd1c9bc030fe5b93.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/pages/_app-cd1c9bc030fe5b93.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/200-da4aa759607bc159.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/200-da4aa759607bc159.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/pages/%5B%5B...page%5D%5D-546a91708fa5921f.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/chunks/pages/%5B%5B...page%5D%5D-546a91708fa5921f.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/oV8dRK-g0V0mX-E1GTqMj/_buildManifest.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/oV8dRK-g0V0mX-E1GTqMj/_buildManifest.js
+Js found --> /assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/oV8dRK-g0V0mX-E1GTqMj/_ssgManifest.js
+Extracting -->  https://www.nike.com/assets/experience/ciclp/landing-pages-next/static/branch/production-2025-12-08--22-00-40/1-0c20b24c73a/_next/static/oV8dRK-g0V0mX-E1GTqMj/_ssgManifest.js
+Js found --> https://www.nike.com/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js
+Extracting -->  https://www.nike.com/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/p.js
+Js found --> https://www.nike.com/assets/vendor/react/17.0.2/react.production.min.js
+Extracting -->  https://www.nike.com/assets/vendor/react/17.0.2/react.production.min.js
+Js found --> https://www.nike.com/assets/vendor/react-dom/17.0.2/react-dom.production.min.js
+Extracting -->  https://www.nike.com/assets/vendor/react-dom/17.0.2/react-dom.production.min.js
+Js found --> https://www.nike.com/assets/vendor/@emotion/core/10.0.27/core.umd.min.js
+Extracting -->  https://www.nike.com/assets/vendor/@emotion/core/10.0.27/core.umd.min.js
+Js found --> https://www.nike.com/assets/vendor/@emotion/styled/10.0.27/styled.umd.min.js
+Extracting -->  https://www.nike.com/assets/vendor/@emotion/styled/10.0.27/styled.umd.min.js
+Js found --> https://www.nike.com/assets/vendor/@emotion/styled-base/10.0.27/styled-base.umd.min.js
+Extracting -->  https://www.nike.com/assets/vendor/@emotion/styled-base/10.0.27/styled-base.umd.min.js
+Js found --> https://static-assets.nike.com/video-player/2.1.2/nike-one-video-player.min.js
+Extracting -->  https://static-assets.nike.com/video-player/2.1.2/nike-one-video-player.min.js
+Js found --> https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/header.clientBundle.a3a6f7fc56a3928ad027.js
+Extracting -->  https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/header.clientBundle.a3a6f7fc56a3928ad027.js
+Js found --> https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/commons.clientBundle.a3a6f7fc56a3928ad027.js
+Extracting -->  https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/commons.clientBundle.a3a6f7fc56a3928ad027.js
+Js found --> https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/footer.clientBundle.a3a6f7fc56a3928ad027.js
+Extracting -->  https://www.nike.com/static/uxf/dotcom-nav-v3/packages/header-footer-renderer/public/footer.clientBundle.a3a6f7fc56a3928ad027.js
+Js found --> https://www.nike.com/assets/measure/data-capture/mc.js
+Extracting -->  https://www.nike.com/assets/measure/data-capture/mc.js
+Js found --> https://www.nike.com/assets/measure/data-capture/mc.js
+Extracting -->  https://www.nike.com/assets/measure/data-capture/mc.js
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/
+Img found --> 
+Extracting -->  https://www.nike.com/jp/

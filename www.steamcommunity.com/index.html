@@ -1,0 +1,645 @@
+<!DOCTYPE html><html class=" responsive DesktopUI" lang="en"><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+			<meta name="viewport" content="width=device-width,initial-scale=1"/>
+		<meta name="theme-color" content="#171a21"/>
+		<title>Steam Community</title>
+	<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/>
+
+	
+	
+	<link href="css/motiva_sans.css?v=-yZgCk0Nu7kH&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/buttons.css?v=0Ihq-pAoptBq&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/shared_global.css?v=uKH1RcGNHaGr&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/globalv2.css?v=9RV1KkrS040q&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/motiva_sans.css?v=-yZgCk0Nu7kH&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/apphub.css?v=gxUybzFqFf45&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/modalContent.css?v=WXAusLHclDIt&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/apphubs.css?v=-vER1mZMmPQ5&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/apphub_home.css?v=ShiugMht2pMs&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/communityhome.css?v=ruEzP2j_pp6E&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/apphub_broadcast.css?v=AnB0FDT_x7TZ&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/main.css?v=MeBANSrejeFc&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/shared_responsive.css?v=KWbVpwRCHuVv&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/apphub_images.css?v=MycZFO0quD1j&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<link href="css/header.css?v=EM4kCu67DNda&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<script type="text/javascript">
+	var __PrototypePreserve=[];
+	__PrototypePreserve[0] = Array.from;
+	__PrototypePreserve[1] = Array.prototype.filter;
+	__PrototypePreserve[2] = Array.prototype.flatMap;
+	__PrototypePreserve[3] = Array.prototype.find;
+	__PrototypePreserve[4] = Array.prototype.some;
+	__PrototypePreserve[5] = Function.prototype.bind;
+	__PrototypePreserve[6] = HTMLElement.prototype.scrollTo;
+</script>
+<script type="text/javascript" src="js/prototype-1.7.js?v=npJElBnrEO6W&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript">
+	Array.from = __PrototypePreserve[0] || Array.from;
+	Array.prototype.filter = __PrototypePreserve[1] || Array.prototype.filter;
+	Array.prototype.flatMap = __PrototypePreserve[2] || Array.prototype.flatMap;
+	Array.prototype.find = __PrototypePreserve[3] || Array.prototype.find;
+	Array.prototype.some = __PrototypePreserve[4] || Array.prototype.some;
+	Function.prototype.bind = __PrototypePreserve[5] || Function.prototype.bind;
+	HTMLElement.prototype.scrollTo = __PrototypePreserve[6] || HTMLElement.prototype.scrollTo;
+</script>
+<script type="text/javascript">
+	var __ScriptaculousPreserve=[];
+	__ScriptaculousPreserve[0] = Array.from;
+	__ScriptaculousPreserve[1] = Function.prototype.bind;
+	__ScriptaculousPreserve[2] = HTMLElement.prototype.scrollTo;
+</script>
+<script type="text/javascript" src="js/_combined.js?v=pbdAKOcDIgbC&amp;l=english&amp;_cdn=fastly&amp;load=effects,controls,slider,dragdrop"></script>
+<script type="text/javascript">
+	Array.from = __ScriptaculousPreserve[0] || Array.from;
+	Function.prototype.bind = __ScriptaculousPreserve[1] || Function.prototype.bind;
+	HTMLElement.prototype.scrollTo = __ScriptaculousPreserve[2] || HTMLElement.prototype.scrollTo;
+delete String['__parseStyleElement'];  Prototype.Browser.WebKit = true;</script>
+<script type="text/javascript">VALVE_PUBLIC_PATH = "https:\/\/community.fastly.steamstatic.com\/public\/";</script><script type="text/javascript" src="js/global.js?v=cMt-H-zOgNUp&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/jquery-1.11.1.min.js?v=gQHVlrK4-jX-&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/tooltip.js?v=LZHsOVauqTrm&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/shared_global.js?v=84qavQoecqcM&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/auth_refresh.js?v=w6QbwI-5-j2S&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript">Object.seal && [ Object, Array, String, Number ].map( function( builtin ) { Object.seal( builtin.prototype ); } );</script><script type="text/javascript">$J = jQuery.noConflict();
+if ( typeof JSON != 'object' || !JSON.stringify || !JSON.parse ) { document.write( "<scr" + "ipt type=\"text\/javascript\" src=\"https:\/\/community.fastly.steamstatic.com\/public\/javascript\/json2.js?v=54NKNglvGTO8&amp;l=english&amp;_cdn=fastly\"><\/script>\n" ); };
+</script>
+		<script type="text/javascript">
+			document.addEventListener('DOMContentLoaded', function(event) {
+				SetupTooltips( { tooltipCSSClass: 'community_tooltip'} );
+		});
+		</script><script type="text/javascript" src="js/modalv2.js?v=zBXEuexVQ0FZ&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/modalContent.js?v=uqf5ttWTRe7l&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/apphub.js?v=vovOtA4iEOuy&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/apphub_home.js?v=Wrx8P7TKQqiT&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/user_reviews.js?v=li2vp_5Z315e&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/user_reviews_community.js?v=dl1kGhOk_Ls8&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/communityhome.js?v=eIRojLN2hyxx&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/manifest.js?v=WNo5i3BScnlO&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/libraries~b28b7af69.js?v=otJTfeJA4u84&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/main.js?v=RtuMtXLpxAVB&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/loyaltyrewards_manifest.js?v=0TlabJvDa5nf&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/shared_responsive_adapter.js?v=j0eobCNqcadg&amp;l=english&amp;_cdn=fastly"></script>
+
+						<meta name="twitter:card" content="summary_large_image"/>
+					<meta name="Description" content="Community Hubs are collections of all the best community and official game content as rated by users."/>
+			
+	<meta name="twitter:site" content="@steam"/>
+
+						<meta property="og:title" content="Steam Community"/>
+					<meta property="twitter:title" content="Steam Community"/>
+					<meta property="og:type" content="website"/>
+					<meta property="fb:app_id" content="105386699540688"/>
+					<meta property="og:description" content="Community Hubs are collections of all the best community and official game content as rated by users."/>
+					<meta property="twitter:description" content="Community Hubs are collections of all the best community and official game content as rated by users."/>
+			
+	
+			<link rel="image_src" href="https://community.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg"/>
+		<meta property="og:image" content="https://community.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg"/>
+		<meta name="twitter:image" content="https://community.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg"/>
+					<meta property="og:image:secure" content="https://community.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg"/>
+				
+	
+	
+	
+	
+	</head>
+<body class=" responsive_page ">
+
+
+<div class="responsive_page_frame with_header">
+						<div role="navigation" class="responsive_page_menu_ctn mainmenu" aria-label="Mobile Menu">
+				<div class="responsive_page_menu" id="responsive_page_menu">
+										<div class="mainmenu_contents">
+						<div class="mainmenu_contents_items">
+															<a class="menuitem" href="https://steamcommunity.com/login/home/?goto=">
+									Login								</a>
+															<a class="menuitem supernav" href="https://store.steampowered.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Store">
+				Store			</a>
+			<div class="submenu_Store" style="display: none;" data-submenuid="Store">
+														<a class="submenuitem" href="https://store.steampowered.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/explore/">
+						Discovery Queue											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/my/wishlist/">
+						Wishlist											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/points/shop/">
+						Points Shop											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/news/">
+						News											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/stats/">
+						Charts											</a>
+							</div>
+										<a class="menuitem supernav supernav_active" href="https://steamcommunity.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Community">
+				Community			</a>
+			<div class="submenu_Community" style="display: none;" data-submenuid="Community">
+														<a class="submenuitem" href="https://steamcommunity.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/discussions/">
+						Discussions											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/workshop/">
+						Workshop											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/market/">
+						Market											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/?subsection=broadcasts">
+						Broadcasts											</a>
+							</div>
+										<a class="menuitem " href="https://store.steampowered.com/about/">
+				About			</a>
+										<a class="menuitem " href="https://help.steampowered.com/en/">
+				Support			</a>
+			
+							<div class="minor_menu_items">
+																								<div class="menuitem change_language_action">
+									Change language								</div>
+																																	<a class="menuitem" href="https://store.steampowered.com/mobile" target="_blank" rel="noreferrer">Get the Steam Mobile App</a>
+																									<div class="menuitem" role="link" onclick="Responsive_RequestDesktopView();">
+										View desktop website									</div>
+															</div>
+						</div>
+						<div class="mainmenu_footer_spacer  "></div>
+						<div class="mainmenu_footer">
+															<div class="mainmenu_footer_logo"><img src="imgs/footerLogo_valve_new.png"/></div>
+								© Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries.								<span class="mainmenu_valve_links">
+									<a href="https://store.steampowered.com/privacy_agreement/" target="_blank">Privacy Policy</a>
+									 |  <a href="http://www.valvesoftware.com/legal.htm" target="_blank">Legal</a>
+									 |  <a href="https://help.steampowered.com/faqs/view/10BB-D27A-6378-4436" target="_blank">Accessibility</a>
+									 |  <a href="https://store.steampowered.com/subscriber_agreement/" target="_blank">Steam Subscriber Agreement</a>
+									 |  <a href="https://store.steampowered.com/steam_refunds/" target="_blank">Refunds</a>
+								</span>
+													</div>
+					</div>
+									</div>
+			</div>
+		
+		<div class="responsive_local_menu_tab"></div>
+
+		<div class="responsive_page_menu_ctn localmenu">
+			<div class="responsive_page_menu" id="responsive_page_local_menu" data-panel="{&#34;onOptionsActionDescription&#34;:&#34;#filter_toggle&#34;,&#34;onOptionsButton&#34;:&#34;Responsive_ToggleLocalMenu()&#34;,&#34;onCancelButton&#34;:&#34;Responsive_ToggleLocalMenu()&#34;}">
+				<div class="localmenu_content" data-panel="{&#34;maintainY&#34;:true,&#34;bFocusRingRoot&#34;:true,&#34;flow-children&#34;:&#34;column&#34;}">
+				</div>
+			</div>
+		</div>
+
+
+
+					<div class="responsive_header">
+				<div class="responsive_header_content">
+					<div id="responsive_menu_logo">
+						<img src="imgs/header_menu_hamburger.png" height="100%"/>
+											</div>
+					<div class="responsive_header_logo">
+						<a href="https://store.steampowered.com/">
+															<img src="imgs/header_logo.png" height="36" border="0" alt="STEAM"/>
+													</a>
+					</div>
+									</div>
+			</div>
+		
+		<div class="responsive_page_content_overlay">
+
+		</div>
+
+		<div class="responsive_fixonscroll_ctn nonresponsive_hidden ">
+		</div>
+	
+	<div class="responsive_page_content">
+
+		<div role="banner" id="global_header" data-panel="{&#34;flow-children&#34;:&#34;row&#34;}">
+	<div class="content">
+		<div class="logo">
+			<span id="logo_holder">
+									<a href="https://store.steampowered.com/" aria-label="Link to the Steam Homepage">
+						<img src="imgs/logo_steam.svg?t=962016" width="176" height="44" alt="Link to the Steam Homepage"/>
+					</a>
+							</span>
+		</div>
+
+			<div role="navigation" class="supernav_container" aria-label="Global Menu">
+								<a class="menuitem supernav" href="https://store.steampowered.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Store">
+				STORE			</a>
+			<div class="submenu_Store" style="display: none;" data-submenuid="Store">
+														<a class="submenuitem" href="https://store.steampowered.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/explore/">
+						Discovery Queue											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/my/wishlist/">
+						Wishlist											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/points/shop/">
+						Points Shop											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/news/">
+						News											</a>
+														<a class="submenuitem" href="https://store.steampowered.com/stats/">
+						Charts											</a>
+							</div>
+										<a class="menuitem supernav supernav_active" href="https://steamcommunity.com/" data-tooltip-type="selector" data-tooltip-content=".submenu_Community">
+				COMMUNITY			</a>
+			<div class="submenu_Community" style="display: none;" data-submenuid="Community">
+														<a class="submenuitem" href="https://steamcommunity.com/">
+						Home											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/discussions/">
+						Discussions											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/workshop/">
+						Workshop											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/market/">
+						Market											</a>
+														<a class="submenuitem" href="https://steamcommunity.com/?subsection=broadcasts">
+						Broadcasts											</a>
+							</div>
+										<a class="menuitem " href="https://store.steampowered.com/about/">
+				About			</a>
+										<a class="menuitem " href="https://help.steampowered.com/en/">
+				SUPPORT			</a>
+				</div>
+	<script type="text/javascript">
+		jQuery(function($) {
+			$('#global_header .supernav').v_tooltip({'location':'bottom', 'destroyWhenDone': false, 'tooltipClass': 'supernav_content', 'offsetY':-6, 'offsetX': 1, 'horizontalSnap': 4, 'tooltipParent': '#global_header .supernav_container', 'correctForScreenSize': false});
+		});
+	</script>
+
+		<div id="global_actions">
+			<div role="navigation" id="global_action_menu" aria-label="Account Menu">
+									<a class="header_installsteam_btn header_installsteam_btn_green" href="https://store.steampowered.com/about/">
+						<div class="header_installsteam_btn_content">
+							Install Steam						</div>
+					</a>
+				
+				
+									<a class="global_action_link" href="https://steamcommunity.com/login/home/?goto=">login</a>
+											 | 
+						<span class="pulldown global_action_link" id="language_pulldown" onclick="ShowMenu( this, &#39;language_dropdown&#39;, &#39;right&#39; );">language</span>
+						<div class="popup_block_new" id="language_dropdown" style="display: none;">
+							<div class="popup_body popup_menu">
+																																					<a class="popup_menu_item tight" href="?l=schinese" onclick="ChangeLanguage( &#39;schinese&#39; ); return false;">简体中文 (Simplified Chinese)</a>
+																													<a class="popup_menu_item tight" href="?l=tchinese" onclick="ChangeLanguage( &#39;tchinese&#39; ); return false;">繁體中文 (Traditional Chinese)</a>
+																													<a class="popup_menu_item tight" href="?l=japanese" onclick="ChangeLanguage( &#39;japanese&#39; ); return false;">日本語 (Japanese)</a>
+																													<a class="popup_menu_item tight" href="?l=koreana" onclick="ChangeLanguage( &#39;koreana&#39; ); return false;">한국어 (Korean)</a>
+																													<a class="popup_menu_item tight" href="?l=thai" onclick="ChangeLanguage( &#39;thai&#39; ); return false;">ไทย (Thai)</a>
+																													<a class="popup_menu_item tight" href="?l=bulgarian" onclick="ChangeLanguage( &#39;bulgarian&#39; ); return false;">Български (Bulgarian)</a>
+																													<a class="popup_menu_item tight" href="?l=czech" onclick="ChangeLanguage( &#39;czech&#39; ); return false;">Čeština (Czech)</a>
+																													<a class="popup_menu_item tight" href="?l=danish" onclick="ChangeLanguage( &#39;danish&#39; ); return false;">Dansk (Danish)</a>
+																													<a class="popup_menu_item tight" href="?l=german" onclick="ChangeLanguage( &#39;german&#39; ); return false;">Deutsch (German)</a>
+																																							<a class="popup_menu_item tight" href="?l=spanish" onclick="ChangeLanguage( &#39;spanish&#39; ); return false;">Español - España (Spanish - Spain)</a>
+																													<a class="popup_menu_item tight" href="?l=latam" onclick="ChangeLanguage( &#39;latam&#39; ); return false;">Español - Latinoamérica (Spanish - Latin America)</a>
+																													<a class="popup_menu_item tight" href="?l=greek" onclick="ChangeLanguage( &#39;greek&#39; ); return false;">Ελληνικά (Greek)</a>
+																													<a class="popup_menu_item tight" href="?l=french" onclick="ChangeLanguage( &#39;french&#39; ); return false;">Français (French)</a>
+																													<a class="popup_menu_item tight" href="?l=italian" onclick="ChangeLanguage( &#39;italian&#39; ); return false;">Italiano (Italian)</a>
+																													<a class="popup_menu_item tight" href="?l=indonesian" onclick="ChangeLanguage( &#39;indonesian&#39; ); return false;">Bahasa Indonesia (Indonesian)</a>
+																													<a class="popup_menu_item tight" href="?l=hungarian" onclick="ChangeLanguage( &#39;hungarian&#39; ); return false;">Magyar (Hungarian)</a>
+																													<a class="popup_menu_item tight" href="?l=dutch" onclick="ChangeLanguage( &#39;dutch&#39; ); return false;">Nederlands (Dutch)</a>
+																													<a class="popup_menu_item tight" href="?l=norwegian" onclick="ChangeLanguage( &#39;norwegian&#39; ); return false;">Norsk (Norwegian)</a>
+																													<a class="popup_menu_item tight" href="?l=polish" onclick="ChangeLanguage( &#39;polish&#39; ); return false;">Polski (Polish)</a>
+																													<a class="popup_menu_item tight" href="?l=portuguese" onclick="ChangeLanguage( &#39;portuguese&#39; ); return false;">Português (Portuguese - Portugal)</a>
+																													<a class="popup_menu_item tight" href="?l=brazilian" onclick="ChangeLanguage( &#39;brazilian&#39; ); return false;">Português - Brasil (Portuguese - Brazil)</a>
+																													<a class="popup_menu_item tight" href="?l=romanian" onclick="ChangeLanguage( &#39;romanian&#39; ); return false;">Română (Romanian)</a>
+																													<a class="popup_menu_item tight" href="?l=russian" onclick="ChangeLanguage( &#39;russian&#39; ); return false;">Русский (Russian)</a>
+																													<a class="popup_menu_item tight" href="?l=finnish" onclick="ChangeLanguage( &#39;finnish&#39; ); return false;">Suomi (Finnish)</a>
+																													<a class="popup_menu_item tight" href="?l=swedish" onclick="ChangeLanguage( &#39;swedish&#39; ); return false;">Svenska (Swedish)</a>
+																													<a class="popup_menu_item tight" href="?l=turkish" onclick="ChangeLanguage( &#39;turkish&#39; ); return false;">Türkçe (Turkish)</a>
+																													<a class="popup_menu_item tight" href="?l=vietnamese" onclick="ChangeLanguage( &#39;vietnamese&#39; ); return false;">Tiếng Việt (Vietnamese)</a>
+																													<a class="popup_menu_item tight" href="?l=ukrainian" onclick="ChangeLanguage( &#39;ukrainian&#39; ); return false;">Українська (Ukrainian)</a>
+																									<a class="popup_menu_item tight" href="https://www.valvesoftware.com/en/contact?contact-person=Translation%20Team%20Feedback" target="_blank">Report a translation problem</a>
+							</div>
+						</div>
+												</div>
+					</div>
+			</div>
+</div>
+<script type="text/javascript">
+	g_sessionID = "2b8a7184dea14e0dab6a2f99";
+	g_steamID = false;
+	g_strLanguage = "english";
+	g_SNR = '2_4_DefaultAction_';
+	g_bAllowAppImpressions = true;
+		g_ContentDescriptorPreferences = [1,3,4];
+
+	
+
+	// We always want to have the timezone cookie set for PHP to use
+	setTimezoneCookies();
+
+	$J( function() {
+
+		InitMiniprofileHovers(( 'https%3A%2F%2Fsteamcommunity.com' ));
+		InitEmoticonHovers();
+		ApplyAdultContentPreferences();
+	});
+
+	$J( function() { InitEconomyHovers( "https:\/\/community.fastly.steamstatic.com\/public\/css\/skin_1\/economy.css?v=rbw2FTiaLS06&l=english&_cdn=fastly", "https:\/\/community.fastly.steamstatic.com\/public\/javascript\/economy_common.js?v=jDsAjsWNI2Ml&l=english&_cdn=fastly", "https:\/\/community.fastly.steamstatic.com\/public\/javascript\/economy.js?v=-xDRDFbYvVep&l=english&_cdn=fastly" );});</script>
+	<div id="webui_config" style="display: none;" data-config="{&#34;EUNIVERSE&#34;:1,&#34;WEB_UNIVERSE&#34;:&#34;public&#34;,&#34;LANGUAGE&#34;:&#34;english&#34;,&#34;COUNTRY&#34;:&#34;SG&#34;,&#34;MEDIA_CDN_COMMUNITY_URL&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/steamcommunity\/public\/&#34;,&#34;MEDIA_CDN_URL&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/&#34;,&#34;VIDEO_CDN_URL&#34;:&#34;https:\/\/video.fastly.steamstatic.com\/&#34;,&#34;COMMUNITY_CDN_URL&#34;:&#34;https:\/\/community.fastly.steamstatic.com\/&#34;,&#34;COMMUNITY_CDN_ASSET_URL&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/steamcommunity\/public\/assets\/&#34;,&#34;STORE_CDN_URL&#34;:&#34;https:\/\/store.fastly.steamstatic.com\/&#34;,&#34;PUBLIC_SHARED_URL&#34;:&#34;https:\/\/community.fastly.steamstatic.com\/public\/shared\/&#34;,&#34;COMMUNITY_BASE_URL&#34;:&#34;https:\/\/steamcommunity.com\/&#34;,&#34;CHAT_BASE_URL&#34;:&#34;https:\/\/steamcommunity.com\/&#34;,&#34;STORE_BASE_URL&#34;:&#34;https:\/\/store.steampowered.com\/&#34;,&#34;STORE_CHECKOUT_BASE_URL&#34;:&#34;https:\/\/checkout.steampowered.com\/&#34;,&#34;IMG_URL&#34;:&#34;https:\/\/community.fastly.steamstatic.com\/public\/images\/&#34;,&#34;STEAMTV_BASE_URL&#34;:&#34;https:\/\/steam.tv\/&#34;,&#34;HELP_BASE_URL&#34;:&#34;https:\/\/help.steampowered.com\/&#34;,&#34;PARTNER_BASE_URL&#34;:&#34;https:\/\/partner.steamgames.com\/&#34;,&#34;STATS_BASE_URL&#34;:&#34;https:\/\/partner.steampowered.com\/&#34;,&#34;INTERNAL_STATS_BASE_URL&#34;:&#34;https:\/\/steamstats.valve.org\/&#34;,&#34;IN_CLIENT&#34;:false,&#34;USE_POPUPS&#34;:false,&#34;STORE_ICON_BASE_URL&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/store_item_assets\/steam\/apps\/&#34;,&#34;STORE_ITEM_BASE_URL&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/store_item_assets\/&#34;,&#34;WEBAPI_BASE_URL&#34;:&#34;https:\/\/api.steampowered.com\/&#34;,&#34;TOKEN_URL&#34;:&#34;https:\/\/steamcommunity.com\/chat\/clientjstoken&#34;,&#34;BUILD_TIMESTAMP&#34;:1766736223,&#34;PAGE_TIMESTAMP&#34;:1766985400,&#34;IN_TENFOOT&#34;:false,&#34;IN_GAMEPADUI&#34;:false,&#34;IN_CHROMEOS&#34;:false,&#34;IN_MOBILE_WEBVIEW&#34;:false,&#34;PLATFORM&#34;:&#34;unknown&#34;,&#34;BASE_URL_STORE_CDN_ASSETS&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/store\/&#34;,&#34;EREALM&#34;:1,&#34;LOGIN_BASE_URL&#34;:&#34;https:\/\/login.steampowered.com\/&#34;,&#34;AVATAR_BASE_URL&#34;:&#34;https:\/\/avatars.fastly.steamstatic.com\/&#34;,&#34;FROM_WEB&#34;:true,&#34;WEBSITE_ID&#34;:&#34;Community&#34;,&#34;BASE_URL_SHARED_CDN&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/&#34;,&#34;CLAN_CDN_ASSET_URL&#34;:&#34;https:\/\/clan.fastly.steamstatic.com\/&#34;,&#34;COMMUNITY_ASSETS_BASE_URL&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/community_assets\/&#34;,&#34;SNR&#34;:&#34;2_4_DefaultAction_&#34;}" data-userinfo="{&#34;logged_in&#34;:false,&#34;country_code&#34;:&#34;SG&#34;,&#34;excluded_content_descriptors&#34;:[1,3,4]}">
+	</div>
+<div id="application_config" style="display: none;" data-config="{&#34;EUNIVERSE&#34;:1,&#34;WEB_UNIVERSE&#34;:&#34;public&#34;,&#34;LANGUAGE&#34;:&#34;english&#34;,&#34;COUNTRY&#34;:&#34;SG&#34;,&#34;MEDIA_CDN_COMMUNITY_URL&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/steamcommunity\/public\/&#34;,&#34;MEDIA_CDN_URL&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/&#34;,&#34;VIDEO_CDN_URL&#34;:&#34;https:\/\/video.fastly.steamstatic.com\/&#34;,&#34;COMMUNITY_CDN_URL&#34;:&#34;https:\/\/community.fastly.steamstatic.com\/&#34;,&#34;COMMUNITY_CDN_ASSET_URL&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/steamcommunity\/public\/assets\/&#34;,&#34;STORE_CDN_URL&#34;:&#34;https:\/\/store.fastly.steamstatic.com\/&#34;,&#34;PUBLIC_SHARED_URL&#34;:&#34;https:\/\/community.fastly.steamstatic.com\/public\/shared\/&#34;,&#34;COMMUNITY_BASE_URL&#34;:&#34;https:\/\/steamcommunity.com\/&#34;,&#34;CHAT_BASE_URL&#34;:&#34;https:\/\/steamcommunity.com\/&#34;,&#34;STORE_BASE_URL&#34;:&#34;https:\/\/store.steampowered.com\/&#34;,&#34;STORE_CHECKOUT_BASE_URL&#34;:&#34;https:\/\/checkout.steampowered.com\/&#34;,&#34;IMG_URL&#34;:&#34;https:\/\/community.fastly.steamstatic.com\/public\/images\/&#34;,&#34;STEAMTV_BASE_URL&#34;:&#34;https:\/\/steam.tv\/&#34;,&#34;HELP_BASE_URL&#34;:&#34;https:\/\/help.steampowered.com\/&#34;,&#34;PARTNER_BASE_URL&#34;:&#34;https:\/\/partner.steamgames.com\/&#34;,&#34;STATS_BASE_URL&#34;:&#34;https:\/\/partner.steampowered.com\/&#34;,&#34;INTERNAL_STATS_BASE_URL&#34;:&#34;https:\/\/steamstats.valve.org\/&#34;,&#34;IN_CLIENT&#34;:false,&#34;USE_POPUPS&#34;:false,&#34;STORE_ICON_BASE_URL&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/store_item_assets\/steam\/apps\/&#34;,&#34;STORE_ITEM_BASE_URL&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/store_item_assets\/&#34;,&#34;WEBAPI_BASE_URL&#34;:&#34;https:\/\/api.steampowered.com\/&#34;,&#34;TOKEN_URL&#34;:&#34;https:\/\/steamcommunity.com\/chat\/clientjstoken&#34;,&#34;BUILD_TIMESTAMP&#34;:1766736223,&#34;PAGE_TIMESTAMP&#34;:1766985400,&#34;IN_TENFOOT&#34;:false,&#34;IN_GAMEPADUI&#34;:false,&#34;IN_CHROMEOS&#34;:false,&#34;IN_MOBILE_WEBVIEW&#34;:false,&#34;PLATFORM&#34;:&#34;unknown&#34;,&#34;BASE_URL_STORE_CDN_ASSETS&#34;:&#34;https:\/\/cdn.fastly.steamstatic.com\/store\/&#34;,&#34;EREALM&#34;:1,&#34;LOGIN_BASE_URL&#34;:&#34;https:\/\/login.steampowered.com\/&#34;,&#34;AVATAR_BASE_URL&#34;:&#34;https:\/\/avatars.fastly.steamstatic.com\/&#34;,&#34;FROM_WEB&#34;:true,&#34;WEBSITE_ID&#34;:&#34;Community&#34;,&#34;BASE_URL_SHARED_CDN&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/&#34;,&#34;CLAN_CDN_ASSET_URL&#34;:&#34;https:\/\/clan.fastly.steamstatic.com\/&#34;,&#34;COMMUNITY_ASSETS_BASE_URL&#34;:&#34;https:\/\/shared.fastly.steamstatic.com\/community_assets\/&#34;,&#34;SNR&#34;:&#34;2_4_DefaultAction_&#34;}" data-userinfo="{&#34;logged_in&#34;:false,&#34;country_code&#34;:&#34;SG&#34;,&#34;excluded_content_descriptors&#34;:[1,3,4]}" data-community="[]" data-loyaltystore="{&#34;webapi_token&#34;:&#34;&#34;}" data-steam_notifications="null"></div><link href="css/main.css?v=MeBANSrejeFc&amp;l=english&amp;_cdn=fastly" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="js/manifest.js?v=WNo5i3BScnlO&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/libraries~b28b7af69.js?v=otJTfeJA4u84&amp;l=english&amp;_cdn=fastly"></script>
+<script type="text/javascript" src="js/main.js?v=RtuMtXLpxAVB&amp;l=english&amp;_cdn=fastly"></script>
+<div data-featuretarget="apphub-ugcrewards"></div>	<div id="application_root"></div>
+
+		<div role="main" class="responsive_page_template_content" id="responsive_page_template_content" data-panel="{&#34;autoFocus&#34;:true}">
+
+			<script type="text/javascript">
+	hasAdminPrivileges = 0;
+	currentPage = 0;
+	$J( function() {
+		OnCommunityHomeLoad();
+		$J(window).on('scroll', InfiniteScrollingCheckForMoreContent );
+	});
+</script>
+
+<div id="ModalContentContainer">
+	<div class="apphub_background" style="background-image: url(&#39;https://store.fastly.steamstatic.com/images/storepagebackground/app/230410?t=1765508208&#39;);">
+
+		<!-- main content -->
+					
+<script type="text/javascript">
+	$J( function() {
+		InitSearchFields();
+	});
+</script>
+
+<div class="community_home_header">
+	<div class="community_home_header_bg"></div>
+	<div class="community_home_title">Community Activity</div>
+	<div class="community_home_subtitle">Community and official content for all games and software on Steam.  </div>
+	<div class="community_home_app_shortcuts responsive_hidden">
+		<div class="community_home_shortcut_content">
+							<div class="community_home_login">
+					<div class="community_home_login_content">
+						Welcome to the Steam Community						<br/>
+						<br/>
+						Log in to the Steam Community to find more Hubs to browse.						<div class="community_activity_signin_buttons">
+							<a href="https://steamcommunity.com/login/home/?goto=" class="btn_green_white_innerfade btn_medium" style="float: left;">
+								<span>Sign In</span>
+							</a>
+
+							<div class="community_activity_or">or</div>
+
+							<a href="https://store.steampowered.com/join/" class="btn_green_white_innerfade btn_medium" style="float: left;">
+								<span>Join Steam</span>
+							</a>
+							<div style="clear: left;"></div>
+						</div>
+						<div class="community_home_join_steam">New to Steam? <a href="https://store.steampowered.com/about/">Learn more</a>.</div>
+					</div>
+				</div>
+						
+			
+							<div class="community_home_app_shortcuts_list responsive_local_menu">
+					<div class="community_home_app_shortcuts_list_header">Popular Hubs</div>
+							<div class="appHubShortcut">
+			<a href="https://steamcommunity.com/app/730"><img class="appHubShortcut_Icon" src="imgs/8dbc71957312bbd3baea65848b545be9eae2a355.jpg"/></a>
+			<div class="appHubShortcutText">
+				<a href="https://steamcommunity.com/app/730" class="appHubShortcut_Title ellipsis">Counter-Strike 2</a>
+									<div class="new_items_num ellipsis">
+						1,029 new workshop items <span class="new_items_text">this week</span>
+					</div>
+							</div>
+		</div>
+				<div class="appHubShortcut">
+			<a href="https://steamcommunity.com/app/230410"><img class="appHubShortcut_Icon" src="imgs/22064646470f4c53388ba87774c7ac10f0a91ffa.jpg"/></a>
+			<div class="appHubShortcutText">
+				<a href="https://steamcommunity.com/app/230410" class="appHubShortcut_Title ellipsis">Warframe</a>
+									<div class="new_items_num ellipsis">
+						39 new artwork <span class="new_items_text">this week</span>
+					</div>
+							</div>
+		</div>
+				<div class="appHubShortcut">
+			<a href="https://steamcommunity.com/app/750920"><img class="appHubShortcut_Icon" src="imgs/7db38cff16091c9c058892fcfeee102a6ed589d9.jpg"/></a>
+			<div class="appHubShortcutText">
+				<a href="https://steamcommunity.com/app/750920" class="appHubShortcut_Title ellipsis">Shadow of the Tomb Raider</a>
+									<div class="new_items_num ellipsis">
+						27 new artwork <span class="new_items_text">this week</span>
+					</div>
+							</div>
+		</div>
+				<div class="appHubShortcut">
+			<a href="https://steamcommunity.com/app/1118200"><img class="appHubShortcut_Icon" src="imgs/41b6bdf6fb9feae9c966d414c2acddd77aaafa7f.jpg"/></a>
+			<div class="appHubShortcutText">
+				<a href="https://steamcommunity.com/app/1118200" class="appHubShortcut_Title ellipsis">People Playground</a>
+									<div class="new_items_num ellipsis">
+						2,587 new workshop items <span class="new_items_text">this week</span>
+					</div>
+							</div>
+		</div>
+						</div>
+									<div style="clear: both"></div>
+		</div>
+	</div>
+	<div class="community_home_search_box">
+		<div class="community_home_shortcut_content">
+			<div class="">
+				<div class="community_home_search_ctn left">
+					<div class="community_home_search_content">
+						<div class="community_home_search_title">Find hubs</div>
+						<div class="community_home_search_apps">
+							<form id="AppHubSearch" class="appHubSearchTextForm" action="https://steamcommunity.com/apps/getHubs" method="GET">
+								<input id="AppHubPage" type="hidden" name="page" value="1"/>
+								<input id="AppHubListType" type="hidden" name="listtype" value="searchallapps"/>
+								<input id="appHubsSearchText" class="community_home_search_app_input" type="text" value="Search for products" name="searchAppName" maxlength="128" autocomplete="off"/>
+								<input class="community_home_search_apps_image" type="image" src="https://community.fastly.steamstatic.com/public/images//sharedfiles/searchbox_workshop_submit.gif" alt="Submit" onclick="ShowAppSuggestions(); return false;"/>
+								<div id="game_select_suggestions_ctn" class="popup_block" style="display: none;">
+									<div class="shadow_ul"></div><div class="shadow_top"></div><div class="shadow_ur"></div><div class="shadow_left"></div><div class="shadow_right"></div><div class="shadow_bl"></div><div class="shadow_bottom"></div><div class="shadow_br"></div>									<div id="game_select_suggestions" class="shadow_content popup_body popup_menu">
+									</div>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+
+				<div class="community_home_search_divider"></div>
+
+				<div class="community_home_search_ctn right">
+					<div class="community_home_search_content">
+						<div class="community_home_search_title">Find people</div>
+						<div class="community_home_search_players">
+							<form method="GET" action="https://steamcommunity.com/search/" accept-charset="UTF-8">
+								<input id="SearchPlayers" class="community_home_search_players_input" type="text" name="text" value="Search for friends"/>
+								<input class="community_home_search_players_image" type="image" src="https://community.fastly.steamstatic.com/public/images//sharedfiles/searchbox_workshop_submit.gif" alt="Submit"/>
+							</form>
+						</div>
+					</div>
+				</div>
+				<div style="clear: both;"></div>
+			</div>
+		</div>
+	</div>
+	<div style="clear: left"></div>
+</div>
+
+<div class="community_home_tabs">
+		<div class="apphub_sectionTabs responsive_hidden">
+			
+	<a href="https://steamcommunity.com" class="apphub_sectionTab active ">
+		<span>All</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=screenshots" class="apphub_sectionTab  ">
+		<span>Screenshots</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=images" class="apphub_sectionTab  ">
+		<span>Artwork</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=broadcasts" class="apphub_sectionTab  ">
+		<span>Broadcasts</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=videos" class="apphub_sectionTab  ">
+		<span>Videos</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=workshop" class="apphub_sectionTab  ">
+		<span>Workshop</span>
+	</a>
+
+			
+	<a href="https://store.steampowered.com/news" class="apphub_sectionTab  ">
+		<span>News</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=guides" class="apphub_sectionTab  ">
+		<span>Guides</span>
+	</a>
+
+			
+	<a href="https://steamcommunity.com?subsection=reviews" class="apphub_sectionTab  ">
+		<span>Reviews</span>
+	</a>
+
+				<div style="clear: left"></div>
+	</div>
+	<div class="nonresponsive_hidden responsive_tab_ctn sharedfiles_responsive_tab">
+		<div class="responsive_tab_control">
+			<div class="responsive_tab_control_inner">
+								<select class="responsive_tab_select" id="responsive_tab_select69520eb8e2d70">
+											<option value="https://steamcommunity.com" selected="">
+							All						</option>
+											<option value="https://steamcommunity.com?subsection=screenshots">
+							Screenshots						</option>
+											<option value="https://steamcommunity.com?subsection=images">
+							Artwork						</option>
+											<option value="https://steamcommunity.com?subsection=broadcasts">
+							Broadcasts						</option>
+											<option value="https://steamcommunity.com?subsection=videos">
+							Videos						</option>
+											<option value="https://steamcommunity.com?subsection=workshop">
+							Workshop						</option>
+											<option value="https://store.steampowered.com/news">
+							News						</option>
+											<option value="https://steamcommunity.com?subsection=guides">
+							Guides						</option>
+											<option value="https://steamcommunity.com?subsection=reviews">
+							Reviews						</option>
+									</select>
+			</div>
+		</div>
+	</div>
+	<div id="tabs_baseline" class="nonresponsive_hidden responsive_tab_baseline"></div>
+	<div class="apphub_sectionTabsHR responsive_hidden"></div>
+	<div class="community_home_tabs_shadow"></div>
+</div>
+
+	<div class="community_home_sort_options">
+		<div class="community_home_sort_buttons">
+			Viewing  
+			<a class="btn_darkblue_white_innerfade inner_bevel btn_small btn_uppercase" href="https://steamcommunity.com"><span>Most Popular</span></a>
+			<a class="btn_grey_grey_outer_bevel btn_small btn_uppercase" href="https://steamcommunity.com/?browsefilter=mostrecent"><span>Most Recent</span></a>
+		</div>
+				<div style="clear: right;"></div>
+	</div>
+<div style="clear: both;"></div>
+		
+		<div id="AppHubContent" class="apphub_Content">
+			<div id="AppHubCards" class="apphub_Cards">
+				<form method="GET" id="MoreContentForm0" name="MoreContentForm0" action="https://steamcommunity.com/apps/allcontenthome">
+					<input type="hidden" name="l" value="english"/>
+					<input type="hidden" name="browsefilter" value="trend"/>
+					<input type="hidden" name="appHubSubSection" value="11"/>
+					<input type="hidden" name="forceanon" value="1"/>									</form>
+			</div>
+			<div style="clear: both"></div>
+		</div>
+		<div class="apphub_GetMoreContent" id="GetMoreContentBtn">
+			<a href="javascript:CheckForMoreContent();">See More Content</a>
+		</div>
+		<div class="apphub_GetMoreContentWait" id="action_wait" style="display: none;">
+			<img src="imgs/throbber.gif"/>Loading
+			<div id="LoadingProgressBarContainer" class="apphub_ProgressBarBG">
+				<div id="LoadingProgressBar" class="apphub_ProgressBar"></div>
+			</div>
+		</div>
+		<div class="apphub_NoMoreContent" id="NoMoreContent" style="display: none">
+			<div class="apphub_NoMoreContentText1">No more content. So sad.</div>
+			<div class="apphub_NoMoreContentText2">You can help: <a href="https://steamcommunity.com/sharedfiles/filedetails/">share a screenshot, make a video, or start a new discussion!</a></div>
+		</div>
+	</div>
+
+	<div id="BackToTop" class="apphub_BackToTop" style="display: none">
+		<!--<div class="apphub_BackTopTopShadow"></div>-->
+		<a href="#">
+			<span class="apphub_BackToTopButton leftcap"></span>
+			<span class="apphub_BackToTopButton middle">Back to top</span>
+			<span class="apphub_BackToTopButton rightcap"></span>
+		</a>
+		<div style="clear: left"></div>
+	</div>
+
+	<div id="loadingPageModal" class="modal_frame" style="display:none;">
+		<div class="modal_box">
+			<div class="modal_box_ctn">
+			<div class="appHubLoadingPageModal" id="appHubLoadingPageModal">
+				<div>
+					<img src="imgs/throbber.gif"/>
+					Returning to where you were last on this page...				</div>
+				<div><a href="javascript:ScrollToLastCancel();">Cancel</a></div>
+			</div>
+				</div>
+		</div>
+	</div>
+
+	<div id="modalContentScrollbarHack" style="display: none"></div>
+
+<div id="modalContent" class="modal_frame" style="display: none">
+	<div id="modalContentTitleBar">
+		<a id="modalContentTitleBarLink" href="" target="_blank"> </a>
+		<a id="modalContentTitleBarImageLink" href="" target="_blank"><img src="imgs/ico_external_link.gif" alt=""/></a>
+		<div id="modalContentDismiss" class="modalContentDismissImage" onclick="HideModalContent();">
+			<img src="imgs/x9x9.gif" width="9" height="9" border="0" alt="Close"/>
+		</div>
+	</div>
+	<div id="modalContentWait"><img src="imgs/throbber.gif" alt="Loading"/></div>
+	<div id="modalContentFrameContainer"></div>
+</div></div>
+		</div>	<!-- responsive_page_legacy_content -->
+
+        	<div id="footer_spacer" class=""></div>
+	<div id="footer_responsive_optin_spacer"></div>
+	<div id="footer" class="compact">
+					<div class="footer_content">
+				<span id="footerText">
+                    <div class="copyIcon" style="display: none;">©</div>
+					                        <a href="http://store.steampowered.com/privacy_agreement/" target="_blank">Privacy Policy</a>
+                        <a href="https://store.steampowered.com/legal/" target="_blank">Legal</a>
+						<a href="https://help.steampowered.com/faqs/view/10BB-D27A-6378-4436" target="_blank">Accessibility</a>
+                        <a href="http://store.steampowered.com/account/cookiepreferences/" target="_blank">Cookies</a>
+                        <a href="http://store.steampowered.com/subscriber_agreement/" class="link_ssa" target="_blank">Steam Subscriber Agreement</a>
+					                    <span class="tooltip copyright" data-tooltip-text="© Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries.">© Valve Corporation.</span>
+				</span>
+			</div>
+							<div class="responsive_optin_link">
+				<div class="btn_medium btnv6_grey_black" role="link" onclick="Responsive_RequestMobileView()">
+					<span>View mobile website</span>
+				</div>
+			</div>
+			</div>
+	
+	</div>	<!-- responsive_page_content -->
+
+</div>	<!-- responsive_page_frame -->
+
+</body></html>

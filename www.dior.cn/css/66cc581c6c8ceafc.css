@@ -1,0 +1,1 @@
+.image img{opacity:0;max-width:100%;transition:opacity .32s ease-in;vertical-align:middle}.image img.isLoaded{opacity:100%}.image.withPlaceholder{display:table;position:relative;width:100%;overflow:hidden}.image.withPlaceholder img{position:absolute;width:100%;top:0;left:0}

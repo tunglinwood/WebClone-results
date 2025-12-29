@@ -1,0 +1,289 @@
+
+function getQueryVariable(variable) {
+    var query = window.location.search.substring(1);
+    var vars = query.split("&");
+    for (var i = 0; i < vars.length; i++) {
+        var pair = vars[i].split("=");
+        if (pair[0] == variable) { return pair[1]; }
+    }
+    return false;
+}
+
+function getHrefCookie(key) {
+    key = "acc" + key;
+    var result = key ? undefined : {};
+    var cookies = document.cookie ? document.cookie.split('; ') : [];
+    for (var i = 0, l = cookies.length; i < l; i++) {
+        var parts = cookies[i].split('=');
+        var name = decodeURIComponent(parts.shift());
+        var cookie = parts.join('=');
+        if (key && key === name) {
+            result = cookie;
+            break;
+        }
+    }
+
+    return result && !/[^\d]/.test(result) ? parseInt(result) : result;
+}
+//隐藏首页上悬浮pan
+function hideHomePan(){
+	$('#ad_bar_top_box3').remove();
+	$('#sidebar_wrap_id').remove();
+	$('#navigation').remove();
+	$('#navigation').remove();
+	$('.fixed_s').remove();
+}
+$(document).ready(function () {
+	var elements = $("div[type=ajax]");
+	//启用 无障碍 模式时，浮层弹窗不显示
+	var showBar = getHrefCookie("hidebar");
+	var showAssis = getQueryVariable('__accessbility');
+	console.log(typeof(showBar),typeof(showBar) != 'undefined', typeof(accessbilitySwitch), typeof(accessbilitySwitch)!='undefined');
+	//typeof(accessbilitySwitch)!='undefined' && accessbilitySwitch==='1' && 
+	if ( typeof(showBar)!='undefined' || showAssis ) {
+	    // 隐藏首页上悬浮pan
+		setTimeout(hideHomePan, 500);
+    }
+    if( typeof(showBar)!='undefined' ){
+    	autoLoadData();
+    	setTimeout(addDDAccHover, 5000);    	
+    	//loadPageData();
+    }
+    /*
+    if(typeof(showBar)!='undefined'){
+    	setTimeout(function(){
+    		var windH = $('html,body').height();
+    		console.log(windH,'windH--------');
+        	$('html,body').animate({scrollTop: windH},2000);
+        	$('html,body').animate({scrollTop: 0},500);
+    	}, 1000)
+    	
+    }
+    */
+    
+    $('body').on('click','.dd_assist_btn_id', function(){
+        //autoLoadData();
+        //loadPageData();
+        //hideHomePan();
+        setTimeout(function(){
+            window.location.reload();
+        }, 4000);
+    });	
+  
+    function loadPageData(){
+        setTimeout(function(){
+            var windH = $('html,body').height();
+            $('html,body').animate({scrollTop: windH},2000);
+            $('html,body').animate({scrollTop: 0},500);
+        }, 1000);    
+    }
+    function autoLoadData(){
+	    $("div[type=ajax]").each(function() {
+	        var self = this;
+	        var $self = $(self);        
+	        self.loaded = false;
+	        $(this).attr('is_loaded',"false");  //标识实体是否已加载
+	        if (!this.loaded) {
+	        	 //异步加载组件数据
+	            var url=mix_ajax_api;
+	            var obj = $(this);
+	            $(this).html("<div style='text-align:center;width:100%;height:100%;position:relative;'><img src='//img62.ddimg.cn/upload_img/00111/home/home_loading_0828.gif' style='position:absolute;left:50%;top:50%;margin-left:-90px; margin-top:-76px;'/></div>");
+	            var postdata={
+	                isajax:1,
+	                page_id:$(this).attr('page_id'),
+	                component_map_id:$(this).attr('component_map_id'),
+	                domain:$(this).attr('domain'),
+	                path_name:$(this).attr('path_name'),
+	                areaid:$(this).attr('areaid'),
+	                page_type:$(this).attr('page_type'),
+	                areatype:$(this).attr('areatype'),
+	                display_date:$(this).attr('display_date'),
+	                mix:1,
+	                domain_flag:1,
+	                curr_area_id:curr_area_id
+	            };  
+	            var ask_times = 0; //用于记录每一个接口请求的次数
+	            getData(url,postdata,obj,ask_times,$(this));
+	        }
+	    });
+    }
+    
+    //异步请求数据
+    function getData(url,data,obj,ask_times,curr_obj){                             
+	     $.ajax({
+	        type:'get',
+	        url:url,
+	        data:data,
+	        dataType: "json",
+	        success:function(msg){                  
+	            if(data!=''){ 
+	            	obj.html(msg);
+	                
+	            	if(obj.find(".con").html() == ''){
+	            		obj.hide();
+	            	}
+	                callAjax(obj,0);
+	                /*过滤操作对象,减量*/
+	                elements.each(function(i,n){                                        
+	                    if($(n).attr("component_map_id")==obj.attr("component_map_id")){
+	                        elements.splice(i,1);
+	                        return false;
+	                    }
+	                });
+	
+	                /*更新层的状态标识*/
+	                this.loaded = true; 
+	                curr_obj.attr('is_loaded',true);
+	            }
+	        },
+	        error:function(XmlHttpRequest, textStatus, errorThrown){ 
+	            ++ask_times;                                  
+	            if(ask_times<3){
+	                timer = window.setTimeout(getData(url,data,obj,ask_times,curr_obj),2000);
+	            }else{
+	                obj.hide();
+	                 /*过滤操作对象,减量*/
+	                elements.each(function(i,n){                                         
+	                    if($(n).attr("component_map_id")==obj.attr("component_map_id")){
+	                    	elements.splice(i,1);
+	                        return false;
+	                    }
+	                });
+	            }         
+	        }
+	     });
+    }
+    $(document).keyup(function(e){
+    	 var e = e || window.e;
+         var key = e.which || e.keyCode
+         var target = e.target || e.srcElement;
+         // tab键
+         if(key == 9){
+        	 if( $(target).is("[name=f_1]") ){
+        		 $(target).parents("[id=slidecontent]").find("li").css({"opacity": "0", "z-index": "-1"});
+        		 $(target).parent().css({"opacity": "1", "z-index": "9"});
+        	 }
+         }
+    });
+/*    
+    $(document).keyup(function(e){
+        var e = e || window.e;
+        var key = e.which || e.keyCode
+        var target = e.target || e.srcElement;
+        // tab键
+        if(key == 9){
+            if($(target).parents('.n_b') && $(target).parents('.n_b').length>0){
+                $(target).parents('.n_b').trigger('mouseover');
+                $(target).parents('.n_b').trigger('mouseenter');
+            }else if ($(target).attr('onmouseover')) {
+                $(target).trigger('mouseover')
+            }else if ($(target).parent().attr('onmouseover')) {
+                $(target).parent().trigger('mouseover')
+            }
+        }
+
+        //进入分类面板
+        if (e.ctrlKey && key == 39) {
+            if($(target).attr('ddacchover-p')){
+                var ddacchoverPVal = $(target).attr('ddacchover-p');
+               try {
+                	var _ddCnav = $("[ddacchover-c=" + ddacchoverPVal + "]");
+                	_ddCnav.find('a:visible:first').focus();
+                } catch (e) {}
+            }
+        }
+        //退出分类面板
+        if (e.ctrlKey && key == 37) {
+        	if($(target).parents("[ddacchover-c]")){
+        		var ddacchoverCVal = $(target).parents("[ddacchover-c]").attr('ddacchover-c');
+        		try{
+        			var _ddPnav = $("[ddacchover-p=" + ddacchoverCVal + "]").first();
+                	_ddPnav.focus();
+        		} catch (e){}
+        	}
+        }
+    });
+
+
+    $(document).keydown(function(e){
+        var e = e || window.e;
+        var key = e.which || e.keyCode;
+        if(key == 9){
+            var target = e.target || e.srcElement;
+            //针对pc左侧菜单 最后一项离开做的处理
+            if ($(target).is("[id=cate_55733]")){
+            	var __ddnavNum = $('[id^=__ddnav_sort]').length;
+            	for (i = 1; i <= __ddnavNum; i++) {
+	                if ($('#__ddnav_sort' + i).length > 0) {
+	                	$('#__ddnav_sort' + i).css("display", "none");
+	                	$('#li_label_' + i).removeClass("on");
+	                }
+	            }
+            }else if ($(target).parents('.n_b') && $(target).parents('.n_b').length>0){
+                $(target).parents('.n_b').trigger('mouseout');
+                $(target).parents('.n_b').trigger('mouseleave');
+            }else if ($(target).attr('onmouseout') || $(target).attr('onmouseleave')) {
+                $(target).trigger('mouseout')
+                $(target).trigger('mouseleave')
+            }else if ($(target).parent().attr('onmouseout') || $(target).parent().attr('onmouseleave')) {
+                $(target).parent().trigger('mouseout')
+                $(target).parent().trigger('mouseleave')
+            }
+        }
+    });
+*/    
+    // 首页增加进入关怀版入口
+	setTimeout(function() {
+		$('.ddnewhead_operate_nav').append('<li style="width:1px;height:10px;background-color:#888;background-image:none;position:relative;top:8px;"></li><li style="background:none;"><a target="_blank" href="//main.dangdang.com/accessbility/home" name="accessbilityHome" dd_name="进入关怀版">进入关怀版</a></li>')
+	}, 3500);
+});
+
+var ddAccHoverIndex = 1;
+function addDDAccHover(){	
+	//焦点图右侧 公告    	
+	if($('.home_notice_gg') && $('.home_notice_gg').length > 0 && $('.home_notice_gg .tab_aa li') && $('.home_notice_gg .tab_aa li').length > 0){
+		var k = 0;
+		$('.home_notice_gg .tabh_0 span').attr("ddacchover-p", 'C_' + ddAccHoverIndex);
+		$('.home_notice_gg .tab_1').attr("ddacchover-c", 'C_' + ddAccHoverIndex);
+		ddAccHoverIndex++;
+		$('.home_notice_gg .tabh_1 a').attr("ddacchover-p", 'C_' + ddAccHoverIndex);
+		$('.home_notice_gg .tab_2').attr("ddacchover-c", 'C_' + ddAccHoverIndex);
+		ddAccHoverIndex++;
+	}
+	
+	//图书A版
+	if($('.tab_box_aa') && $('.tab_box_aa').length > 0 && $('.tab_box_aa .tab_aa li') && $('.tab_box_aa .tab_aa li').length > 0){
+		var k = 0;
+		$('.tab_box_aa .tab_aa li span').each(function(){
+			var _index = ++k;
+    		$(this).attr("ddacchover-p", 'C_' + ddAccHoverIndex);
+    		$(this).parents('.tab_box_aa').find('.tab_' + _index).attr("ddacchover-c", 'C_' + ddAccHoverIndex);
+    		ddAccHoverIndex++;
+    	});
+	}
+	//图书A版 右侧榜单
+	if($('.floor_tab_bang') && $('.floor_tab_bang').length > 0 && $('.floor_tab_bang .tab_aa li') && $('.floor_tab_bang .tab_aa li').length > 0){
+		var k = 0;
+		$('.floor_tab_bang .tab_aa li a').each(function(){
+			var _index = ++k;
+    		$(this).attr("ddacchover-p", 'C_' + ddAccHoverIndex);
+    		$(this).parents('.floor_tab_bang').find('.tab_' + _index).attr("ddacchover-c", 'C_' + ddAccHoverIndex);
+    		ddAccHoverIndex++;
+    	});
+	}
+	//服装A版
+	if($('.floor_tab') && $('.floor_tab').length > 0 && $('.floor_tab .tab_aa li') && $('.floor_tab .tab_aa li').length > 0){
+		var k = 0;
+		$('.floor_tab .tab_aa li a').each(function(){
+			var _index = ++k;
+    		$(this).attr("ddacchover-p", 'C_' + ddAccHoverIndex);
+    		$(this).parents('.floor_tab').find('.tab_' + _index).attr("ddacchover-c", 'C_' + ddAccHoverIndex);
+    		ddAccHoverIndex++;
+    	});
+	}
+}
+
+
+//var handleAccLoadEnd = function (){
+//	addDDAccHover();
+//}

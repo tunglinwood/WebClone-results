@@ -1,0 +1,3 @@
+Downloading main HTML from: https://www.ebay.com
+Extracting HTML from -->  https://www.ebay.com
+2025/12/29 13:08:18 "https://www.ebay.com": failed to download main HTML: failed to read HTML body: gzip: invalid header

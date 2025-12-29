@@ -1,0 +1,25 @@
+Downloading main HTML from: https://www.burberry.com
+Extracting HTML from -->  https://www.burberry.com
+Css found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/css/242e507aae613801.css
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/css/242e507aae613801.css
+Css found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/css/d92a04060625ed12.css
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/css/d92a04060625ed12.css
+Js found --> https://cdn.optimizely.com/js/17489381590.js
+Extracting -->  https://cdn.optimizely.com/js/17489381590.js
+warning: failed to extract https://cdn.optimizely.com/js/17489381590.js: failed to GET https://cdn.optimizely.com/js/17489381590.js: Get "https://cdn.optimizely.com/js/17489381590.js": remote error: tls: handshake failure
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/polyfills-42372ed130431b0a.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/polyfills-42372ed130431b0a.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/webpack-1f9fdb7f83b69652.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/webpack-1f9fdb7f83b69652.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/main-4dec6a02c9a12ec4.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/main-4dec6a02c9a12ec4.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/bossStyles-9dee18757acc6c58.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/bossStyles-9dee18757acc6c58.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/pages/_app-68678858c9b76931.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/pages/_app-68678858c9b76931.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/pages/%5B%5B...path%5D%5D-7963f074c3fc940d.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/chunks/pages/%5B%5B...path%5D%5D-7963f074c3fc940d.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/wikdEeonm82kEffKC0QHO/_buildManifest.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/wikdEeonm82kEffKC0QHO/_buildManifest.js
+Js found --> /nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/wikdEeonm82kEffKC0QHO/_ssgManifest.js
+Extracting -->  https://www.burberry.com/nrws/homepage/13c219b4c7bea89b4a657d5860b0ce403944d4b8/_next/static/wikdEeonm82kEffKC0QHO/_ssgManifest.js

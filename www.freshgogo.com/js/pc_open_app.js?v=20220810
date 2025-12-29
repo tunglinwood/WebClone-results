@@ -1,0 +1,146 @@
+$('.openapp_con_mask').click(function () {
+    $('.openapp_con_wrap').hide();
+})
+$('.open_app_close_js').click(function () {
+    $('.h5_open_app').hide();
+
+    var isShowOpenApp = "<?php echo isset($_COOKIE['isShowOpenApp'])?$_COOKIE['isShowOpenApp']:1;?>"; //设置了cookie
+    if (isShowOpenApp == 1) {  //没有设置cookie
+        "<?php setcookie('isShowOpenApp',0,time()+5,'/');?>"  //设置cookie
+    }
+
+})
+
+function compileStr(code) {
+    var c = String.fromCharCode(code.charCodeAt(0) + code.length);
+    for (var i = 1; i < code.length; i++) {
+        c += String.fromCharCode(code.charCodeAt(i) + code.charCodeAt(i - 1));
+    }
+    return escape(c);
+}
+
+function uncompileStr(code) {
+    code = unescape(code);
+    var c = String.fromCharCode(code.charCodeAt(0) - code.length);
+    for (var i = 1; i < code.length; i++) {
+        c += String.fromCharCode(code.charCodeAt(i) - c.charCodeAt(i - 1));
+    }
+    return c;
+}
+
+let CONFIG = {
+    android: 'https://www.freshgogo.com/pc/regw?type=3',
+    ios: 'https://www.freshgogo.com/pc/regw?type=1',
+    scheme: 'freshgogo://'
+};
+window.onload = function () {
+    let oBtn = document.getElementById('btn');
+    
+    // oBtn.addEventListener('click', function () {
+    //     const id = oBtn.getAttribute('data-id')
+    //     const pageLink = oBtn.getAttribute('data-page')
+    //     const aid = oBtn.getAttribute('data-aid')
+    //     var cid=id+"";
+    //     var cid_ec = compileStr(cid);
+    //     var aid_ec='';
+    //     if (aid) aid_ec = compileStr(aid+'')
+    //     var url = `freshgogo://?page=${pageLink}&cid=${cid_ec}&aid=${aid_ec}`;
+    //     CONFIG.scheme = pageLink ? url : 'freshgogo://'
+    //    openApp(CONFIG.scheme, goConfirmAddr)
+       
+    // });
+
+};
+// 判断是否在h5页面打开app代码 end
+
+/**
+ * 判断是否安装app
+ * @url ios,android 提供（打开app的链接）
+ * @callback （未安装app的回调）
+ * */
+function openApp(url, callback) {
+    let { isAndroid, isIOS, isIOS9 } = judgePhoneType();
+    if (isWeiXin()) {
+        $('.openapp_con_wrap').show();
+        return;
+    }
+
+    if (isAndroid || isIOS) {
+        let hasApp = true, t = 1000,
+            t1 = Date.now(),
+            ifr = document.createElement("iframe");
+        setTimeout(function () {
+            if (!hasApp) {
+                callback && callback()
+            }
+            document.body.removeChild(ifr);
+        }, 2000);
+
+        ifr.setAttribute('src', url);
+        ifr.setAttribute('style', 'display:none');
+        document.body.appendChild(ifr);
+
+        setTimeout(function () { //启动app时间较长处理
+            let t2 = Date.now();
+            if (t2 - t1 < t + 100) {
+                hasApp = false;
+            }
+        }, t);
+    }
+    if (isIOS9) {
+        location.href = url;
+        setTimeout(function () {
+            callback && callback()
+        }, 250);
+        // setTimeout(function () {
+        //     location.reload();
+        // }, 1000);
+    }
+}
+
+
+
+/**
+* 超时跳转h5页面
+* */
+function goConfirmAddr() {
+    let { isAndroid } = judgePhoneType();
+    window.location.href = !isAndroid ? CONFIG.ios : CONFIG.android;
+}
+/**
+ * 判断是否为微信浏览器
+ * 兼容ios
+ * */
+function isWeiXin() {
+    return /micromessenger/i.test(navigator.userAgent.toLowerCase()) || typeof navigator.wxuserAgent !== 'undefined'
+}
+/**
+ * 判断手机类型
+ * return [ isAndroid, isIOS, isIOS9 ]
+ * */
+function judgePhoneType() {
+    let isAndroid = false, isIOS = false, isIOS9 = false, version,
+        u = navigator.userAgent,
+        ua = u.toLowerCase();
+    //Android系统
+    if (u.indexOf('Android') > -1 || u.indexOf('Linux') > -1) {   //android终端或者uc浏览器
+        isAndroid = true
+    }
+    //ios
+    if (ua.indexOf("like mac os x") > 0) {
+        let regStr_saf = /os [\d._]*/gi;
+        let verinfo = ua.match(regStr_saf);
+        version = (verinfo + "").replace(/[^0-9|_.]/ig, "").replace(/_/ig, ".");
+    }
+    let version_str = version + "";
+    // ios9以上
+    if (version_str !== "undefined" && version_str.length > 0) {
+        version = parseInt(version);
+        if (version >= 8) {
+            isIOS9 = true
+        } else {
+            isIOS = true
+        }
+    }
+    return { isAndroid, isIOS, isIOS9 };
+}

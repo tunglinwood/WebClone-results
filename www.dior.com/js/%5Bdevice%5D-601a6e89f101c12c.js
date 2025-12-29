@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[8532],{9377:function(n,u,_){(window.__NEXT_P=window.__NEXT_P||[]).push(["/static/[device]",function(){return _(92580)}])},92580:function(n,u,_){"use strict";_.r(u),_.d(u,{__N_SSG:function(){return c}});var t=_(3060),c=!0;u.default=t.Z}},function(n){n.O(0,[3060,2888,9774,179],function(){return n(n.s=9377)}),_N_E=n.O()}]);

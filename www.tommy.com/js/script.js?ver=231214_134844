@@ -1,0 +1,85 @@
+/* ===============================================================
+ thTop scripts
+=============================================================== */
+
+window.onunload = function() {};
+
+let  thtop = function() {};
+
+thtop = {
+  newOn: function() {
+    // new on tommy
+    if($(".thTop-newOn").length > 0){
+
+      // change-background
+      var background_idx = [];
+      $('.thTop-newOn-list-item').each(function(i) {
+        var f = $(this).find('.thTop-newOn-list-item-img').find('img').attr('src');
+        background_idx.push(f);
+        var $elm = '<div class="thTop-newOn-bg" style="background-image:url(' + f + ')"></div>';
+        $('.thTop-newOn').append($elm);
+      });
+
+      $('.thTop-newOn-list-item').hover(function() {
+        $('.thTop-newOn-bg').eq($(this).index()).addClass('is_active').siblings().removeClass('is_active');
+      });
+      $('.thTop-newOn-bg').eq(0).addClass('is_active').siblings().removeClass('is_active');
+
+
+      // slider
+      var $original = $('.thTop-newOn-list').html();
+      $('.thTop-newOn-main').prepend('<ul class="thTop-newOn-slider">' + $original + '</ul>');
+
+      $('.thTop-newOn-slider').slick({
+        arrows: false,
+        infinite: true,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplaySpeed: 2500,
+        pauseOnHover: false,
+        pauseOnFocus: false
+      });
+
+      var startSlick_flag = false,
+          objTop = $('.thTop-newOn-slider').offset().top - ($(window).outerHeight() * .4);
+
+      function startSlick(){
+        var currentScrl = $(window).scrollTop();
+
+        if(!startSlick_flag && currentScrl > objTop){
+          $('.thTop-newOn-slider').slick('slickNext');
+          $('.thTop-newOn-slider').slick('slickPlay');
+          startSlick_flag = true;
+        }
+      }
+
+      $(window).on('load scroll', startSlick);
+
+    };
+
+  },
+
+  cookieMessage: function() {
+    // .thTop-cookie
+    // close btn
+    $(".thTop-cookie-close").on("click", function(){
+      $(this).closest(".thTop-cookie").hide();
+    });
+  }
+
+};
+
+$(function() {
+  thtop.cookieMessage();
+
+  // レコメンド表示後に呼び出す処理
+  Rtoaster.callback = function(e){
+    $(".thTop-newOn-list-item-inner").css({
+      "visibility": "visible"
+    });
+
+    if(!e){
+      thtop.newOn();
+    }
+  };
+});

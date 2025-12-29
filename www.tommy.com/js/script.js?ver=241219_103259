@@ -1,0 +1,82 @@
+const STORAGE_KEY_CHAT_BANNER = "chat_banner";
+
+class ChatBanner {
+  constructor() {
+    this.$chatBanner = $(".js-ChatBanner");
+    this.isClose = false;
+    this.stackCount = 0;
+
+    // ローカルストレージからデータをロード
+    const savedData = this.loadState();
+    if (savedData) {
+      this.isClose = savedData.isClose;
+      this.stackCount = savedData.stackCount;
+    }
+  }
+
+  /**
+   * 初期処理
+   * ・非表示登録から1~7回目のページでは非表示維持
+   * ・非表示登録から8回目以降のページでは非表示解除
+   */
+  init() {
+    if (this.isClose) {
+      this.stackCount++;
+      if (this.stackCount > 7) {
+        this.isClose = false;
+        this.stackCount = 0;
+      }
+    }
+    this.switchDisplay(this.isClose);
+    this.saveState();
+  }
+
+  /**
+   * 非表示登録
+   */
+  close() {
+    this.isClose = true;
+    this.stackCount = 0;
+    this.switchDisplay(this.isClose);
+    this.saveState();
+  }
+
+  /**
+   * 画面上の表示切り替え
+   * @param {boolean} isClose
+   */
+  switchDisplay(isClose) {
+    isClose ? this.$chatBanner.hide() : this.$chatBanner.show();
+  }
+
+  /**
+   * ローカルストレージから値を読み込む
+   * 見つからなければnullを返す
+   * @returns {object|null}
+   */
+  loadState() {
+    const chatBannerJson = localStorage.getItem(STORAGE_KEY_CHAT_BANNER);
+    return chatBannerJson ? JSON.parse(chatBannerJson) : null;
+  }
+
+  /**
+   * ローカルストレージに現在の状態を保存
+   */
+  saveState() {
+    const chatBannerData = {
+      isClose: this.isClose,
+      stackCount: this.stackCount,
+    };
+    localStorage.setItem(STORAGE_KEY_CHAT_BANNER, JSON.stringify(chatBannerData));
+  }
+}
+
+$(function () {
+  const chatBanner = new ChatBanner();
+
+  chatBanner.init();
+
+  $(".js-ChatBanner-btnClose").click(function () {
+    chatBanner.close();
+  });
+});

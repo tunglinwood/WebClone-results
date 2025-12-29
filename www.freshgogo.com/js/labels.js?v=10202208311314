@@ -1,0 +1,31 @@
+// 替换广告语
+function labelsFn(data,t,adv_str) {
+  try {
+   
+    if (data.length == 0) {
+     
+      if (t=='' && adv_str) {
+        return  '<div class="activity_adv" style="height:23px">' + adv_str+ '</div>'
+      } else {
+        return '<div style="height:23px"></div>';
+      }  
+    }
+    let newData = '';
+    if (data.length >= 2) {
+      newData = data.slice(0,1)
+    } else {
+      newData = data
+    }
+    let labels_html = ''
+    newData.forEach((item, index) => {
+      let labels_style = index == 0 ? `background:#F9EEFF;color:#333333;padding:1px 3px;` : `background:#F9EEFF;color:#333333;padding:1px 3px;`;
+       
+      labels_html += `
+      <span style="margin-right:${index == data.length - 1 ? '0' : '5px'};font-size:12px;${labels_style}">${item['name' + t]}</span>
+    `
+    })
+    return `<div style="display:flex;align-items: center;flex-wrap: wrap;height:23px">${labels_html}</div>`
+  }catch(err) {
+    
+  }
+}

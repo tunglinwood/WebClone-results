@@ -1,0 +1,72 @@
+var __SHARK_REPORT_KEY__,pageid;
+(function(){try{if (location.host.toLowerCase().indexOf('localhost') < 0 &&
+  location.host.toLowerCase().indexOf('.dev.') < 0 &&
+  window.Worker && window.URL && window.Blob && window.Set && window.requestIdleCallback && !__SHARK_REPORT_KEY__) {
+  var pageEle = document.getElementById('page_id');
+  pageid = (pageEle && pageEle.value) || '';
+  var _history_set = new Set(),_key_cache = [],tripHost = 'dynamic';
+  if (tripHost === 'dynamic') {tripHost = (/pro_ctripwireless|ctrip_ctripwireless/.test(navigator.userAgent.toLowerCase()) || /(ctrip|ctripcorp|lvtds)\.com/.test(location.host)) ? 'https://www.ctrip.com' : 'https://www.trip.com';}
+  function __SHARK_REPORT_WORKER__(tripHost) {
+    var xmlHttp = new XMLHttpRequest(),xmlHttp2 = new XMLHttpRequest(),history_set = new Set(),keyinfo_cache = [],ctx = {};
+    onmessage = function (e) {try{
+      if (e.data.ctx) {ctx = e.data.ctx}
+      if (e.data && e.data.list) {var list = e.data.list || [];for(let i=0;i<list.length;i++) {if (!history_set.has(list[i])) {keyinfo_cache.push(list[i]);history_set.add(list[i]);}}
+      } else {if (history_set.size < 5000 && !history_set.has(e.data)) {keyinfo_cache.push(e.data);history_set.add(e.data);}}
+    }catch(e){}};
+    setInterval(function () {
+      if (xmlHttp !== null && xmlHttp2 !== null && keyinfo_cache.length > 0) {
+        try {
+          var undefinedKeys = [], recentUsedKeys= [];
+          keyinfo_cache.forEach(function (key) {if (key[0] !== '!') {recentUsedKeys.push(key);} else {undefinedKeys.push(key.substr(1));}});
+          if (recentUsedKeys.length) {
+            xmlHttp.open("POST", tripHost + "/m/i18n/ReportRecentUsedKey.html", true);xmlHttp.setRequestHeader("content-type", "application/json;charset=utf-8");
+            if(ctx.url) xmlHttp.setRequestHeader("x-shark-url", ctx.url);if(ctx.cookie) xmlHttp.setRequestHeader("x-shark-cookie", ctx.cookie);
+            xmlHttp.send(JSON.stringify(recentUsedKeys));
+          }
+          if (undefinedKeys.length) {
+            xmlHttp2.open("POST", tripHost + "/m/i18n/ReportUndefinedKeys.html", true);xmlHttp2.setRequestHeader("content-type", "application/json;charset=utf-8");
+            if(ctx.url) xmlHttp2.setRequestHeader("x-shark-url", ctx.url);if(ctx.cookie) xmlHttp2.setRequestHeader("x-shark-cookie", ctx.cookie);
+            xmlHttp2.send(JSON.stringify(undefinedKeys));
+          }
+          keyinfo_cache = [];
+        } catch(e){}
+      }
+    }, 5000);
+  }
+  var reportKeyWorker = new Worker(URL.createObjectURL(new Blob(['(' + __SHARK_REPORT_WORKER__.toString() + ')(' + "'" + tripHost + "'" + ')'])));
+  var _addKey = function(key) {if (!_history_set.has(key)) {_key_cache.push(key);_history_set.add(key);}}
+  var _pmKeys = function () {if (_key_cache && _key_cache.length > 0) {if(_key_cache.length < 5000) {reportKeyWorker.postMessage({list: _key_cache, ctx:{cookie:document.cookie,url:location.href}});_key_cache = [];}else{_key_cache = [];_history_set = new Set();}}}
+  __SHARK_REPORT_KEY__ = {addKey: _addKey};setInterval(function(){requestIdleCallback(_pmKeys)}, 800);
+}}catch(e){}})();
+;(function (name, definition) {
+  var LANGUAGE = {"key_guest_popup_title":"Become a Member to Access Savings","key_guest_popup_btn":"Register Now","key_unlogin_popup_title":"Sign in to access member rates","key_guest_popup_subtitle":"Become a member to access exclusive member discounts of up to 50% and earn Trip Coins when you book.","key_guest_popup_coins_subtitle":"Become a member to claim {0} Trip Coins ({1}). Trip Coins can be used to save instantly on your next booking.","key_unlogin_popup_btn":"Sign In or Register"};
+  if (!window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__) {window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__ = {};}
+  if (!window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__['i18n_33000012']) {window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__['i18n_33000012'] = LANGUAGE;}
+  else {
+    if (typeof Object.assign !== 'function') {for (var key in LANGUAGE) {window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__['i18n_33000012'][key] = LANGUAGE[key];}}
+    else {window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__['i18n_33000012'] = Object.assign(window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__['i18n_33000012'],LANGUAGE)}
+  }
+  var hasDefine = typeof define === 'function' && define.amd,hasExports = typeof module !== 'undefined' && module.exports;
+  if (hasDefine) {if (!window.__shark_app_defined) {define(definition);window.__shark_app_defined = true;}define('i18n_33000012', definition);}
+  else if (hasExports) {module.exports = definition();} else if (this) {this[name] = definition();} else {window[name] = definition();}
+})('i18n_33000012', function () {
+  var LANGUAGE = window.__SHARK_ARES_SDK_INTERNAL_RESOURCE__['i18n_33000012'];
+  if (typeof Proxy === 'function') {
+    var LANGUAGE_PROXY = new Proxy(LANGUAGE, {
+      get: function (target, property) {
+        if (typeof property === 'symbol') {return property;}
+        else if (property in target) {
+          if(__SHARK_REPORT_KEY__){__SHARK_REPORT_KEY__.addKey("33000012|en-XX|" + property + (pageid ? '|' + pageid : ''));}
+          return target[property];
+        } else {
+          
+          if(__SHARK_REPORT_KEY__ && property){__SHARK_REPORT_KEY__.addKey("!33000012|en-XX|" + property + (pageid ? '|' + pageid : ''));}
+          return null;
+        }
+      },
+      set: function (target, property, value){target[property] = value;return true;}
+    });
+    return LANGUAGE_PROXY;
+  }
+  return LANGUAGE;
+});

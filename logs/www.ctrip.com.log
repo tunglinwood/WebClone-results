@@ -1,0 +1,128 @@
+Downloading main HTML from: https://www.ctrip.com
+Extracting HTML from -->  https://www.ctrip.com
+Css found --> https://ws-s.tripcdn.cn/NFES/mfe_hotelSearchV1/1726724617685/hotelSearchV1.css
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_hotelSearchV1/1726724617685/hotelSearchV1.css
+Css found --> https://ws-s.tripcdn.cn/NFES/mfe_marketAdvert/1744009470012/marketAdvert.css
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_marketAdvert/1744009470012/marketAdvert.css
+Css found --> //webresource.c-ctrip.com/NFES/mfe_travelMap/1761035706085/travelMap.css
+Extracting -->  https://webresource.c-ctrip.com/NFES/mfe_travelMap/1761035706085/travelMap.css
+Css found --> https://ws-s.tripcdn.cn/NFES/mfe_platformAdvertStairs/1766669354757/platformAdvertStairs.css
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_platformAdvertStairs/1766669354757/platformAdvertStairs.css
+Css found --> https://ws-s.tripcdn.cn/NFES/mfe_marketPlayer/1742882593896/marketPlayer.css
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_marketPlayer/1742882593896/marketPlayer.css
+Css found --> https://ws-s.tripcdn.cn/NFES/mfe_platformSeoFoot/1749709256172/platformSeoFoot.css
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_platformSeoFoot/1749709256172/platformSeoFoot.css
+Css found --> https://ws-s.tripcdn.cn/NFES/mfe_businessTravelBlock/1706010422857/businessTravelBlock.css
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_businessTravelBlock/1706010422857/businessTravelBlock.css
+Css found --> //webresource.c-ctrip.com/NFES/mfe_businessAdvBlock/1705041006662/businessAdvBlock.css
+Extracting -->  https://webresource.c-ctrip.com/NFES/mfe_businessAdvBlock/1705041006662/businessAdvBlock.css
+Css found --> https://ws-s.tripcdn.cn/modules/gcc/online-globalsearch/allsearchbar.803d5ef74d4cb206fd21496b09c9d66a.css
+Extracting -->  https://ws-s.tripcdn.cn/modules/gcc/online-globalsearch/allsearchbar.803d5ef74d4cb206fd21496b09c9d66a.css
+Js found --> https://ws-s.tripcdn.cn/modules/gcc/online-globalsearch/allsearchbar.b50e4392f4c37ef0b6d7efcdc2b04453.js
+Extracting -->  https://ws-s.tripcdn.cn/modules/gcc/online-globalsearch/allsearchbar.b50e4392f4c37ef0b6d7efcdc2b04453.js
+Js found --> https://ws-s.tripcdn.cn/ares/api/cc?f=locale%2Fv2%2F6001%2Fzh-CN.js%2C%2Flocale%2Fv2%2F6002%2Fzh-CN.js%2C%2Flocale%2Fv2%2F330153%2Fzh-CN.js&etagc=b1c7f035a99356024547050a890a285a&t=1732268213592
+Extracting -->  https://ws-s.tripcdn.cn/ares/api/cc?f=locale%2Fv2%2F6001%2Fzh-CN.js%2C%2Flocale%2Fv2%2F6002%2Fzh-CN.js%2C%2Flocale%2Fv2%2F330153%2Fzh-CN.js&etagc=b1c7f035a99356024547050a890a285a&t=1732268213592
+Js found --> https://ws-s.tripcdn.cn/modules/ubt/websdk/ubt.minl.b108d9fffc2a18143667489223dc888f.js
+Extracting -->  https://ws-s.tripcdn.cn/modules/ubt/websdk/ubt.minl.b108d9fffc2a18143667489223dc888f.js
+Js found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/polyfills.3dcf5390f23febc1e25ddef2881dd1c6.js
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/polyfills.3dcf5390f23febc1e25ddef2881dd1c6.js
+Js found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/react.d19645b8274201426b0a352a7cd812ee.js
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/react.d19645b8274201426b0a352a7cd812ee.js
+Js found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/commons.2c7e68cc611945f6d7f3e54a9aeb3104.js
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/commons.2c7e68cc611945f6d7f3e54a9aeb3104.js
+Js found --> //static.tripcdn.com/packages/market/mkt-union-tracing/*/ResUnionOnline/float/pcfloat.min.js
+Extracting -->  https://static.tripcdn.com/packages/market/mkt-union-tracing/*/ResUnionOnline/float/pcfloat.min.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_compose/1766393842757/compose.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_compose/1766393842757/compose.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_hotelSearchV1/1726724617685/hotelSearchV1.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_hotelSearchV1/1726724617685/hotelSearchV1.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_marketAdvert/1744009470012/marketAdvert.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_marketAdvert/1744009470012/marketAdvert.js
+Js found --> //webresource.c-ctrip.com/NFES/mfe_travelMap/1761035706085/travelMap.js
+Extracting -->  https://webresource.c-ctrip.com/NFES/mfe_travelMap/1761035706085/travelMap.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_platformAdvertStairs/1766669354757/platformAdvertStairs.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_platformAdvertStairs/1766669354757/platformAdvertStairs.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_marketPlayer/1742882593896/marketPlayer.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_marketPlayer/1742882593896/marketPlayer.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_platformSeoFoot/1749709256172/platformSeoFoot.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_platformSeoFoot/1749709256172/platformSeoFoot.js
+Js found --> https://ws-s.tripcdn.cn/NFES/mfe_businessTravelBlock/1706010422857/businessTravelBlock.js
+Extracting -->  https://ws-s.tripcdn.cn/NFES/mfe_businessTravelBlock/1706010422857/businessTravelBlock.js
+Js found --> //webresource.c-ctrip.com/NFES/mfe_businessAdvBlock/1705041006662/businessAdvBlock.js
+Extracting -->  https://webresource.c-ctrip.com/NFES/mfe_businessAdvBlock/1705041006662/businessAdvBlock.js
+Js found --> https://ws-s.tripcdn.cn/modules/ares/nfes-libs/webvitals.es5.27aa96d584f94cd04ce0f9c4b6002ff8.js
+Extracting -->  https://ws-s.tripcdn.cn/modules/ares/nfes-libs/webvitals.es5.27aa96d584f94cd04ce0f9c4b6002ff8.js
+Img found --> //ws-s.tripcdn.cn/modules/nfes/pc-home/ie-update-code.f468dc849ab8de8d4e8d55e219fb0ed7.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/ie-update-code.f468dc849ab8de8d4e8d55e219fb0ed7.png
+Img found --> https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripplanner_bg.png
+Extracting -->  https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripplanner_bg.png
+Img found --> https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripplanner_icon.png
+Extracting -->  https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripplanner_icon.png
+Img found --> https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripplanner_arrow.png
+Extracting -->  https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripplanner_arrow.png
+Img found --> https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripmap_bg.png
+Extracting -->  https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripmap_bg.png
+Img found --> https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripmap_icon.png
+Extracting -->  https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripmap_icon.png
+Img found --> https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripmap_arrow.png
+Extracting -->  https://pages.ctrip.com/cct-map/xtaro-map/ctrip_index/tripmap_arrow.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/groupBorder.c89afe410e3f0fcd6f8731e61f6bfaa5.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/groupBorder.c89afe410e3f0fcd6f8731e61f6bfaa5.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/group.912b559b491ae7f4c9feddabdabec74f.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/group.912b559b491ae7f4c9feddabdabec74f.png
+Img found --> https://dimg04.c-ctrip.com/images/100p0b00000057x0o1540_C_160_160.jpg
+Extracting -->  https://dimg04.c-ctrip.com/images/100p0b00000057x0o1540_C_160_160.jpg
+Img found --> https://dimg04.c-ctrip.com/images/0305w12000ljsrlanEA13_C_160_160.jpg
+Extracting -->  https://dimg04.c-ctrip.com/images/0305w12000ljsrlanEA13_C_160_160.jpg
+Img found --> https://dimg04.c-ctrip.com/images/0301112000n0gtnb4EB26_C_160_160.jpg
+Extracting -->  https://dimg04.c-ctrip.com/images/0301112000n0gtnb4EB26_C_160_160.jpg
+Img found --> https://dimg04.c-ctrip.com/images/0300j12000lc0m09pAC6D_C_160_160.jpg
+Extracting -->  https://dimg04.c-ctrip.com/images/0300j12000lc0m09pAC6D_C_160_160.jpg
+Img found --> https://dimg04.c-ctrip.com/images/0306e12000lc158u715D8_C_160_160.jpg
+Extracting -->  https://dimg04.c-ctrip.com/images/0306e12000lc158u715D8_C_160_160.jpg
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/flightBorder.275bf2a7fe3d83306f3526f92f234cc6.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/flightBorder.275bf2a7fe3d83306f3526f92f234cc6.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/flight.3f9b3de3d7f758268b54ffe8b14b9660.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/flight.3f9b3de3d7f758268b54ffe8b14b9660.png
+Img found --> https://pic.c-ctrip.com/flight/fuzzy/HGH/640.jpg
+Extracting -->  https://pic.c-ctrip.com/flight/fuzzy/HGH/640.jpg
+Img found --> https://pic.c-ctrip.com/flight/fuzzy/NKG/640.jpg
+Extracting -->  https://pic.c-ctrip.com/flight/fuzzy/NKG/640.jpg
+Img found --> https://pic.c-ctrip.com/flight/fuzzy/HFE/640.jpg
+Extracting -->  https://pic.c-ctrip.com/flight/fuzzy/HFE/640.jpg
+Img found --> https://pic.c-ctrip.com/flight/fuzzy/DLC/640.jpg
+Extracting -->  https://pic.c-ctrip.com/flight/fuzzy/DLC/640.jpg
+Img found --> https://pic.c-ctrip.com/flight/fuzzy/CGO/640.jpg
+Extracting -->  https://pic.c-ctrip.com/flight/fuzzy/CGO/640.jpg
+Img found --> 
+Extracting -->  https://www.ctrip.com/
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> //ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> //ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> //ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Img found --> https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png
+Extracting -->  https://ws-s.tripcdn.cn/modules/nfes/pc-home/placeholder.927af9f5a541c7f25fdec4fc3b3e9f98.png

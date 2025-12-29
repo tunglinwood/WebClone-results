@@ -1,0 +1,1 @@
+.play-button.svelte-ugftet{background-color:var(--play-btn-bg);color:var(--play-btn-color)}.with-hover.svelte-ugftet:hover,button:hover .play-button-child.with-hover{transform:translate(-50%,-50%) scale(var(--play-btn-hover-scale, 1.25))}

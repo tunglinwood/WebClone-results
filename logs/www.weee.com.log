@@ -1,0 +1,3 @@
+Downloading main HTML from: https://www.weee.com
+Extracting HTML from -->  https://www.weee.com
+2025/12/29 13:42:04 "https://www.weee.com": failed to download main HTML: failed to GET HTML: Get "https://www.weee.com": dial tcp: lookup www.weee.com on 127.0.0.53:53: no such host

@@ -1,0 +1,263 @@
+function mark_discount_fun(origin_price,now_price){
+    if(origin_price == 0){
+        return 0;
+    }
+    var discount_price = (origin_price - now_price)/origin_price;
+    var mark_discount = parseInt(discount_price*100);
+    return mark_discount;
+}
+
+function toSpecialLink(pc_type_id,pc_type,pc_link){
+    if(pc_type*1==1){
+         window.location.href = "/pc/promotion?targatye=allSub&id=" + pc_type_id;
+    }else if(pc_type*1==2){
+        window.location.href = pc_link;
+    }else if(pc_type*1==9){
+        window.location.href = "/pc/grocery?id=" + pc_type_id + "&targatye=category";
+    }else if(pc_type*1==10){
+        window.location.href = "/pc/picWord?id=" + pc_type_id;
+    }else if(pc_type*1==11){
+        window.location.href = "/pc/picSpecialList?id=" + pc_type_id;
+    }else if(pc_type*1==15){
+        window.location.href = "/pc/recipelist?id=" + pc_type_id;
+    }else if(pc_type*1==16){
+        window.location.href = "/pc/recipedetail?id=" + pc_type_id;
+    }
+    
+}
+
+function getAllUnReadNum(){
+    return new Promise((resolve, reject)=>{
+            pc.jqget({
+                url: '/user/GetUnReadNums20220713',
+                debug: false,
+                },function(ret){
+                    if(ret.status == 1){
+                        resolve(ret);
+                    }
+                })
+    })
+}
+
+
+(function(window){
+    var f = {};
+    f.jqget = function(params, fnSuc){
+        
+        var address_zipcode = $ls('order').get('address_zipcode');
+        var o = {
+            url : '',
+            values : '',
+            loading : false,
+            debug : false,
+            toast: false,
+            reload: false,
+        };
+        //合并JSON对象
+        o = $.extend(o,params);
+        // console.log(JSON.stringify(o))
+        
+        if(o.url.indexOf("?") > 0){
+            o.url = o.url + "&zipcode="+address_zipcode; 
+        }else{
+            o.url = o.url + "?zipcode="+address_zipcode; 
+        }
+        
+        $.ajax({
+                url: '/interface'+o.url,
+                type:"get",
+                data:o.values,
+                dataType:"json",
+//                async:false,
+                success:function(ret){
+                    fnSuc && fnSuc(ret);
+                    return false;
+                },
+                error:function(ret){
+                    
+                }
+        });
+
+    };
+    /*
+     * jqpost，通常用于提交数据
+     * @param params json
+     * @param fnSuc  function
+    */
+    f.jqpost = function(params,fnSuc){
+        var is_async = true;
+        if(params.async === false){
+            is_async = false;
+        }
+        var address_zipcode = $ls('order').get('address_zipcode');
+        params.values.zipcode = address_zipcode;
+        var o = {
+            url : '',
+            values : {},
+            files : {},
+            loading : false,
+            debug : false,
+            toast : false
+        };
+        //合并JSON对象
+        o = $.extend(o,params);
+        //是否显示等待框
+        
+        $.ajax({
+                url: '/interface'+o.url,
+                type:"post",
+                data:o.values,
+                dataType:"json",
+                async: is_async,
+                success:function(ret){
+                    fnSuc && fnSuc(ret);
+                },
+                error:function(err){
+                   
+                }
+        });
+    };
+    
+    f.getConponPop = function(id,isindex,callback){
+        console.log('id=='+id+',isindex='+isindex);
+        var user_id = this.getUserid();
+        pc.jqget({url: '/pcindex/IndexModalReceive?id='+id+'&userid='+user_id+'&is_index_receive='+isindex},function(res){
+            callback();
+        });
+    },
+    
+    f.getUserid = function(){
+        var userinfo = $ls('ls').get('user_info');
+        if(userinfo == "" || userinfo == null){
+            return 0;
+        }else{
+            this.userid = userinfo.id;
+            return userinfo.id;
+        }
+    },
+    f.registerSuccessMask = function(){
+        // $lsSignal.remove('ls');
+        var registermask = $ls('ls').get('registermask');
+        if(registermask){
+            console.log(new Date().getTime()-registermask.time)
+        }
+        if(registermask && registermask.isinit == 1 && (new Date().getTime()-registermask.time)<3600*1000*24*7){
+            pc.jqget({
+                url: '/pcindex/Sysconfig',
+                toast: false,
+                reload: true
+            }, function(ret) {
+                if(ret.status == 1){
+                    // console.log(JSON.stringify(ret)+'=Sysconfig');
+                    if(ret.data['reg_voucher_reminder'+t] != ''){
+                        var contentHtml = '<div class="freeShipping"><img width="100%" class="freeShippingimg freeShippingimgJs" src="'+ret.data['reg_voucher_reminder'+t] +'" /><div class="ebot ebotJs tc"><img src="/m/cssjs/img/envelopes/bot.png" style="margin:0 auto;width:50%"/></div></div>';
+                        console.log(contentHtml+'=contentHtml');
+                        $('.indexRegisPop').html(contentHtml);
+                        setTimeout(function(){
+                             $('.indexRegisPop,.indexRegisMask').show(); 
+                             $ls('ls').set('registermask', {"isinit":0,"time":new Date().getTime()});
+                             $ls('is_time').set('old_time',new Date().getTime());
+                        },5000)
+                        
+                       $(".ebotJs").click(function() {
+                            $('.indexRegisPop,.indexRegisMask').hide();
+                            
+                       });
+                       $(".freeShippingimgJs").on('click',function() {
+                            $('.indexRegisPop,.indexRegisMask').hide();
+                       });   
+                    }
+                }
+            })
+        }
+    },
+    f.regJudgeTel = function(params,callback){
+        pc.jqpost({
+            url: '/third/regJudgeTel',
+            values: params,
+            debug:false
+        },function(res){
+            callback(res);
+        });
+    },
+    
+    f.renderGoods = function(th_id,themer_goods){
+        var li_html = '';
+        var origin_price = '$' + themer_goods['original_price'];
+        if (themer_goods['original_price'] == 0 || parseFloat(themer_goods['original_price']) < parseFloat(themer_goods['price'])) {
+            origin_price = '';
+        }
+                
+                               
+        var html_price = '';
+        if (themer_goods.is_plus == 1 && parseFloat(themer_goods['plus_price']) <= parseFloat(themer_goods['price'])) {
+                               
+            var html_price = '<div class="vip_of_h"><div class="activity_vip"><em>$</em><span class="activity_vip_price">' + themer_goods['plus_price'] + '</span></div></div>';
+        } else {
+            // if (lang_type == 'zh') {
+            //     var html_price = '<div class="activity_adv">' + themer_goods['adv_str'] + '</div>';
+            // } else {
+            //     var html_price = '<div class="activity_adv"></div>';
+            // }
+            var html_price = labelsFn(themer_goods.labels,t, themer_goods['adv_str'])
+        }
+        html_price += '<div class="price"><em><i>$</i>' + themer_goods['price'] + '</em><s>' + origin_price + '</s></div>';
+                               
+                               
+        //是否大包装
+        var html_valuepack = '';
+        if (themer_goods.is_value_pack == 1 && themer_goods.value_pack_price != '') {
+            var html_valuepack = '<span class="valuepack">' + themer_goods.value_pack_price + '</span>';
+        } else {
+            var html_valuepack = '';
+        }
+        // 感恩节促销标签添加===============js_start
+        var html_sale = '';
+        if (themer_goods.mark_type == 1) {
+            var mark_discount = mark_discount_fun(themer_goods['original_price'], themer_goods['price']);
+            if (mark_discount < 5) {
+                var html_sale = '';
+            } else {
+                var html_sale = '<span class="sale_off">' + mark_discount + '% OFF</span>';
+            }
+        } else if (themer_goods['mark_img'+t] != '') {
+            var html_sale = '<img src="' + themer_goods['mark_img'+t] + '" height="20px" class="sale3"/>';
+        }
+                               
+        // 是否设置了标题图片
+        var h3_mark = '';
+        var h3_mark_src = themer_goods['namelabel' + t];
+        if (h3_mark_src != '') {
+            h3_mark += '<img src="' + h3_mark_src + '"/>';
+            // h3_mark += '<img src="/PcImages/h4_img1.png"/>';
+        }
+        if(th_id<5){
+           var img_html = '<img class="sku_pic" src="'  + themer_goods['logo' + t] + '" data-src="/images/commodity_default.jpg" alt="">'
+        }else{
+            var img_html = '<img class="sku_pic" data-src="'+ themer_goods['logo' + t] + '" alt="">'
+        }
+        // 感恩节促销标签添加==============js_end
+        li_html += '<li>' +
+            '<div class="goods_img">' +
+            '<a href="/pc/goodsDescribe?id=' + themer_goods.id + '">' +
+                img_html +
+                '<span class="success_addCart">' + lang.add_cart_succ[lang_type] + '</span>' + html_sale + html_valuepack +
+                '</a>' +
+                '</div>' +
+                '<div class="plates-goods clearfix">' +
+                '<div class="goods_info_text">' +
+                '<a href="/pc/goodsDescribe?id=' + themer_goods.id + '" class="h3_mark name chinaName" data-toggle="tooltip" data-placement="bottom" title="'+themer_goods['name' + t]+' '+themer_goods['summary' + t]+'">' + h3_mark + themer_goods['name' + t] + '<em>&nbsp;</em>' + themer_goods['summary' + t] + '</a>' +
+                    html_price +
+                    '</div>' +
+                    '<div class="cart_logo" data-max=' + themer_goods.max_quantity + ' data-commodity_id="' + themer_goods.id + '" data-commodity_price="' + themer_goods.price + '"><span class="buy_num" style="display:' + (cartNum(themer_goods.id) > 0 ? 'block' : 'none') + '">' + cartNum(themer_goods.id) + '</span><img src="/PcImages/qilin/index_cart_logo.png?v=212" alt=""></div>' +
+                    '</div>' +
+                    '</li>';
+        return li_html;
+    }
+
+ window.pc = f;
+})(window);
+
+
+
+

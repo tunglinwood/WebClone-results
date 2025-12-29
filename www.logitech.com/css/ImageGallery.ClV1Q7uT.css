@@ -1,0 +1,1 @@
+.image.svelte-a89vwc{width:calc((100% - var(--gap-total)) / var(--columns))}.image-container.svelte-a89vwc{--columns: 1;--gap-total: calc(var(--gutter) * (var(--columns) - 1))}@media (min-width: 640px){.image-container.svelte-a89vwc{--columns: 2}}

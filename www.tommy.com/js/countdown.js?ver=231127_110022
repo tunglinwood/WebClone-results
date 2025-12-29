@@ -1,0 +1,52 @@
+$(function() {
+    countDown();
+  });
+  function countDown() {
+  var startDateTime = new Date();
+  var endDateTime = new Date("December 1,2023 00:00:00");
+  var left = endDateTime - startDateTime;
+  var a_day = 24 * 60 * 60 * 1000;
+
+// 期限から現在までの『残時間の日の部分』
+  var d = Math.floor(left / a_day) 
+
+// 期限から現在までの『残時間の時間の部分』
+  var h = Math.floor((left % a_day) / (60 * 60 * 1000)) 
+
+// 残時間を秒で割って残分数を出す。
+// 残分数を60で割ることで、残時間の「時」の余りとして、『残時間の分の部分』を出す
+  var m = Math.floor((left % a_day) / (60 * 1000)) % 60 
+
+// 残時間をミリ秒で割って、残秒数を出す。
+// 残秒数を60で割った余りとして、「秒」の余りとしての残「ミリ秒」を出す。
+// 更にそれを60で割った余りとして、「分」で割った余りとしての『残時間の秒の部分』を出す
+  var s = Math.floor((left % a_day) / 1000) % 60 % 60 
+
+//2桁表示  
+  var day = ("00" + d).substr(-2);
+  var hour = ("00" + h).substr(-2);
+  var minute = ("00" + m).substr(-2);
+  var seconds = ("00" + s).substr(-2);
+  
+//phpに反映
+  $("#TimeLeft_d").text(day);
+  $("#TimeLeft_h").text(hour);
+  $("#TimeLeft_m").text(minute);
+  $("#TimeLeft_s").text(seconds);
+	  
+  $("#TimeLeft_d_sp").text(day);
+  $("#TimeLeft_h_sp").text(hour);
+  $("#TimeLeft_m_sp").text(minute);
+  $("#TimeLeft_s_sp").text(seconds);
+	  
+    setTimeout('countDown()', 1000);
+	  
+  //０になった時
+  if(left <= 0){
+	  $(".timer").css({'cssText': 'display: none !important;'});
+  }	  
+  }
+
+
+
+  /*$("#TimeLeft").text(d + '日' + h + '時間' + m + '分' + s + '秒！');*/

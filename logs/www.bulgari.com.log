@@ -1,0 +1,3 @@
+Downloading main HTML from: https://www.bulgari.com
+Extracting HTML from -->  https://www.bulgari.com
+2025/12/29 13:31:54 "https://www.bulgari.com": failed to download main HTML: failed to GET HTML: Get "https://www.bulgari.com": stream error: stream ID 1; INTERNAL_ERROR; received from peer

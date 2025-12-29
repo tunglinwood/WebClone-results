@@ -1,0 +1,46 @@
+@charset "UTF-8";
+nav.tabs{
+  flex-basis:100%;
+  width:100%;
+  min-width:100%;
+  margin:20px 0;
+}
+nav.tabs > .tabs--primary,
+nav.tabs > .primary{
+  display:flex;
+  flex-direction:row;
+  flex-wrap:wrap;
+  flex-basis:auto;
+  list-style:none;
+}
+nav.tabs > .tabs--primary li,
+nav.tabs > .primary li{
+  padding-right:30px;
+}
+nav.tabs > .tabs--primary a,
+nav.tabs > .primary a{
+  text-decoration:none;
+}
+
+#toolbar-administration .toolbar-bar .toolbar-icon-home:before{
+  background-image:url(../../../../core/misc/icons/bebebe/house.svg);
+}
+#toolbar-administration .toolbar-bar .toolbar-icon-home:active:before, #toolbar-administration .toolbar-bar .toolbar-icon-home.is-active:before{
+  background-image:url(../../../../core/misc/icons/ffffff/house.svg);
+}
+#toolbar-administration .toolbar-menu > .menu-item.menu-item--front .toolbar-icon-admin-toolbar-tools-help:before{
+  background-image:url("../logo_camp.svg");
+  width:50px;
+}
+#toolbar-administration .toolbar-menu > .menu-item.menu-item--front .toolbar-icon-admin-toolbar-tools-help:active:before{
+  background-image:url("../logo_camp.svg");
+}
+@media only screen and (min-width: 60em){
+  #toolbar-administration .toolbar-menu > .menu-item--front a{
+    min-width:80px;
+  }
+}
+
+.toolbar-oriented .toolbar-bar{
+  z-index:9999;
+}

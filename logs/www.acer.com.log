@@ -1,0 +1,3 @@
+Downloading main HTML from: https://www.acer.com
+Extracting HTML from -->  https://www.acer.com
+2025/12/29 13:37:45 "https://www.acer.com": failed to download main HTML: failed to GET HTML: Get "https://www.acer.com": stream error: stream ID 1; INTERNAL_ERROR; received from peer

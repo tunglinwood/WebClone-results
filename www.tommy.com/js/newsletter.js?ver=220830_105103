@@ -1,0 +1,141 @@
+  $(function () {
+    let $header = $(".lHeader");
+    let $nav = $(".lHeader-nav.isPc"); //saleからadaptiveまでのnav
+    let $submenu = $nav.find(".lHeader-nav-sub");
+    let $menuBtn = $nav.find("[data-submenu]");
+
+    let state = false;
+
+    // newsletter
+    $(".newsletter").on("click", function () { //data-submenu-other属性を持つ全ての要素について、クリック時
+      let menuBtn_data = $("[data-submenu-other]").attr("data-submenu-other"); 
+		//[data-submenu-other]属性をもつ全ての要素がdata-submenu-other属性(=値:newsletter)を取得
+      let $submenu_id = $nav.find("[data-submenu-other-id=" + menuBtn_data + "]"); 
+		//sale以降のナビがdata-submenu-other-id = newsletterに一致する要素を参照する
+
+      // クリックした要素が[data-submenu-other]の値を持っている & otherサブメニューが開いていない場合
+      if (menuBtn_data !== undefined && state == false) {
+        // navを隠し、newsletterを表示
+        $header.addClass("lHeader_otherOpen"); //lHeaderにlHeader_otherOpenを付与
+        new TimelineMax().to($nav, .3, {
+          top: -60
+        });
+        $submenu_id.addClass("lHeader-nav-subOther_active"); //メインナビに「newsletterが開くよ」を付与
+
+        state = true;
+      } else {
+        // navの位置を戻し、newsletterを非表示
+        $submenu_id.removeClass("lHeader-nav-subOther_active");
+        new TimelineMax().to($nav, .3, {
+          top: 0
+        }, .5);
+        $header.removeClass("lHeader_otherOpen");
+
+        state = false;
+      }
+		
+	  // SP
+  // ナビ
+  /*$(function () {*/
+    // グロナビ
+		
+//	  $(".lHeader").toggleClass("lHeader_open");
+//	  $(".pt-sp-header").toggleClass("body_fixed");
+//	  $(".lHeader-search").css("hight","auto");
+		
+//      let $this = $(this); /*クリックした要素*/
+ //     let subData = $this.attr("data-submenu"); /*data-submenu属性=newsletterを取得*/
+ //     let $subId = $("[data-submenu-id=" + subData + "]"); /*上記で取得した属性と一致するdata-submenu-id*/
+ //     let $thisId = $this.closest("[data-submenu-id]");/*直近のdata-submenu-id属性を持つ親要素=mainを取得*/
+
+  //    if (subData !== undefined) { /*data-submenu属性が見つかったら*/
+  //      $subId
+  //       .removeClass("lHeader-nav-level_inactive") /*data-submenu-idからinactiveを除く*/
+  //        .addClass("lHeader-nav-level_active"); /*activeを付ける*/
+  //      $thisId
+  //        .removeClass("lHeader-nav-level_active") /*data-submenu-id="main"からactiveを除く*/
+  //        .addClass("lHeader-nav-level_inactive"); /*activeを付ける*/
+
+        // 背景色の青を解除
+  //      $(".lHeader-nav").removeClass("bgcBlue");
+
+        // [data-submenu]に.bgBlueがついていた場合、navの背景色を青にする
+   //     if ($this.hasClass("bgBlue")) {
+  //        $(".lHeader-nav").addClass("bgcBlue");
+   //     }
+  //    }
+    
+		
+    });
+
+    /*$(".newsletter").on("click", function () {
+        if (".lHeader").hasClass("lHeader_otherOpen")) {
+        $(".lHeader-nav-subOther").removeClass("lHeader-nav-subOther_active");
+        new TimelineMax().to($nav, .3, {
+          top: 0
+        }, .5);
+        $(".lHeader").removeClass("lHeader_otherOpen");
+      } else {
+        $(".lHeader").addClass("lHeader_otherOpen");
+        new TimelineMax().to($nav, .3, {
+          top: -60
+        });
+        $(".lHeader-nav-subOther").addClass("lHeader-nav-subOther_active");
+      }
+    });*/
+
+  //alert ファイル読み込み確認用
+  /*$(function () {
+    var str1 = "HELLO";
+    var str2 = "WORLD";
+
+    alert(str1 + str2);
+  });*/
+
+  // newsletter close btn
+  $nav.find(".lHeader-nav-subOther-close").on("click", function () {
+    // navの位置を戻し、newsletterを非表示
+    $(".lHeader-nav-subOther").removeClass("lHeader-nav-subOther_active");
+    new TimelineMax().to($nav, .3, {
+      top: 0
+    }, .5);
+    $header.removeClass("lHeader_otherOpen");
+
+    state = false;
+  });
+
+  // scroll
+  /*$(function () {
+    let before = $(window).scrollTop();
+
+    $(window).on("scroll", function () {
+      // other submenuが開いていない時
+      if (!$header.hasClass("lHeader_otherOpen")) {
+        // submenuを閉じる
+        $submenu.removeClass("lHeader-nav-sub_active");
+        $nav.removeClass("lHeader-nav_active");
+
+        let after = $(window).scrollTop();
+
+        if (before > after) {
+          // 上にscrollした時にnavを表示
+          new TimelineMax().to($nav, .3, {
+            top: 0
+          });
+        } else if (before < after) {
+          // 下にscrollした時にnavを隠す
+          new TimelineMax().to($nav, .3, {
+            top: -60
+          });
+        }
+
+        before = after;
+      }
+    });
+  });
+
+  });*/
+
+  
+	  
+  });

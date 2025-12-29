@@ -1,0 +1,2 @@
+"use strict";(self.__LOADABLE_LOADED_CHUNKS__=self.__LOADABLE_LOADED_CHUNKS__||[]).push([[3209],{73059:(e,r,o)=>{o.r(r),o.d(r,{InterrupterRow:()=>n,default:()=>a,propTypes:()=>_});var t=o(55462),s=o(50899),l=o(78512);const n=function(e){const{modules:r}=e;return r?t.createElement("div",{className:"InterrupterRow",role:"region","aria-label":"promotion"},t.createElement(l.Ay,{modules:r})):null},_={modules:s.array};n.propTypes=_;const a=t.memo(n)}}]);
+//# sourceMappingURL=ulta-modules-InterrupterRow-InterrupterRow-js.32085263.chunk.js.map

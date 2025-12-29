@@ -1,0 +1,8 @@
+function mark_discount_fun(origin_price,now_price){
+    if(origin_price == 0){
+        return 0;
+    }
+    var discount_price = (origin_price - now_price)/origin_price;
+    var mark_discount = parseInt(discount_price*100);
+    return mark_discount;
+}

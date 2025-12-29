@@ -1,0 +1,518 @@
+/* ===============================================================
+ module type scripts
+=============================================================== */
+
+window.onunload = function() {};
+
+let  module = function() {};
+
+module = {
+  type1: function() {
+    if ($(".lMod-type_1").length) {
+
+      $(".lMod-type_1").each(function() {
+        let $this = $(this),
+            $coord = $this.find(".lMod-type_1-coord-item"),
+            $slider = $this.find(".lMod-type_1-sp-slider"),
+            $itemListWrap = $this.find(".lMod-type_1-sp-itemListWrap"),
+            $active = "isActive";
+
+        // SP スライダーのhtmlを生成
+        for (let i=0; i<$coord.length; i++) {
+          $coord.eq(i).find(".lMod-type_1-coord-btn").attr('data-coord', i+1);
+
+          let $coord_img = $coord.eq(i).find(".lMod-type_1-coord-img").children().clone(),
+              $coord_itemList = $coord.eq(i).find(".lMod-type_1-itemList-row").children().clone();
+
+          $this.find(".lMod-type_1-sp .lMod-type_1-coord").append("<li class=\"lMod-type_1-coord-item swiper-slide\"></li>");
+          $this.find(".lMod-type_1-sp .lMod-type_1-coord-item").eq(i).append($coord_img);
+          $itemListWrap.append("<div class=\"lMod-type_1-sp-itemList\" data-itemlist=\"" + (i+1) + "\"><ul class=\"lItemList\"></ul></div>");
+          $this.find(".lMod-type_1-sp .lItemList").eq(i).append($coord_itemList);
+        }
+
+        let $itemListAll = $this.find(".lMod-type_1-sp-itemList");
+
+        // SP slider
+        let mySwiper = new Swiper($slider,{
+          slidesPerView: "auto",
+          spaceBetween: 0,
+          loop: true
+        });
+
+        // SP slider 切り替わりのアニメーションが完了した時
+        mySwiper.on('slideChangeTransitionEnd', function() {
+
+          let $next = $this.find("[data-itemlist=" + (this.realIndex + 1) + "]"),
+              $btn = $this.find(".lMod-type_1-sp .lMod-type_1-coord-btn");
+
+          // itemlist open時
+          if($itemListAll.hasClass($active)){
+          // submenuの切り替え
+            new TimelineMax().to($btn , 0, {
+              css: {pointerEvents: "none"}
+            }).to($itemListAll, 0.3,
+              {autoAlpha: 0,display:"none"}
+            ).to($next, 0.3,
+              {autoAlpha: 1,display:"block"}
+            ).to($btn , 0, {
+              css: {pointerEvents: "auto"}
+            });
+          }
+        });
+
+        // SP itemlist open時のリサイズ対応
+        let beforeW = $(window).width(),
+        resizeTimer = null;
+
+        $(window).on("resize", function() {
+
+          let afterW = $(window).width();
+
+          if(beforeW != afterW && $itemListAll.hasClass($active)) {
+
+            // リサイズ完了後
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function() {
+
+              let itemListH = $itemListAll.outerHeight();
+
+              new TimelineMax().to($itemListWrap, 0, {
+                css: {
+                  height: itemListH + 25 + "px",
+                }
+              });
+
+            }, 200);
+
+            beforeW = afterW;
+          };
+        });
+
+      });
+
+    }
+
+    // PC ボタンクリック時の挙動
+    $(".lMod-type_1-pc .lMod-type_1-coord-btn").on("click", function(){
+      let $this = $(this),
+          $coord = $this.closest(".lMod-type_1-coord-item"),
+          $active = "isActive";
+
+      if ($coord.hasClass($active)){
+        $coord.removeClass($active);
+      } else {
+        $coord.addClass($active);
+      }
+    });
+
+    // SP ボタンクリック時の挙動
+    $(".lMod-type_1-sp .lMod-type_1-coord-btn").on("click", function(){
+      let $this = $(this),
+          $wrap = $this.closest(".lMod-type_1-sp"),
+          $btn = $this.closest(".lMod-type_1-sp").find(".lMod-type_1-coord-btn"),
+          coordData = $this.data("coord"),
+          $itemlist = $wrap.find("[data-itemlist=" + coordData + "]"),
+          $itemlistActive = $wrap.find(".lMod-type_1-sp-itemList.isActive"),
+          $itemlistAll = $wrap.find(".lMod-type_1-sp-itemList"),
+          $itemListWrap = $wrap.find(".lMod-type_1-sp-itemListWrap"),
+          $active = "isActive",
+          itemListH = $wrap.find(".lMod-type_1-sp-itemList").outerHeight();
+
+      if ($this.hasClass("lMod-type_1-sp-close")){
+        // close
+
+        new TimelineMax().to($btn, 0, {
+          css: {
+            pointerEvents: "none"
+          }
+        }).to($this, 0.4, {
+          autoAlpha: 0
+        }).to($itemlistAll, 1,
+          {autoAlpha: 0},'-=0.4'
+        ).from($itemlistActive, 1.2,
+          {ease: Expo.in,y: 0},
+          {ease: Expo.in,y: -100},'-=0.4'
+        ).to($itemListWrap, 0.6, {
+          css: {
+            height: "0px",
+          }
+        },'-=0.8').to($itemlistAll, 0, {
+          display:"none"
+        }).to($btn.not(this), 0.4, {
+          autoAlpha: 1
+        },'-=0.4').to($btn, 0, {
+          css: {
+            pointerEvents: "auto"
+          }
+        });
+
+        $itemlistActive.removeClass($active);
+      } else {
+        // open
+
+        new TimelineMax().to($btn, 0, {
+          css: {
+            pointerEvents: "none"
+          }
+        }).fromTo($btn.not(".lMod-type_1-sp-close"), 0.4,
+          {autoAlpha: 1},
+          {autoAlpha: 0}
+        ).to($itemlist, 0, {
+          display:"block"
+        }).to($itemListWrap, 0.6, {
+          css: {
+            height: itemListH + 25 + "px",
+          }
+        },'-=0.4').fromTo($itemlist, 1.2,
+          {ease: Expo.in,y: -100},
+          {ease: Expo.in,y: 0},'-=0.8'
+        ).fromTo($itemlist, 0.8,
+          {autoAlpha: 0},
+          {autoAlpha: 1},'-=0.6'
+        ).to($(".lMod-type_1-sp-close"), 0.4, {
+          autoAlpha: 1
+        },'-=0.6').to($btn, 0, {
+          css: {
+            pointerEvents: "auto"
+          }
+        });
+
+        $itemlist.addClass($active);
+      }
+
+    });
+  },
+
+  type2: function() {
+    function ttlupdate() {
+      $(".lMod-type_2 .lMod-ttl").each(function() {
+        let ttlH = $(this).innerHeight(),
+          innerH = "calc(" + ttlH + "px - 1.5em)",
+          spW = 768,
+          windowW = window.innerWidth,
+          $inner = $(this).closest(".lMod-inner");
+
+        if ($(this).hasClass("lMod-ttl_tradeGothicBold")) {
+          innerH = "calc(" + ttlH + "px - 1em)";
+        }
+
+        if (windowW <= spW) {
+          $inner.css("padding-top", innerH);
+        } else {
+          $inner.css("padding-top", "0");
+        }
+      });
+    }
+
+    if ($(".lMod-type_2").length) {
+      ttlupdate();
+
+      let resizeTimer = null;
+      $(window).on("resize", function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() {
+        // リサイズ完了後
+          ttlupdate();
+        }, 400);
+      });
+
+      // slider
+      $(".lMod-type_2").each(function() {
+        const $this = $(this);
+
+        const init = function() {
+          const $html = $this.find(".lMod-type_2-list").html();
+          $this.find(".lMod-inner").prepend("<ul class=\"lMod-type_2-slider\">" + $html + "</ul>");
+          $this.find(".lMod-type_2-slider").slick({
+            arrows: false,
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplaySpeed: 2500,
+            pauseOnHover: false,
+            pauseOnFocus: false
+          });
+          //console.log('init');
+        };
+
+        //console.log('module.js');
+        $this.data('init', init);
+
+        if (!$this.is('.js-noAutoInit')) {
+          init();
+        }
+      });
+
+    }
+  },
+
+  type3: function() {
+    if ($(".lMod-type_3").length) {
+
+      // slider
+      $(".lMod-type_3").each(function() {
+        let $this = $(this),
+            ttl = $this.find(".lMod-ttl-inner").html();
+        $this.find(".lMod-inner").prepend("<div class=\"lMod-type_3-slider lItemSlide lItemSlide_type1 lItemSlide_type1_col4\"><h4 class=\"lItemSlide-ttl\"><span>" + ttl +"</span></h4><div class=\"lItemSlide-inner lItemList swiper-container\"><ul class=\"lItemSlide-items lItemList-inner swiper-wrapper\"></ul></div></div>");
+
+        for (let i=0; i<$this.find(".lMod-type_3-row").length; i++) {
+          let $html = $this.find(".lMod-type_3-row").eq(i).html();
+          $this.find(".lItemSlide-items").append($html);
+        }
+
+        let _$lmodType3 = ".lMod-type_3-slider .lItemSlide-inner";
+        $(_$lmodType3).append("<div class=\"swiper-button-prev\"></div><div class=\"swiper-button-next\"></div>");
+        let lmodType3 = new Swiper(_$lmodType3, {
+          slidesPerView: 4,
+          spaceBetween: 24,
+          slideClass: "lItemSlide-item",
+          wrapperClass: "lItemSlide-items",
+          navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+          },
+          breakpoints: {
+            767: {
+              slidesPerView: "auto",
+              spaceBetween: 0
+            }
+          }
+        });
+
+        $this.find(".lMod-type_3-pc .lItemList-item").removeClass("swiper-slide lItemSlide-item");
+        $this.find(".lMod-type_3-pc .lItemList-item-inner").removeClass("lItemSlide-item-inner");
+      });
+
+    }
+  },
+
+  type4: function() {
+    var $btn = $(".lMod-type_4-imgArea-btn");
+    var id = null
+    var player = null;
+    var options = {
+      id: id,
+      byline: false,
+      portrait: false,
+      title: false,
+      width: "1200px"
+    };
+
+    const VimeoPlayer = Vimeo.Player;
+
+    $btn.each(function () {
+      $(this).on("click", function () {
+        $(".lMod-type_4-modal").addClass("in")
+        id = $(this).data("type4-vimeo-id")
+        options["id"] = id
+        if (Vimeo.Player !== VimeoPlayer && !Vimeo.Player.prototype.destroy) {
+          Vimeo.Player = VimeoPlayer;
+        }
+        player = new Vimeo.Player($('#vimeo_player'), options);
+        player.setVolume(0);
+        player.ready().then(function(){
+          window.__vimeoRefresh();
+          player.play();
+        });
+      })
+    })
+
+    $(".lMod-type_4-modal").on("click", function () {
+      $(this).removeClass("in")
+      player.destroy();
+    })
+
+    $(".lMod-type_4-modal-close").on("click", function () {
+      $(".lMod-type_4-modal").removeClass("in")
+      player.destroy();
+    })
+  },
+  
+  type16: function() {
+    let $lModType12 = $(".lMod-type_12");
+    if ($lModType12.length) {
+      $(function(){
+        $lModType12.removeClass("isLoading")
+      });
+
+      // slider
+      $lModType12.each(function() {
+        let $this = $(this);
+        if($this.find('.swiper-slide').length === 0){
+          $this.addClass('isHidden');
+          return true;
+        }
+        if($this.find('.swiper-slide').length <= 4){
+          return true;
+        }
+        
+        let _$lmodType12 = $this.find(".lMod-type_12-slider");
+        let lmodType12 = new Swiper(_$lmodType12, {
+          slidesPerView: 'auto',
+          spaceBetween: 0
+        });
+      });
+
+    }
+  },
+
+  type18: function() {
+    const $targetModules = $(".lMod-type_14");
+    
+    $targetModules.each(function(){
+      const isSliderColorTypeWhite = $(this).hasClass("js-sliderColorType--white");
+      const isSliderColorTypeRed = $(this).hasClass("js-sliderColorType--red");
+      const isSliderColorTypeNavy = $(this).hasClass("js-sliderColorType--navy");
+
+      const $targetSlider = $(this).find(".js-type_14-slider");
+      const defaultAutoplay = true;
+
+      // スライダー初期化後、ドットを初期化
+      let currentAutoplay = defaultAutoplay;
+      $targetSlider.on('init', function(){
+        initSliderDots(currentAutoplay);
+      });
+
+      // スライダー初期化
+      $targetSlider.slick({
+        // フェード
+        fade: true,
+        speed: 500,
+        autoplaySpeed: 3500,
+        // スライド
+        arrows: true,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        prevArrow: createPrevArrow(isSliderColorTypeWhite, isSliderColorTypeRed, isSliderColorTypeNavy),
+        nextArrow: createNextArrow(isSliderColorTypeWhite, isSliderColorTypeRed, isSliderColorTypeNavy),
+        // ドット
+        dots: true,
+        customPaging: function() {
+          const $dot = $('<div class="lMod-type_14-slideDot">');
+          if(isSliderColorTypeWhite){
+            $dot.addClass("--white");
+          }else if(isSliderColorTypeRed){
+            $dot.addClass("--red");
+          }else if(isSliderColorTypeNavy){
+            $dot.addClass("--navy"); 
+          }else{
+            $dot.addClass("--white");
+          }
+          return $dot;
+        },
+        // その他
+        autoplay: defaultAutoplay,
+        infinite: true,
+      });
+
+      // 自動再生制御のボタンを作成
+      function renderAutoplayBtn(currentAutoplay){
+        const $slickDots = $targetSlider.find(".slick-dots");
+        const $autoplayBtn = $("<button>")
+        .addClass("lMod-type_14-autoplayBtn js-type_14-autoplayBtn")
+        .on('click', function() {
+          currentAutoplay = !currentAutoplay;
+          $targetSlider.slick('slickSetOption', 'autoplay', currentAutoplay, true);
+          initSliderDots(currentAutoplay);
+        });
+        if(currentAutoplay){
+          $autoplayBtn.addClass("--pause");
+        }else{
+          $autoplayBtn.addClass("--play");
+        }
+        if(isSliderColorTypeWhite){
+          $autoplayBtn.addClass("--white");
+        }else if(isSliderColorTypeRed){
+          $autoplayBtn.addClass("--red");
+        }else if(isSliderColorTypeNavy){
+          $autoplayBtn.addClass("--navy");
+        }else{
+          $autoplayBtn.addClass("--white");
+        }
+        $slickDots.append($autoplayBtn);
+      }
+
+      // スライダーのドットを初期化
+      function initSliderDots(currentAutoplay){
+        if(window.matchMedia('(max-width: 768px)').matches){
+          prependSlideBtnPrev($targetSlider);
+          appendSlideBtnNext($targetSlider);
+          updateSliderDotsIndex($targetSlider);
+        }
+        renderAutoplayBtn(currentAutoplay);
+      }
+
+      // 戻るスライドボタンを移動
+      function prependSlideBtnPrev(){
+        const $slideBtn = $targetSlider.find(".js-lMod-type_14-slideBtn--prev");
+        const $slickDots = $targetSlider.find(".slick-dots");
+        $slickDots.prepend($slideBtn);
+      }
+
+      // 進むスライドボタンを移動
+      function appendSlideBtnNext(){
+        const $slideBtn = $targetSlider.find(".js-lMod-type_14-slideBtn--next");
+        const $slickDots = $targetSlider.find(".slick-dots");
+        $slickDots.append($slideBtn);
+      }
+
+      // ドットクリック時のインデックスのズレを修正
+      function updateSliderDotsIndex(){
+        $('.slick-dots li').off('click');
+        $('.slick-dots li').on('click', function() {
+          const countPrependElems = 1;
+          var slideIndex = $(this).index() - countPrependElems;
+          $targetSlider.slick('slickGoTo', slideIndex);
+        });
+      }
+
+      // 戻るスライドボタンを生成
+      function createPrevArrow(){
+        const addClass = createAddClassArrow(isSliderColorTypeWhite, isSliderColorTypeRed, isSliderColorTypeNavy)
+        return `<div class="lMod-type_14-slideBtn lMod-type_14-slideBtn--prev js-lMod-type_14-slideBtn--prev ${addClass}"></div>`;
+      }
+
+      // 進むスライドボタンを生成
+      function createNextArrow(){
+        const addClass = createAddClassArrow(isSliderColorTypeWhite, isSliderColorTypeRed, isSliderColorTypeNavy)
+        return `<div class="lMod-type_14-slideBtn lMod-type_14-slideBtn--next js-lMod-type_14-slideBtn--next ${addClass}"></div>`;
+      }
+
+      // 戻る・進むスライドボタンのカラースイッチング
+      function createAddClassArrow(){
+        let addClass = "";
+        if(isSliderColorTypeWhite){
+          addClass = "--white";
+        }else if(isSliderColorTypeRed){
+          addClass = "--red";
+        }else if(isSliderColorTypeNavy){
+          addClass = "--navy";
+        }else{
+          addClass = "--white";
+        }
+        return addClass;
+      }
+    });
+
+  },
+};
+
+$(function() {
+  module.type2();
+  module.type4();
+  module.type16();
+  module.type18();
+
+  $(window).on("afterParse", function () {
+    module.type1();
+    module.type3();
+  })
+});
+
+$(function() {
+  $(".lMod-type_5-item").hover(function() {
+    $(this).siblings().css("opacity","0.7")
+  }, function() {
+    $(this).siblings().css("opacity","1")
+  });
+});

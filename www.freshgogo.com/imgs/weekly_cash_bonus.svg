@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>weekly_cash_bonus</title>
+    <g id="PC首页改版8-10" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板" transform="translate(-439.000000, -247.000000)">
+            <g id="weekly_cash_bonus" transform="translate(439.000000, 247.000000)">
+                <g id="编组-29" transform="translate(0.000000, 1.000000)">
+                    <g id="编组-6" fill-rule="nonzero">
+                        <g id="现金红包">
+                            <path d="M2.58373206,0 L21.4162679,0 C22.8516747,0 24,1.05515586 24,2.37410072 L24,19.6258993 C24,20.9448441 22.8516747,22 21.4162679,22 L2.58373206,22 C1.14832535,22 0,20.9448441 0,19.6258993 L0,2.37410072 C0,1.05515586 1.14832535,0 2.58373206,0 Z" id="路径" fill="#DB4539"></path>
+                            <path d="M0,2.42745536 C0,1.07886904 1.14832535,0 2.58373206,0 L21.4162679,0 C22.8516747,0 24,1.07886904 24,2.42745536 L24,4.04575893 C24,6.25744047 14.5645933,8.09151786 12,8.09151786 C9.4354067,8.09151786 0,6.25744047 0,4.04575893 L0,2.42745536 Z" id="形状" fill="#FFFFFF"></path>
+                            <path d="M0,2.44491906 C0,1.08663068 1.14832535,0 2.58373206,0 L21.4162679,0 C22.8516747,0 24,1.08663068 24,2.44491906 L24,3.42288669 C24,5.3244904 14.7942584,6.84577338 12,6.84577338 C9.20574163,6.84577338 0,5.3244904 0,3.42288669 L0,2.44491906 Z" id="路径" fill="#DB4539"></path>
+                        </g>
+                    </g>
+                    <text id="$" font-family="RobotoCondensed-Bold, Roboto Condensed" font-size="10.8" font-weight="bold" fill="#FFFFFF">
+                        <tspan x="9" y="18">$</tspan>
+                    </text>
+                </g>
+                <rect id="矩形" x="0" y="0" width="24" height="24"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

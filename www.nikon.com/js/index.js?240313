@@ -1,0 +1,53 @@
+(function () {
+  function gatewayHero() {
+    this.commonState = new State();
+    this.items = $(".gateway-hero__items");
+    this.item = $(".gateway-hero__item");
+    this.itemFirst = this.item.eq(0);
+    this.className = "is--active";
+  }
+  gatewayHero.prototype.load = function () {
+    this.switchMqSp();
+    this.switchMqTb();
+    this.bindEvents();
+  };
+  gatewayHero.prototype.bindEvents = function () {
+    this.commonState.mq.SP.addEventListener("change", this.switchMqSp.bind(this));
+    this.commonState.mq.TB.addEventListener(
+      "change",
+      this.switchMqTb.bind(this)
+    );
+  };
+  gatewayHero.prototype.switchMqSp = function (mq = this.commonState.mq.SP) {
+    mq.matches ? this.TBtoSP() : this.SPtoTB();
+  };
+  gatewayHero.prototype.switchMqTb = function (mq = this.commonState.mq.TB) {
+    !mq.matches ? this.TBtoPC() : this.PCtoTB();
+  };
+  gatewayHero.prototype.TBtoSP = function () {
+    $(document).on("head-navi-refreshHeight.gatewayHero", (event, param) => {
+      this.itemFirst.css("padding-top", param.height);
+    });
+  };
+  gatewayHero.prototype.SPtoTB = function () {
+    $(document).off("head-navi-refreshHeight.gatewayHero");
+    this.itemFirst.get(0).style.paddingTop = "";
+  };
+  gatewayHero.prototype.TBtoPC = function () {
+    this.item
+      .on("focusin.gatewayHero", (e) => {
+        $(e.currentTarget).addClass(this.className);
+        this.items.addClass(this.className);
+      })
+      .on("focusout.gatewayHero", (e) => {
+        $(e.currentTarget).removeClass(this.className);
+        this.items.removeClass(this.className);
+      });
+  };
+  gatewayHero.prototype.PCtoTB = function () {
+    this.item.off(".gatewayHero");
+  };
+
+  var hero = new gatewayHero();
+  hero.load();
+})();

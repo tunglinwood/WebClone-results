@@ -1,0 +1,27 @@
+$(function(){
+    var pc_mina_url="/Standard/Framework/Core/hosts/pc_mina.php";
+    $.ajax({
+            type:'get',
+            url: pc_mina_url,
+            data: "",
+            dataType: "text",
+            success: function (data) {                
+                 $("#block2").before(data);
+				         $("#bd").prepend('<div class="bg_bd"></div>');
+            }
+        });
+});
+//¹Ø±Õbanner
+function colse_banner(){
+    $(".fixed_s").hide();
+}
+
+function myMinaOver(a){
+    $("#pr_img_"+a).hide();
+    $("#pr_qr_"+a).show();
+}
+
+function myMinaOut(a){
+    $("#pr_img_"+a).show();
+    $("#pr_qr_"+a).hide();
+}

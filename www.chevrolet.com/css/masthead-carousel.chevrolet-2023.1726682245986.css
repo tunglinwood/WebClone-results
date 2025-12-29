@@ -1,0 +1,16 @@
+/*!
+ * 
+ * name: @gbds/quantum
+ * version: 1.4.13
+ * @gbds/core dependency version: 4.5.0
+ * date: Wed Sep 18 2024 12:57:09 GMT-0500 (Central Daylight Time)
+ * Copyright 2020 GM Global Technology Operations LLC
+ * All Rights Reserved.
+ * This software is proprietary to GM Global Technology Operations LLC
+ * and is protected by intellectual property laws and international
+ * intellectual property treaties. Your access to this software is governed
+ * by the terms of your license agreement with GM Global Technology Operations LLC.
+ * Any other use of the software is strictly prohibited.
+ * 
+ */
+@keyframes mc-fade-out{from{opacity:1}to{opacity:0}}#masthead-carousel gb-adv-scrl .scrl-btn{display:none !important}@media(hover: hover){#masthead-carousel gb-adv-scrl>adv-slides{overflow-x:hidden !important}}#masthead-carousel gb-video-brightcove .gb-autosize{cursor:auto !important}gb-masthead-carousel-control-bar{bottom:0;display:block;padding:0 24px;position:absolute;width:100%;z-index:3}gb-masthead-carousel-control-bar .container{align-items:center;display:flex;-moz-column-gap:8px;column-gap:8px;justify-content:center}gb-masthead-carousel-control-bar .indicator{-webkit-appearance:none;-moz-appearance:none;appearance:none;background:none;border:0;cursor:pointer;flex:1 1 auto;margin:0;padding:32px 0}gb-masthead-carousel-control-bar .indicator .indicator-bar{background-color:rgba(255,255,255,.5);border-radius:10px;height:4px;overflow:hidden;pointer-events:none;position:relative}gb-masthead-carousel-control-bar .indicator gb-mccb-progress-bar{background-color:#fff;display:block;height:100%;left:0;position:absolute;width:0;z-index:1}gb-masthead-carousel-control-bar .indicator gb-mccb-progress-bar.finish-fade{animation-name:mc-fade-out;animation-duration:2s;animation-fill-mode:forwards}gb-masthead-carousel-control-bar .play-pause-toggle{background-color:transparent;background-image:url("data:image/svg+xml,%0A%3Csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3E%3Cpath%20d='M8%204V20'%20stroke='white'%20stroke-width='3'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Cpath%20d='M16%204V20'%20stroke='white'%20stroke-width='3'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E");background-repat:no-repeat;background-size:100% 100%;border:0;content:"";cursor:pointer;display:inline-block;height:16px;margin:0;padding:32px 0;width:16px}gb-masthead-carousel-control-bar .play-pause-toggle.paused{background-image:url("data:image/svg+xml,%3Csvg%20width='16'%20height='18'%20viewBox='0%200%2016%2018'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3E%3Cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M0.542929%200.700592C0.879761%200.498493%201.29793%200.48794%201.64453%200.672792L15.408%208.0133C15.7724%208.20765%2016%208.58702%2016%209.00001C16%209.41301%2015.7724%209.79238%2015.408%209.98673L1.64453%2017.3272C1.29793%2017.5121%200.879761%2017.5015%200.542929%2017.2994C0.206097%2017.0973%200%2016.7333%200%2016.3405V1.65951C0%201.2667%200.206097%200.902691%200.542929%200.700592ZM2.23656%203.52331V14.4767L12.5054%209.00001L2.23656%203.52331Z'%20fill='white'/%3E%3C/svg%3E")}@media(min-width: 1200px){gb-masthead-carousel-control-bar{padding:0 120px}gb-masthead-carousel-control-bar .container{-moz-column-gap:16px;column-gap:16px}}

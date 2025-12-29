@@ -1,0 +1,5665 @@
+var lang={
+    index: {
+        zh: "首页",
+        en: "Home"
+    },
+    title_index:{
+        zh: "FreshGoGo：美国领先的生鲜和地道亚洲美食采购及配送服务提供商",
+        en: "FreshGoGo, A Leading Chinese Online Grocery and Authentic Asian Food Shopping and Delivery Service in the US"
+    },
+    title_quickShop:{
+        zh: "FreshGoGo：所有生鲜美食可按类别和供应商名称查找",
+        en: "FreshGoGo: Check out our products by categories and by feature stores/restaurants"
+    },
+    title_detSubject:{
+        zh: "FreshGoGo：促销活动专区，可查看特价商品、热卖商品以及季节性促销商品",
+        en: "FreshGoGo: Check out special deals, popular or seasonal products"
+    },
+    title_card:{
+        zh: "FreshGoGo：平台专用充值卡",
+        en: "FreshGoGo: Prepaid Card"
+    },
+    title_helpCenter:{
+        zh: "FreshGoGo：帮助中心",
+        en: "FreshGoGo: Help Center"
+    },
+    desc_index:{
+        zh: "FreshGoGo让日常买菜和订购地道亚洲美食变得简单又方便。通过智能手机、iPad和电脑就可以订购新鲜、高品质、价格优惠的中式食材和地道亚洲美食，还可以实时追踪订单和递送状况。",
+        en: "FreshGoGo make Chinese grocery and authentic Asian food shopping and delivery simple and easy. Order fresh and high-quality Chinese grocery, authentic Asian food at competitive prices through smart phone, iPad and PC, and track the order/delivery status in real time."
+    },
+    desc_quickShop:{
+        zh: "FreshGoGo精选华人最爱商品，包括：新鲜蔬菜、家禽肉类、鱼虾海产、冷冻食品、冷藏食品、粮油副食、南北干货、休闲零食、茶水饮料、中成药等，还有来自本地精选商户的地道亚洲美食。",
+        en: "FreshGoGo provides Chinese favorite groceries items, including: Fresh Vegetables, Poultry & Meat, Fish & Seafood, Pantry, Dry Goods, Frozen Items, Refrigerated Items, Snacks, Drinks, Herbal Supplements as well as gourmet Asian food from local famous stores and restaurants."
+    },
+    desc_detSubject:{
+        zh: "FreshGoGo提供你多种省钱方法，包括低价的抢购商品和特价商品，此外还有季节性促销商品以及多种专题商品推荐等。",
+        en: "Find lots of ways to save on FreshGoGo, Discount and Bargain buys. Also find out Seasonal items and most popular products from various categories."
+    },
+    desc_card:{
+        zh: "购买FreshGoGo充值卡，最多可节省充值卡面额的6%。",
+        en: "Get FreshGoGo prepaid card and save as much as 6 % OFF the face value."
+    },
+    desc_helpCenter:{
+        zh: "FreshGoGo帮助中心提供您服务方式介绍、常见问题解答、联系我们和关于我们等信息。",
+        en: "FreshGoGo Help Center provides business information such as How It Works, FAQ, About Us, Contact Us etc."
+    },
+    welcomeMsg:{
+        zh:"欢迎来到FreshGoGo！",
+        en:"Welcome to join FreshGoGo!"
+    },
+    welcome:{
+        zh:"注册手机号/账号：",
+        en:"Registered Mobile Number:"
+    },
+    category_text:{
+        zh:"所有商品分类",
+        en:"All Categories"
+    },
+    mainIndex:{
+        zh:"首页",
+        en:"Home"
+    },
+    mainCategory:{
+        zh:"分类",
+        en:"Category"
+    },
+    allGoods:{
+        zh:'生鲜超市',
+        en:'Grocery'
+    },
+    hotSelling:{
+        zh:'美食热销榜',
+        en:'Best Sellers'
+    },
+    all_subjects :{
+        zh: '特色专区',
+        en: 'Special Offer'
+    },
+    mainCard:{
+        zh:"充值卡",
+        en:"Prepaid Card"
+    },
+    mainNewUser:{
+        zh:"新客专享",
+        en:"New Customer"
+    },
+    how_work:{
+        zh:'服务方式',
+        en:'How It Works'
+    },
+    unableToBuy:{
+        zh:"抱歉，暂时无法购买！",
+        en:"Unable to buy."
+    },
+    flesh_msg1:{
+        zh:'即将开始！',
+        en:'Starting Soon.'
+    },
+    flesh_msg3:{
+        zh:'抢购已结束，请选购其他产品！',
+        en:'Offer has ended. Please choose other products.'
+    },
+    myCollect:{
+        zh:"我的清单",
+        en:"Shopping List"
+    },
+    limitNumber:{
+        zh:"该商品限购数量为",
+        en:"QTY limited to "
+    },
+    shortStorage:{
+        zh:"库存不足！",
+        en:"No Inventory."
+    },
+    only_new: {
+        zh: "只有新注册客户才能选购哦！",
+        en: "For first order only."
+    },
+    addToCart:{
+        zh:"加入购物车成功！",
+        en:"Added to your cart."
+    },
+    goodsTotal:{
+        zh:"购物车中共",
+        en:"Total "
+    },
+
+    priceTotal:{
+        zh:"件商品，总金额",
+        en:" items at"
+    },
+    goOnShopping:{
+        zh:"继续购物",
+        en:"Continue"
+    },
+    goToSettle:{
+        zh:"去结算",
+        en:"Checkout"
+    },
+    order_success:{
+        zh: "订单提交成功！",
+        en: "Your order is completed!"
+    },
+    orderSuccessInfo:{
+        zh:"您的订单已经生成，订单号为",
+        en:"Order Number"
+    },
+    totalAmount:{
+        zh:"总计金额",
+        en:"Total Price"
+    },
+    Amount:{
+        zh:'金额',
+        en:'Amount'
+    },
+    time_str:{
+        zh:"配送时间",
+        en:"Delivery/Pickup Date & Time"
+    },
+    receiptInfo:{
+        zh:"客户姓名：",
+        en:"Customer Name: "
+    },
+    orderView:{
+        zh:"查看订单",
+        en:"View Order"
+    },
+    toHome:{
+        zh:"返回首页",
+        en:"Home Page"
+    },
+    myShoppingCart:{
+        zh:"我的购物车",
+        en:"Shopping Cart"
+    },
+    loginLang:{
+        zh:"登录",
+        en:"Sign in"
+    },
+    loginOut:{
+        zh:"退出",
+        en:"Logout"
+    },
+    forget_pass:{
+        zh:'忘记密码？',
+        en:'Forget Password?'
+    },
+    seconds:{
+        zh: "秒",
+        en: "Seconds"
+    },
+    regLang:{
+        zh:"注册",
+        en:"Register"
+    },
+    code:{
+        zh:'请输入验证码',
+        en:'Verification code'
+    },
+    reset_passowrd_error:{
+        zh: "重置密码失败",
+        en: "Password reset failed."
+    },
+    reset_password_success:{
+        zh: "密码重置成功",
+        en: "Password reset successfully."
+    },
+    Get_code: {
+        zh: "获取验证码",
+        en: "Get SMS Code"
+    },
+    veri_code: {
+        zh: "短信验证码",
+        en: "Verification Code"
+    },
+    Get_code_msg:{
+        zh:'获取验证码',
+        en:'Get Code'
+    },
+    code_incorrect:{
+        zh: "验证码错误",
+        en: "Invalid verification code."
+    },
+    code_empty:{
+        zh: "验证码不能够为空！",
+        en: "Enter verification code."
+    },
+    get_code_success:{
+        zh: "验证码已发送",
+        en: "Verification code sent."
+    },
+    get_code_error:{
+        zh: "验证码获取失败！",
+        en: "Failed to get verification code."
+    },
+    mobile:{
+        zh:"移动FreshGoGo",
+        en:"Mobile FreshGoGo"
+    },
+    helpInfo:{
+        zh:"帮助中心",
+        en:"Help"
+    },
+    my_FreshGoGo:{
+        zh:"我的账户",
+        en:"My Account"
+    },
+    submit_order: {
+        zh: "完成订单",
+        en: "Complete Order"
+    },
+    complete_order: {
+        zh: "自提点",
+        en: "Pickup Location"
+    },
+    order_confirm:{
+        zh:"确认订单",
+        en:"Confirm Order"
+    },
+    my_cart:{
+        zh:"购物车",
+        en:"Shopping Cart"
+    },
+    delivery_time:{
+        zh:"配送时间",
+        en:"Pickup Date & Time"
+    },
+    no_goods:{
+        zh: "购物车暂无商品！",
+        en: "Cart is empty!"
+     },
+    my_cart_s:{
+        zh:"商品清单",
+        en:"Cart Details"
+    },
+    zong_e:{
+        zh:"总额",
+        en:"Grand Total"
+    },
+    lowest_order_price:{
+        zh: "订单金额需大于",
+        en: "The minimum order is "
+    },
+    addArea:{
+        zh:"增加/更改自提点",
+        en:"Add/Change Pickup Location"
+    },
+    settle_account:{
+        zh:"去结算",
+        en:"Checkout"
+    },
+    goods_info:{
+        zh:"商品名称",
+        en:"Item"
+    },
+    goods_price:{
+        zh:"单价",
+        en:"Unit Price"
+    },
+    goods_num:{
+        zh:"购买数量",
+        en:"Quantity"
+    },
+    goods_total:{
+        zh:"合计",
+        en:"Price"
+    },
+    goods_summary:{
+        zh:"规格",
+        en:"Weight/Unit"
+    },
+    goods_action:{
+        zh:"删除",
+        en:"Remove"
+    },
+    consigneeMessage:{
+        zh:"客户信息及自提点",
+        en:"Customer Info & Pickup Location"
+    },
+    userinfoAddress:{
+        zh: "收货信息",
+        en: "Delivery Info"
+    },
+    shopOrderCard:{
+        zh:'客户信息',
+        en:'Customer Info'
+    },
+    deliveryMessage:{
+        zh:"配送时间",
+        en:"Delivery Date & Time"
+    },
+    deliveryTime:{
+        zh:"配送时间",
+        en:"Delivery Date & Time"
+    },
+    payMessage:{
+        zh:"支付方式",
+        en:"Payment Options"
+    },
+    balancePay:{
+        zh:"余额支付",
+        en:"Account Balance"
+    },
+    balanceCur:{
+        zh:"当前余额",
+        en:"Available Credit"
+    },
+    goods:{
+        zh:"商品清单",
+        en:"Cart Details"
+    },
+    toCart:{
+        zh:"<< 返回修改购物车",
+        en:"<< Back to Shopping Cart"
+    },
+    max_goods_num:{
+        zh: "该商品限购数量为",
+        en: "QTY Limited to "
+    },
+    no_more_goods:{
+        zh: "库存不足",
+        en: "No inventory."
+    },
+    operation_failed:{
+        zh:"操作失败！",
+        en:"Operation failed."
+    },
+    update_failed:{
+        zh:"更新失败！",
+        en:"Update failed."
+    },
+    toCard:{
+        zh:"<<重新选择充值卡",
+        en:"<< Back to Prepaid Card"
+    },
+    curCouponNum:{
+        zh:"张代金券",
+        en:" voucher(s)"
+    },
+    deduction:{
+        zh:"代金券折扣：",
+        en:"Voucher Discount:"
+    },
+    payNum:{
+        zh:"立即支付",
+        en:"Pay now"
+    },
+    orderSubmit:{
+        zh:"提交订单",
+        en:"Submit"
+    },
+    noCoupon:{
+        zh:"暂无可用代金券！",
+        en:"No voucher available."
+    },
+    myCoupon:{
+        zh:"我的代金券",
+        en:"My Voucher"
+    },
+    exchange:{
+        zh:"兑换",
+        en:"Redeem"
+    },
+    cou_name1:{
+        zh:'优惠码',
+        en:'Coupon Code'
+    },
+    cou_name2:{
+        zh:'代金券',
+        en:'Voucher'
+    },
+    coupon_name_2:{
+        zh:'选择代金券',
+        en:'Choose Voucher'
+    },
+    couponMsg:{
+        zh:'优惠码和代金券',
+        en:'Coupon Code & Voucher'
+    },
+    confirmCode:{
+        zh:'优惠码折扣：',
+        en:'Coupon Discount: '
+    },
+    coupon_system:{
+        zh:'系统发放',
+        en:'Distributed by System'
+    },
+    coupon2_msg1:{
+        zh:'无效优惠码！',
+        en:'Invalid coupon code.'
+    },
+    coupon2_msg2:{
+        zh:'该优惠券已过期！',
+        en:'Expired coupon code.'
+    },
+    coupon2_msg3:{
+        zh:'未达到优惠码额度，不能使用！',
+        en:'A minimum purchase amount for this coupon is required.'
+    },
+    coupon2_msg4:{
+        zh:'未知错误',
+        en:'Unknown error.'
+    },
+    coupon2_msg6:{
+        zh: "优惠码使用成功！",
+        en: "Coupon code applied."
+    },
+    coupon2_msg5:{
+        zh:'优惠码尚未生效！',
+        en:'Invalid coupon code.'
+    },
+    coupon_msg1:{
+        zh:'此优惠码只能使用一次！',
+        en:'This coupon can only be used one time.'
+    },
+    money_limit:{
+        zh:"最低消费：",
+        en:"Minimum purchase: "
+    },
+    useCouponCode:{
+        zh:"输入代金券号码",
+        en:"Enter a voucher number"
+    },
+    coupon2_place:{
+        zh:'请输入优惠码',
+        en:'Input coupon code here.'
+    },
+    user_img_upload:{
+        zh:'上传头像',
+        en:'Upload Profile Picture'
+    },
+    useCoupon:{
+        zh:"立即使用",
+        en:"Apply"
+    },
+    consignee_message:{
+        zh:"配送方式",
+        en:"Delivery Option"
+    },
+    click_collection:{
+        zh:'加入清单',
+        en:'Add to Shopping List'
+    },
+    success_coll:{
+        zh:'移出清单',
+        en:'Remove from Shopping List'
+    },
+    share: {
+        zh: "点击分享",
+        en: "Share"
+    },
+    price: {
+        zh: '价格',
+        en: 'Price'
+    },
+    summary:{
+        zh:"规格",
+        en:"Weight/Unit"
+    },
+    num:{
+        zh:'数量',
+        en:'Quantity'
+    },
+    num_err:{
+        'zh':'请输入正确数量！',
+        'en':'Please enter correct number.'
+    },
+    add_shop_cart: {
+        zh: "加入购物车",
+        en: "Add to Cart"
+    },
+    commodity_detail: {
+        zh: "商品详情",
+        en: "Item Details"
+    },
+    Order_comment: {
+        zh: "买家秀",
+        en: "Show & Tell"
+    },
+    commodity_cook: {
+        zh: "菜谱推荐",
+        en: "Recipe"
+    },
+    no_commodity_detail:{
+        zh:'该商品暂无详情。',
+        en:'No item details available.'
+    },
+    no_Order_comment:{
+        zh:'暂无评论',
+        en:'No review content.'
+    },
+    no_commodity_cook:{
+        zh:'暂无菜谱推荐。',
+        en:'No recipe available.'
+    },
+    overview: {
+        zh: "综合评价：",
+        en: "Reviews:"
+    },
+    Please_login: {
+        zh: "请先登录!",
+        en: "Please sign in."
+    },
+	welcom:{
+		zh: "欢迎登录",
+		en: "Welcome to"
+	},
+	user_login:{
+		zh: "用户登录",
+		en: "Sign in"
+	},
+	now_sign: {
+		zh: "注册",
+		en: "Register"
+	},
+	click_change_pic:{
+		zh: "点击更换",
+		en: "Change"
+	},
+	captcha: {
+		zh: "校验码",
+		en: "CAPTCHA"
+	},
+	login: {
+		zh: "登录",
+		en: "Sign in"
+	},
+	reg_button: {
+		zh: "立即注册",
+		en: "Register Now"
+	},
+	can_not_null: {
+		zh: "不能为空",
+		en: "cannot be empty."
+	},
+	phone_num: {
+		zh: "手机号",
+		en: "Mobile Number"
+	},
+    phone_num2: {
+    	zh: "手机号码",
+    	en: "Mobile Number"
+    },
+    no_account:{
+        zh: "还没有账户？",
+        en: "Don't have an account yet?"
+    },
+    rememberPass:{
+        zh: "记住我的密码",
+        en: "Remember my password"
+    },
+    phone_num_2:{
+        zh: "已注册手机号",
+        en: "Registered mobile number"
+    },
+	user_password:{
+		zh: "密码",
+		en: "Password"
+	},
+	phone_password:{
+		zh: "手机号或密码错误！",
+		en: "Incorrect mobile number or password."
+	},
+    number_format_error:{
+        zh: "手机号为10位数字！",
+        en: "Enter 10-digit mobile number."
+    },
+    number_noreg_error:{
+        zh: "该手机号尚未注册",
+        en: "The mobile number was not registered."
+    },
+	phone_password_null:{
+		zh: "手机号或者密码为空！",
+		en: "Enter your mobile number or password."
+	},
+	or: {
+		zh: "或",
+		en: "or"
+	},
+	error: {
+		zh: "错误！请重新输入。",
+		en: " is invalid! Please retry."
+	},
+	input_account:{
+		zh: "创建账号",
+		en: "Create Account"
+	},
+    account:{
+        zh:'账号',
+        en:'Account Number'
+    },
+	input_info:{
+		zh: "输入个人信息",
+		en: "Personal Info"
+	},
+	signup_done:{
+		zh: "完成注册",
+		en: "Completed"
+	},
+	welcom_signup:{
+		zh: "欢迎注册",
+		en: "Welcome to FreshGoGo"
+	},
+	has_account:{
+		zh: "已有账号，立即",
+		en: ""
+	},
+    already_reg:{
+        zh:'您的手机号已经注册过啦！',
+        en:'Your mobile number has been registered.'
+    },
+    reg_failed:{
+        zh:'注册失败！',
+        en:'Failed.'
+    },
+	confir_password: {
+		zh: "确认密码",
+		en: "Confirm Password"
+	},
+    confir_password2: {
+        zh: "确认新密码",
+        en: "Confirm new password"
+    },
+	personal_user:{
+		zh: "个人用户",
+		en: "Personal Account"
+	},
+	company_user: {
+		zh: "企业用户",
+		en: "Business Account"
+	},
+	email: {
+		zh: "邮箱",
+		en: "Email Address"
+	},
+	citystr: {
+		zh: "城市",
+		en: "City"
+	},
+	statestr: {
+		zh: "州",
+		en: "State"
+	},
+	zipcodestr: {
+		zh: "邮政编码",
+		en: "Zip Code"
+	},
+	notice_lang: {
+		zh: "通知语言",
+		en: "Notification Language"
+	},
+	i_have_read:{
+		zh: "我已阅读并同意FreshGoGo<a style='font-size: 13px;color: #439a4a;' href='http://www.freshgogo.net/termofservice.html'>《客户协议》</a>和<a style='font-size: 13px;color: #439a4a;' href='http://www.freshgogo.net/platformtermofuse.html'>《平台使用条款》</a>。",
+		en: "I acknowledge that I have read and agreed to the FreshGoGo<a style='font-size: 13px;color: #439a4a;' href='http://www.freshgogo.net/termofservice.html'> Customer Agreement </a>&nbsp;and&nbsp;<a style='font-size: 13px;color: #439a4a;' href='http://www.freshgogo.net/platformtermofuse.html'> Platform Terms of Use</a>."
+	},
+	next: {
+		zh: "下一步",
+		en: "Next"
+	},
+	name: {
+		zh: "昵称",
+		en: "nick name"
+	},
+    firstname: {
+        zh: "名字",
+        en: "First Name"
+    },
+    lastname: {
+        zh: "姓氏",
+        en: "Last Name"
+    },
+	hometel: {
+		zh: "家庭电话",
+		en: "Phone Number"
+	},
+	user_address:{
+		zh: "地址",
+		en: "Address"
+	},
+	confirm_submit: {
+		zh: "立即注册",
+		en: "Register Now"
+	},
+	From_start:{
+        zh:'开始',
+        en:'Start at:'
+    },
+    buy_in:{
+        zh:"抢购中",
+        en:"On Sale!"
+    },
+    buy_end:{
+        zh:"抢购结束",
+        en:"Ended"
+    },
+    sold_out:{
+        zh:'已抢光',
+        en:'Sold Out'
+    },
+    sold_out_msg:{
+        zh:'商品已被抢光',
+        en:'Product has been sold out.'
+    },
+	please_check: {
+		zh: "请确认您已阅读并接受FreshGoGo服务条款和客户协议，并勾选后提交！",
+		en: "Please confirm you have read and accepted FreshGoGo's policies, and click check box before submit!"
+	},
+	phone_null: {
+		zh: "手机号不能为空！",
+		en: "Enter your mobile number."
+	},
+	password_not_same: {
+		zh: "两次密码不一致！",
+		en: "Passwords do not match."
+	},
+	password_null: {
+		zh: "密码不能为空！",
+		en: "Enter your password."
+	},
+	email_null: {
+		zh: "邮箱不能为空！",
+		en: "Enter your email address."
+	},
+	city_null: {
+		zh: "城市不能为空！",
+		en: "Enter your city."
+	},
+	state_null: {
+		zh: "州不能为空！",
+		en: "Enter your state."
+	},
+	zipcode_null: {
+		zh: "邮编不能为空！",
+		en: "Enter your zip code."
+	},
+        zipcode_error:{
+            zh: "邮编格式不正确！",
+            en: "Incorrect zip code."
+        },
+	email_format_error: {
+		zh: "邮箱格式不正确！",
+		en: "Incorrect email address format."
+	},
+	name_null: {
+		zh: "昵称不能为空",
+		en: "name null"
+	},
+	firstname_null: {
+		zh: "名不能为空！",
+		en: "Enter your first name."
+	},
+	lastname_null:{
+		zh: "姓不能为空！",
+		en: "Enter your last name."
+	},
+	address_null: {
+		zh: "地址不能为空！",
+		en: "Enter your mailing address."
+	},
+    catelog_no_data: {
+        zh: "该分类下暂无商品",
+        en: "No item yet."
+    },
+    add_cart_succ: {
+        zh:'加入购物车成功！',
+        en:'Added to shopping cart.'
+    },
+    hot_search: {
+        zh:'热门搜索',
+        en:'Popular Search'
+    },
+    search: {
+        zh:'搜索',
+        en:'Search'
+    },
+	edit: {
+		zh: "修改",
+		en: "Edit"
+	},
+	account_balance:{
+		zh: "账户余额",
+		en: "Account Balance"
+	},
+	buy_card: {
+		zh: "购买充值卡",
+		en: "Buy Prepaid Card"
+	},
+	see_consume: {
+		zh: "余额历史明细",
+		en: "Account History"
+	},
+	coupon: {
+		zh: "代金券",
+		en: "Voucher"
+	},
+	zhang: {
+		zh: "张",
+		en: ""
+	},
+    modal_paypal:{
+        zh:'抱歉，您当前的订单为PayPal支付只能退回余额，如您有疑问请咨询客服。',
+        en:'sorry, your current order for PayPal payment can only be returned to the balance, if you have any questions can be consulting service'
+    },
+	see_coupon: {
+		zh: "查看代金券",
+		en: "My Voucher"
+	},
+	my_info: {
+		zh: "编辑个人信息",
+		en: "Edit Personal Info"
+	},
+	save: {
+		zh: "保存",
+		en: "Save"
+	},
+	close: {
+		zh: "关闭",
+		en: "Close"
+	},
+	upload: {
+		zh: "正在上传",
+		en: "Uploading..."
+	},
+	upload_success:{
+		zh: "上传成功！",
+		en: "Uploaded."
+	},
+	upload_error: {
+		zh: "上传失败！",
+		en: "Upload failed."
+	},
+    no_search_commodity: {
+        zh:'没找到搜索内容。',
+        en:'No search result.'
+    },
+    see_more: {
+        zh:'查看更多',
+        en:'More'
+    },
+    limit_q: {
+        zh:'限时抢购',
+        en:"Today's Deal"
+    },
+    limit_b: {
+        zh:'倒计时',
+        en:'Start in'
+    },
+    buying_r: {
+        zh:'抢购中',
+        en:'On Sale'
+    },
+    buying_c: {
+        zh:'距结束',
+        en:'End in'
+    },
+	my_account:{
+		zh: "我的账户",
+		en: "My Account"
+	},
+    refund:{
+        zh:'申请退款',
+        en:'Apply for Refund'
+    },
+	my_order:{
+		zh: "我的订单",
+		en: "My Order"
+	},
+	my_fav: {
+		zh: "我的清单",
+		en: "Shopping List"
+	},
+	manage_address:{
+		zh: "我的自提点",
+		en: "My Pickup Location"
+	},
+
+	setting: {
+		zh: "修改密码",
+		en: "Change Password"
+	},
+	last_password:{
+		zh: "原密码",
+		en: "Old Password"
+	},
+	new_password:{
+		zh: "新密码",
+		en: "New Password"
+	},
+	my_center:{
+		zh: "个人中心",
+		en: "My Account"
+	},
+	pass_edit:{
+		zh: "修改密码",
+		en: "Change Password"
+	},
+	change_success:{
+		zh: "密码修改成功！",
+		en: "Password has been reset."
+	},
+	save_error:{
+		zh: "保存失败！",
+		en: "Save failed."
+	},
+	save_success:{
+		zh: "保存成功！",
+		en: "Saved."
+	},
+	not_have_fav:{
+		zh: "暂无内容",
+		en: "No saved items."
+	},
+	unfavorite:{
+		zh: "移出清单",
+		en: "Remove"
+	},
+	has_add_cart:{
+		zh: "加入购物车成功！",
+		en: "Added to shopping cart."
+	},
+	goods_unfavorite:{
+		zh: "已移出清单",
+		en: "Removed."
+	},
+    qgprice:{
+        zh: "抢购价",
+        en: "Price"
+    },
+	input_code:{
+		zh: "输入代金券号码",
+		en: "Enter a voucher number"
+	},
+	exchange_coupon: {
+		zh: "兑换",
+		en: "Redeem"
+	},
+	can_use_coupon:{
+		zh: "我的代金券",
+		en: "My Voucher"
+	},
+	get_time: {
+		zh: "领取时间",
+		en: "Acquisition Time"
+	},
+	coupon_type:{
+		zh: "使用条件",
+		en: "Condition of Use"
+	},
+	coupon_price:{
+		zh: "面额",
+		en: "Value"
+	},
+	coupon_end_time:{
+		zh: "失效日期",
+		en: "Expiration Date"
+	},
+    coupon_use:{
+        zh:'最低消费：',
+        en:'Minimum purchase:'
+    },
+	full:{
+		zh: "满",
+		en: "full"
+	},
+	can_use:{
+		zh: "可用",
+		en: "can use"
+	},
+	too_fast:{
+		zh: "操作频繁！",
+		en: "Too many inputs."
+	},
+	exchange_success: {
+		zh: "兑换成功！",
+		en: "Applied."
+	},
+	code_error:{
+		zh: "兑换码错误！",
+		en: "Invalid voucher number."
+	},
+	exchange_error:{
+		zh: "兑换失败！",
+		en: "Redemption failed."
+	},
+    /******  个人中心  *******/
+    user_center: {
+        zh: '我的账户',
+        en: 'My Account'
+    },
+    Personal_information :{
+        zh: '个人信息',
+        en: 'Personal Info'
+    },
+    user_info_addre :{
+        zh: '地址',
+        en: 'Address'
+    },
+    address: {
+        zh: "我的自提点",
+        en: "My Pickup Location"
+    },
+    Manage_my_address: {
+        zh: "我的自提点",
+        en: "My Pickup Location"
+    },
+    Daa_area: {
+        zh: "增加自提点",
+        en: "Add Location"
+    },
+    Daa_address: {
+        zh: "新增收货地址",
+        en: "Add Address"
+    },
+    Default_address: {
+        zh: "默认自提点",
+        en: "Default Location"
+    },
+    setting_def: {
+        zh: "设置为默认自提点",
+        en: "Save as Default Location"
+    },
+    consignee: {
+        zh: '客户姓名',
+        en: 'Customer Name'
+    },
+    Shipping_address:{
+        zh: '收货地址',
+        en: 'Delivery Address'
+    },
+    reg_address:{
+        zh:'收货地址',
+        en:'Delivery Address'
+    },
+    reg_back:{
+        zh:'<<返回上一步',
+        en:'<< Back to previous page'
+    },
+    area_address:{
+        zh:'自提点/收货地址',
+        en:'Pickup Location / Delivery Address'
+    },
+    operation:{
+        zh :'操作',
+        en :'Operation'
+    },
+    type1_addre_info: {
+        zh: '默认收货地址将在购物时自动指定为您的当前收货地址，您可以选择使用或修改。',
+        en: 'The default shipping address will automatically be specified when shopping for your current shipping address, you can choose to use or modify.'
+    },
+    type2_addre_info: {
+        zh: '除了送货或邮寄到家，您还可以依据配送时间线路选择附近自提点取货。FreshGoGo将通过实时手机短信，App消息推送和Email，发给您发货和送达的具体时间。',
+        en: 'In additional to home or mail delivery, you can choose to pick up your order at a nearby pickup location with schedule route. FreshGoGo will notify your order status (ready to delivery/ship, in route for delivering /shipping, arrived/delivered) through text message, app notification and email.'
+    },
+    address_library: {
+        zh: '我的地址库',
+        en: 'My Address List'
+    },
+    No_shipping_address: {
+        zh: '请查看和选择您附近的自提点。我们将会把订单在配送日送至您选择的自提点，请您到自提点取货。',
+        en: 'You can always choose to pick up your orders at pickup locations. Please find your nearby pickup location. You will be notified when your order is arrived and ready for pick up.'
+    },
+    no_pick_list: {
+        zh: '请查看和选择您附近的自提点。我们将会把订单在配送日送至您选择的自提点，请您到自提点取货。',
+        en: 'You can always choose to pick up your orders at pickup locations. Please find your nearby pickup location. You will be notified when your order is arrived and ready for pick up.'
+    },
+    Address_options: {
+        zh: '请查看和选择您附近的自提点。我们将会把订单在配送日送至您选择的自提点，请您到自提点取货。',
+        en: 'You can always choose to pick up your orders at pickup locations. Please find your nearby pickup location. You will be notified when your order is arrived and ready for pick up.'
+    },
+    Save: {
+        zh: "保存",
+        en: "Save"
+    },
+    Address_Not_null: {
+        zh: "地址不能为空",
+        en: "Enter your address."
+    },
+    Set_success: {
+        zh: "设置成功！",
+        en: "Updated."
+    },
+    address_save_success: {
+        zh: "保存成功！",
+        en: "Saved."
+    },
+    address_Deleted: {
+        zh: "删除成功！",
+        en: "Deleted."
+    },
+    More_than_five: {
+        zh: "您的自提点大于5个了，请先删除！",
+        en: "Only up to 5 locations allowed."
+    },
+    Have_been_add: {
+        zh: "您已经添加过该自提点了！",
+        en: "This location was selected."
+    },
+    Please_choose: {
+        zh: '选择自提点',
+        en: 'Choose Pickup Location'
+    },
+    Recent_order: {
+        zh: '最近订单',
+        en: 'Recent Order'
+    },
+    order_no:{
+        zh:"订单号",
+        en:"Order Number"
+    },
+    commodity_num:{
+        zh: '商品数量：',
+        en: 'Item Quantity: '
+    },
+    Order_price: {
+        zh: "订单金额",
+        en: "Total Price"
+    },
+    no_order: {
+        zh: '亲，您还没有订单，快去挑选商品吧~',
+        en: 'No order history.'
+    },
+    goods_subtotal:{
+        zh:"总额",
+        en:"Total"
+    },
+    Account_detail: {
+        zh: "余额历史明细",
+        en: "Account History"
+    },
+    Recharge_records: {
+        zh: "充值记录",
+        en: "Refill History"
+    },
+    Consume_records: {
+        zh: "消费记录",
+        en: "Transactions"
+    },
+    time:{
+        zh: '日期',
+        en: 'Date'
+    },
+    search_button: {
+        zh: "查询",
+        en: "Search"
+    },
+    again_to_buy:{
+        zh:'再次购买',
+        en:'Re-order'
+    },
+    recharge_type: {
+        zh: '充值方式',
+        en: 'Prepaid Card Refill Option'
+    },
+    type: {
+        zh: '筛选：',
+        en: 'Type: '
+    },
+    no_record:{
+        zh: '暂无记录！',
+        en: 'No record.'
+    },
+    select_date:{
+        zh: '请选择日期范围！',
+        en: 'Please select a date range.'
+    },
+    select_return_good:{
+        zh:'请选择需要退款的商品',
+        en:'Please choose item(s) to apply for refund'
+    },
+    pick_up_list:{
+        zh: '自提点列表',
+        en: 'Pickup Location'
+    },
+	mode_2:{
+		zh:"备货中",
+		en:"Order in processing"
+	},
+	mode_3:{
+		zh:"配送中",
+		en:"Order on its way"
+	},
+	mode_4:{
+		zh:"已送达",
+		en:"Delivered"
+	},
+    mode_5 :{
+        zh:'订单失败',
+        en:'Order failed'
+    },
+    mode_15:{
+        zh: "订单已取消",
+        en: "Order canceled"
+    },
+    order_suc:{
+        zh:'订单已完成',
+        en:'Order completed'
+    },
+    in_refund :{
+        zh:'退款中',
+        en:'Processing refund'
+    },
+    refund_over :{
+        zh: '退款完成',
+        en: 'Refunded'
+    },
+    refund_audit :{
+        zh:'退款审核中',
+        en:'Processing refund'
+    },
+    refund_refused :{
+        zh:"拒绝退款",
+        en:'Refund rejected'
+    },
+    refund_failure :{
+        zh:'退款失败',
+        en:'Refund failed'
+    },
+    refund_audit_msg :{
+        zh:'请同时向FreshGoGo微信公众号发送问题商品的照片，以便我们快速处理。',
+        en:'Please send a picture of the problem item to us through FreshGoGo\'s official WeChat account.'
+    },
+    refund_success :{
+        zh:'退款成功',
+        en:'Refunded'
+    },
+    refund_error :{
+        zh:'退款失败。请联系客服！',
+        en:'Refund failed. Please contact customer service.'
+    },
+	config_order: {
+		zh: "确认收货",
+		en: "Order Receipt"
+	},
+    config_order_msg:{
+        zh:'点击【确认收货】，说明您已经收到订单内的所有商品，并且商品完好。确认收货后，您将不能进行退款操作。',
+        en:'By clicking “Order Receipt”, you acknowledge that you have received all ordered items and have no quality issue with any of items, and no refund request can be processed afterward.'
+    },
+	order_comment: {
+		zh: "订单评价",
+		en: "Order Review"
+	},
+	have_evaluation: {
+		zh: "已评价",
+		en: "Reviewed"
+	},
+	confir_success: {
+		zh: "确认成功",
+		en: "Confirmed"
+	},
+	com_num:{
+		zh: "商品数量：",
+		en: "Item Quantity: "
+	},
+	jian:{
+		zh: "件",
+		en: ""
+	},
+	order_price:{
+		zh: "订单金额",
+		en: "Total"
+	},
+	no_order:{
+		zh: "亲，您还没有订单，快去挑选商品吧~",
+		en: "No order history."
+	},
+	confirm:{
+		zh: "确认",
+		en: "Confirm"
+	},
+	cancel:{
+		zh: "取消",
+		en: "Cancel"
+	},
+	order_detail:{
+		zh: "订单详情",
+		en: "Order Details"
+	},
+	commodity_comment: {
+		zh: "星级评价",
+		en: "Star(s)"
+	},
+	star:{
+		zh: "星",
+		en: "Star"
+	},
+	comment_detail:{
+		zh: "输入评价内容",
+		en: "Write your comments"
+	},
+	comment_success: {
+		zh: "评价成功！",
+		en: "Review completed."
+	},
+    Comment_failure: {
+        zh: "评论失败",
+        en: "Review failed."
+    },
+	no_comment:{
+		zh: "您还没有评价",
+		en: "No review."
+	},
+    click_more:{
+        zh:'点击加载更多',
+        en:'Click to Load More'
+    },
+    no_more: {
+        zh: "没有更多了",
+        en: "End"
+    },
+	back_order:{
+		zh: "< 返回至我的订单",
+		en: '< Back to My Order'
+	},
+	vehicle_num:{
+		zh: "购买数量",
+		en: "Quantity"
+	},
+	real_num:{
+		zh: "购买数量",
+		en: "Quantity"
+	},
+	total_price:{
+		zh: "总额",
+		en: "Total"
+	},
+	all_cate:{
+		zh: "全部",
+		en: "All"
+	},
+	logout_success:{
+		zh: "退出成功！",
+		en: "Logout."
+	},
+    confirm_cancel:{
+        zh: "确认取消？",
+        en: "Cancel?"
+    },
+    cancel_success:{
+        zh: "取消成功",
+        en: "Canceled"
+    },
+    cancel_error:{
+        zh: "取消失败",
+        en: "Failed"
+    },
+    ArriveArea_msg1:{
+        zh:'缺失商品',
+        en:'Missing Product'
+    },
+    ArriveArea_msg2:{
+        zh:'商品包装破损',
+        en:'Packaging Damaged'
+    },
+    ArriveArea_msg3:{
+        zh:'商品质量问题',
+        en:'Quality Issue'
+    },
+    ArriveArea_msg4:{
+        zh:'非我所订商品',
+        en:'Wrong Item Received'
+    },
+    ArriveArea_msg5:{
+        zh:'产品数量或重量短缺',
+        en:'Quantity or Weight Shortage'
+    },
+    ArriveArea_msg6:{
+        zh:'产品过期',
+        en:'Product Expired'
+    },
+    ArriveArea_msg7:{
+        zh:'其他',
+        en:'Other'
+    },
+
+    cancel_order: {
+        zh: "取消订单",
+        en: "Cancel Order"
+    },
+    account_balance_low:{
+        zh: "您的账户余额不足。请选择其他支付方式，或购买充值卡支付。",
+        en: "No sufficient funds in your account. Please choose another payment method or refill your FreshGoGo Prepaid Card."
+    },
+    userarea_name:{
+        zh:"自提点",
+        en:'Pickup Location'
+    },
+    userarea_address:{
+        zh:'自提点地址',
+        en:'Address'
+    },
+    userarea_time:{
+        zh:'配送时间',
+        en:'Pickup Time Slot'
+    },
+    location_name:{
+        zh:'自提点',
+        en:'Pickup Location'
+    },
+    location_address:{
+        zh:'自提点地址',
+        en:'Address'
+    },
+    location_time:{
+        zh:'配送时间',
+        en:'Pickup Time Slot'
+    },
+    location_phone:{
+        zh:'电话',
+        en:'Phone Number'
+    },
+    shop_cart_pick: {
+        zh: "自提点",
+        en: "Pickup Location"
+    },
+    order_detail_title:{
+        zh: "订单明细",
+        en: "Order Details"
+    },
+    maohao:{
+        zh: "：",
+        en: ":&nbsp;"
+    },
+    order_create_time:{
+        zh: "下单时间",
+        en: "Order Time"
+    },
+    pay_money:{
+        zh:"实际支付",
+        en:"Final Total"
+    },
+    delivery_price:{
+        zh: "配送费",
+        en: "Delivery Fee"
+    },
+    tax:{
+        zh: "税金",
+        en: "Tax"
+    },
+    coupon_discount:{
+        zh: "优惠码折扣",
+        en: "Coupon Discount"
+    },
+    voucher_discount:{
+        zh: "代金券折扣",
+        en: "Voucher Discount"
+    },
+    service_terms: {
+        zh: "客户协议",
+        en: "Customer Agreement"
+    },
+    platform_term:{
+        zh: "平台使用条款",
+        en: " Platform Terms of Use"
+    },
+	fullname_address:{
+        zh: "全名",
+        en: "Full Name"
+    },
+    phonenumber_address:{
+        zh: "10位电话号码（必填）",
+        en: "10-digit phone number (Required)"
+    },
+    street_address_one:{
+        zh: "地址（必填）",
+        en: "Address (Required)"
+    },
+    street_address_two:{
+        zh: "公寓/房间/楼层（选填）",
+        en: "Apt / Suites / Floor (Optional)"
+    },
+    city:{
+        zh: "城市（必填）",
+        en: "City (Required)"
+    },
+    state:{
+        zh: "州（必填）",
+        en: "State (Required)"
+    },
+    zip_code:{
+        zh: "5位数字美国邮编（必填）",
+        en: "5-digit US zip code (Required)"
+    },
+    country:{
+        zh: "国家",
+        en: "Country"
+    },
+    login_mobile_pl:{
+        zh:'已注册手机号',
+        en:'Registered mobile number'
+    },
+    login_pass_pl:{
+        zh:'请输入您的密码',
+        en:'Enter your password'
+    },
+    usbank_msg1:{
+        zh:'请输入持卡人姓名',
+        en:'Enter first name on card'
+    },
+    usbank_msg2:{
+        zh:'请输入持卡人姓名',
+        en:'Enter last name on card'
+    },
+    usbank_msg3:{
+        zh:'请输入美国银行卡号码',
+        en:'Enter card number'
+    },
+    usbank_msg4:{
+        zh:'请输入routing number',
+        en:'Enter routing number'
+    },
+    usbank_msg5:{
+        zh:'请选择州',
+        en:'Please choose state'
+    },
+    usbank_msg6:{
+        zh:'请输入邮编',
+        en:'Enter zip code'
+    },
+    usbank_msg7:{
+        zh:'卡号不一致',
+        en:'Card numbers do not match'
+    },
+    usbank_msg8:{
+        zh:'请输入地址',
+        en:'Enter Address'
+    },
+    usbank_msg9:{
+        zh:'请输入城市',
+        en:'Enter City'
+    },
+    usbankcardno_invalid:{
+        zh: "银行卡号码格式错误！",
+        en: "The card number is invalid."
+    },
+    orderSub_msg1:{
+        zh:'请输入持卡人姓名',
+        en:'Enter name on card'
+    },
+    orderSub_msg2:{
+        zh:'请输入街道地址1',
+        en:'Enter street address 1'
+    },
+    orderSub_msg3:{
+        zh:'请输入城市名',
+        en:'Enter city name'
+    },
+    orderSub_msg4:{
+        zh:'请选择州',
+        en:'Please choose state'
+    },
+    orderSub_msg5:{
+        zh:'请输入邮编',
+        en:'Enter zip code'
+    },
+    orderSub_msg6:{
+        zh:'请选择国家',
+        en:'Please choose country'
+    },
+    orderSub_msg7:{
+        zh:'请选择信用卡类型',
+        en:'Please choose card type'
+    },
+    orderSub_msg8:{
+        zh:'请输入信用卡号码',
+        en:'Enter card number'
+    },
+    orderSub_msg9:{
+        zh:'请输入信用卡有效期',
+        en:'Enter expiration date'
+    },
+    exp_date_invalid:{
+        zh: "信用卡有效期错误",
+        en: "The expiration date is invalid."
+    },
+    orderSub_msg10:{
+        zh:'请输入CVV代码',
+        en:'Enter CVV code'
+    },
+    creditcardno_invalid:{
+        zh: "信号卡号码格式错误！",
+        en: "The credit card number is invalid."
+    },
+    cardno_cvv_invalid:{
+        zh: "信用卡号码或cvv错误",
+        en: "The credit card number or CVV is invalid."
+    },
+    credit_pay_error01:{
+        zh: "信用卡支付失败！",
+        en: "Your credit card is declined."
+    },
+    credit_pay_error44:{
+        zh: "账单地址验证失败！",
+        en: "Billing address was not verified."
+    },
+    credit_pay_error08:{
+        zh: "信用卡有效期或CVV码验证失败！",
+        en: "Expiration date or CVV code is incorrect."
+    },
+    shipment_status: {
+        zh: "配送状态",
+        en: "Order Tracking"
+    },
+    modifyArea:{
+        zh: "修改自提点",
+        en: "Pickup Location Change"
+    },
+    modifyAreaNew:{
+        zh: "修改送货时间",
+        en: "Date Update"
+    },
+    driven_status:{
+        zh: "物流车实时追踪",
+        en: "Real-time Tracking of Order Delivery"
+    },
+    not_driven_status:{
+        zh: "暂无更新信息",
+        en: "No status info yet."
+    },
+    order_delivery_time:{
+        zh:'送货时间',
+        en:'Delivery Time'
+    },
+    peisongriqi:{
+        zh: "请选择配送日期：",
+        en: "Please select delivery date:"
+    },
+    newzitidian:{
+        zh: "选择新的自提点",
+        en: "Select pickup location"
+    },
+    peisongshijianduan:{
+        zh: "配送时间段",
+        en: "Time Slot"
+    },
+    please_peisongriqi:{
+        zh: "请选择配送日期",
+        en: "Please select date."
+    },
+    please_peisongshijianduan:{
+        zh: "请选择配送日期",
+        en: "Please select time slot."
+    },
+    delivery_week_failed:{
+        zh: "【部分商品只在特定日期送货】",
+        en: "The product you have selected is only delivered on certain dates: "
+    },
+    delivery_time_failed:{
+        zh: "【因备货时间长，部分商品须提前下单】",
+        en: "【The product you have selected takes longer time to prepare and has earlier than regular ordering deadline: 】"
+    },
+    expired_at:{
+        zh: "有效期至",
+        en: "Expired at "
+    },
+    juhao:{
+        zh: "。",
+        en: ". "
+    },
+    maohao2:{
+        zh: "：",
+        en: ": "
+    },
+    xiaoshi:{
+        zh: "小时",
+        en: "hours"
+    },
+    brandTopic:{
+        zh: "美食商户",
+        en: "All Restaurant"
+    },
+    payOther:{
+        zh: "还需支付：",
+        en: "Remaining Payment: "
+    },
+    track_step1:{
+        zh: "司机已取货",
+        en: "Picked up by driver"
+    },
+    track_step2:{
+        zh: "已送达自提点或配送站点",
+        en: "Delivered to pickup location/delivery station"
+    },
+    xiangzi:{
+        zh: "箱子号：",
+        en: "Carton Number: "
+    },
+    index_cate:{
+        zh: "生鲜果蔬超市",
+        en: "Grocery"
+    },
+    index_topic:{
+        zh: "优选美食店家",
+        en: "Feature Store"
+    },
+    sms_notice:{
+        zh: "促销手机短信",
+        en: "Promotional SMS"
+    },
+    receive_yes:{
+        zh: "接收",
+        en: "Receive"
+    },
+    receive_no:{
+        zh: "不接收",
+        en: "Do not receive"
+    },
+    pickup_location:{
+        zh: "自提点",
+        en: "Pickup Location"
+    },
+    delivery_region:{
+        zh: "配送区域",
+        en: "Delivery Region"
+    },
+    view_list:{
+        zh: "列表查看",
+        en: "View List"
+    },
+    view_area_list:{
+        zh: "列表查看自提点",
+        en: "Pickup Location List"
+    },
+    view_home_list:{
+        zh: "送货到家邮编列表",
+        en: "Home Delivery Zip Code List"
+    },
+    home_zipcodes:{
+        zh: "<strong>支持送货到家的区域邮编列表：</strong>",
+        en: "<strong>Home delivery is available in following zip code:</strong>"
+    },
+    view_map:{
+        zh: "地图查看",
+        en: "View on Map"
+    },
+    area_select:{
+        zh: "区域筛选",
+        en: "Area"
+    },
+    pickup_notice:{
+        zh: "FreshGoGo目前支持送货到家和自提点取货两种配送方式，覆盖美东大部分地区。<br>1. <strong>送货到家。</strong>我们会直接将订单送至你的收货地址。<br>2. <strong>自提点取货。</strong>商品配送后您可以去离您最近的指定地点（自提点）取货。订单送达自提点后，我们会用短信、App消息和邮件通知您取货。请进入【我的账户】（需登录）设置您的常用自提点并在下单时选择自提点。",
+        en: "FreshGoGo delivers your order to home or nearby pickup location.<br> 1. <strong>Home Delivery.</strong> Your order will be delivered to your adddress.<br>2. <strong>Delivery to Pickup Location.</strong> You will pick up your order at a nearby location you select. Through text message, app notification, WeChat notification and email, FreshGoGo will notify you the exact time when your order is loaded onto the FreshGoGo's delivery vehicle and the exact time when the order arrives."
+    },
+    to_my_area:{
+        zh: "我的自提点",
+        en: "My Pickup Location"
+    },
+    set_default:{
+        zh: "设为默认",
+        en: "Default Location"
+    },
+    cur_save:{
+        zh: "保存自提点",
+        en: "Save"
+    },
+    view_notice:{
+        zh: "请在地图上选择自提点查看详情。",
+        en: "Choose pickup location to view details."
+    },
+    commodity_total_price:{
+        zh: "商品总额",
+        en: "Items Subtotal"
+    },
+    service_total_price:{
+        zh: "服务费",
+        en: "Service Charge"
+    },
+    coupon_total_price:{
+        zh: "优惠金额",
+        en: "Discount"
+    },
+    pay_total_price:{
+        zh: "合计支付",
+        en: "Grand Total"
+    },
+    arrive_time:{
+        zh: "预计到达时间：",
+        en: "Estimated Arrival Time: "
+    },
+    zitidian_tixing:{
+        zh: "温馨提示：预计送达时间仅供参考。订单送达后，我们会另有短信/消息/微信/email通知您。",
+        en: "FRIENDLY REMINDER:Pickup time slot is estimated. You will receive a ready to pickup notification through text/App/email which allow you to pick up."
+    },
+    service_free_1:{
+        zh: "* 商品总额满$",
+        en: "* No Service Fee for 1st order or order of $"
+    },
+    service_free_2:{
+        zh: "免收服务费，首单免费。",
+        en: " or more."
+    },
+    nomsg2:{
+        zh:'请填写取消订单的具体原因',
+        en:'Please enter your reason(s) (Required).'
+    },
+    bigny:{
+        zh:'全部区域',
+        en:'All Areas'
+    },
+    bigbsd:{
+        zh:'大波士顿地区(合并至全部区域)',
+        en:'Greater Boston (Migrated to All Areas)'
+    },
+    others:{
+        zh:'其他区域(合并至全部区域)',
+        en:'Other Region (Migrated to All Areas)'
+    },
+    dc:{
+        zh:'大华府地区(合并至全部区域)',
+        en:'Greater DC (Migrated to All Areas)'
+    },
+    changeCityConfirm:{
+        zh: '切换服务区域后，出售商品会有不同，订单亦会从新的区域配送中心进行配送。',
+        en: 'Items available for ordering may vary between FreshGoGo Regions.'
+    },
+    userAddressStr:{
+        zh: "收货地址：",
+        en: "My Address: "
+    },
+    modifyAddressStr:{
+        zh: "点击地图修改当前坐标：",
+        en: "en点击地图修改当前坐标: "
+    },
+    save_user_latlng:{
+        zh: "保存",
+        en: "Save"
+    },
+    delivery_self:{
+        zh: "自提点取货",
+        en: "Pick Up"
+    },
+    delivery_home:{
+        zh: "送货到家",
+        en: "Home Delivery"
+    },
+    delivery_post:{
+        zh: "直邮到家",
+        en: "Mail Order"
+    },
+    user_message:{
+        zh: "收货人信息",
+        en: "Delivery Address"
+    },
+    receive_address_str:{
+        zh: "收货人信息：",
+        en: "Delivery Address: "
+    },
+    edit_address:{
+        zh: "增加/更改收货地址",
+        en: "Add/Update Address"
+    },
+    de_fee_str:{
+        zh: "运费：",
+        en: "Delivery Fee: "
+    },
+    coupon_all:{
+    	zh: "通用券",
+    	en: "All Category Voucher"
+    },
+    coupon_category:{
+    	zh: "品类券",
+    	en: "Category Voucher"
+    },
+    coupon_use_all:{
+    	zh: "全平台通用",
+    	en: "Applicable for all categories"
+    },
+    coupon_minimum:{
+    	zh: "满$",
+    	en: "Minimum Purchase: $"
+    },
+    coupon_minimum_use:{
+    	zh: "可用",
+    	en: ""
+    },
+    coupon_use_limit:{
+    	zh: "限品类：",
+    	en: ""
+    },
+    expired_on:{
+    	zh: "有效期至",
+    	en: "Expired on "
+    },
+    coupon_get_time:{
+    	zh: "领取时间：",
+    	en: "Time of Receipt: "
+    },
+    coupon_applicable:{
+        zh: "可用代金券",
+        en: "Applicable Voucher"
+    },
+    coupon_non_applicable:{
+        zh: "不可用代金券",
+        en: "Non-applicable Voucher"
+    },
+    sendto:{
+        zh: "送至邮编：",
+        en: "Your zip code: "
+    },
+    non_zipcode:{
+        zh: "[点击设置]",
+        en: "[Input here]"
+    },
+    latest_delivery:{
+        zh: "最近送货日：",
+        en: "Delivery date: "
+    },
+    address_zipcode:{
+        zh: "请输入您的收货地址邮编：",
+        en: "Please enter/confirm your zip code:"
+    },
+    address_zipcode_holder:{
+        zh: "5位数字美国邮编",
+        en: "5-digit US zip code"
+    },
+    address_zipcode_alert:{
+        zh: "请输入5位数字的美国邮政编码！",
+        en: "Please enter 5-digit US zip code."
+    },
+    address_zipcode_not_find:{
+        zh: "您输入的邮编暂不支持购买配送",
+        en: "You have entered zip code which is not covered by our service."
+    },
+    address_zipcode_submit:{
+        zh: "确定",
+        en: "Submit"
+    },
+    address_zipcode_save:{
+        zh: "确定",
+        en: "Save"
+    },
+    address_zipcode_modify:{
+        zh: "保存",
+        en: "Save"
+    },
+    ziti_zipcode_all:{
+        zh: "查看所有自提点",
+        en: "View All Pickup Locations"
+    },
+    home_zipcode_no:{
+        zh: "暂不支持送货到家",
+        en: "Home delivery is not available in your area."
+    },
+    delivery_method:{
+        zh: "可选配送方式",
+        en: "Delivery Option"
+    },
+    redirect_by_city_number1:{
+        zh: "您输入的默认地址邮编属于【全部区域】平台的配送范围，是否立即跳转？（跳转平台后，您需要重新选择商品）",
+        en: "Your default delivery zip code boundaries in All Areas. Do you want to change to All Areas service? Your shopping cart will be emptied once change to different service area."
+    },
+    redirect_by_city_number2:{
+        zh: "您输入的默认地址邮编属于【大波士顿地区】平台的配送范围，是否立即跳转？（跳转平台后，您需要重新选择商品）",
+        en: "Your default delivery zip code boundaries in Greater Boston area. Do you want to change to Greater Boston service? Your shopping cart will be emptied once change to different service area."
+    },
+    redirect_by_city_number3:{
+        zh: "您输入的默认地址邮编属于【其他区域】平台的配送范围，是否立即跳转？（跳转平台后，您需要重新选择商品）",
+        en: "Your default delivery zip code boundaries in Other Region area. Do you want to change to Other Region service? Your shopping cart will be emptied once change to different service area."
+    },
+    redirect_by_city_number4:{
+        zh: "您输入的默认地址邮编属于【大华府地区】平台的配送范围，是否立即跳转？（跳转平台后，您需要重新选择商品）",
+        en: "Your default delivery zip code boundaries in Greater DC area. Do you want to change to Greater DC service? Your shopping cart will be emptied once change to different service area."
+    },
+    address_zipcode_msg:{
+        zh: "FreshGoGo支持送货到家和自提点提货两种配送方式。请输入/验证您的取货/收货地址邮编。（更新该邮编后，不支持在该新邮编地区配送的购物车商品将被自动移除）",
+        en: "FreshGoGo delivers your order to home or nearby pickup location. Please enter/confirm your zip code for pickup/home delivery. If you update the zip code, some products in your shopping cart may be deleted."
+    },
+    add_address_zipcode_msg:{
+        zh: "请设置您的收货地址邮编",
+        en: "Please enter your delivery zip code."
+    },
+    add_address_zipcode_info:{
+        zh: "设置邮编",
+        en: "Enter Your Zip Code"
+    },
+    home_address:{
+        zh: "我的送货到家地址",
+        en: "My Home Delivery Address"
+    },
+    add_home_address:{
+        zh: "+ 新增收货地址",
+        en: "+ Add Delivery Address"
+    },
+    full_name:{
+        zh: "收货人",
+        en: "Recipient"
+    },
+    is_home_yes:{
+        zh: "*以上地址支持送货到家",
+        en: "*We offer home delivery service in your area."
+    },
+    is_home_no:{
+        zh: "*以上地址不支持送货到家",
+        en: "*Home delivery is not available in your area."
+    },
+    default_home_address:{
+        zh: "默认地址",
+        en: "Default Address"
+    },
+    set_default_home_address:{
+        zh: "设为默认地址",
+        en: "Set as Default"
+    },
+    modify_home_address:{
+        zh: "修改地址",
+        en: "Edit"
+    },
+    del_home_address:{
+        zh: "删除地址",
+        en: "Delete"
+    },
+    receive_type:{
+        zh: "签收方式：",
+        en: "Delivery Instruction: "
+    },
+    zipcode_not_exist:{
+        zh: "您输入的邮编暂不支持购买配送",
+        en: "You have entered zip code which is not covered by our service."
+    },
+    error_home_address:{
+        zh: "您的邮编支持送货到家服务，请点击按钮增加/更改收货地址来验证覆盖和完成地址输入。",
+        en: "Your zip code is covered for Home Delivery service. Please add or edit your delivery address to verify and continue."
+    },
+    error_post_address:{
+        zh: "您的邮编支持直邮到家服务，请点击按钮增加/更改收货地址来验证覆盖和完成地址输入。",
+        en: "Your zip code is covered for Mail Order Shipping service. Please add or edit your shipping address to verify and continue ."
+    },
+    diff_checkout:{
+        zh: "您的默认收货地址邮编与当前选择的收货地址邮编不一致。是否切换为默认收货地址的邮编？<br>请注意：不支持在默认地址配送的购物车商品将被自动移除。",
+        en: "The delivery zip code entered on homepage does not match that in your default delivery address. Do you want to change to the zip code in your default delivery address? Some items in your shopping cart may be deleted."
+    },
+    diff_checkout1:{
+        zh: "您的默认收货地址邮编与当前选择的收货地址邮编不一致。",
+        en: "The delivery zip code entered on homepage does not match that in your default delivery address. "
+    },
+    diff_checkout2:{
+        zh: "是否切换为默认收货地址的邮编？",
+        en: " Do you want to change to the zip code in your default delivery address? "
+    },
+    diff_checkout3:{
+        zh: "请注意：不支持在默认地址配送的购物车商品将被自动移除。",
+        en: "Some items in your shopping cart may be deleted."
+    },
+    right_now_checkout:{
+        zh: "切换到默认收货地址？部分购物车商品可能会被移除。",
+        en: "Change to default delivery address? Some items in your shopping cart may be deleted."
+    },
+    zipcode_save_error:{
+        zh: "收货地址保存失败",
+        en: "Save failed."
+    },
+    home_address_default_diff:{
+        zh: "您要设定的新默认地址包含的邮编与选择商品时设定的邮编不同。部分不支持在新默认地址配送的购物车商品将被自动移除。",
+        en: "The delivery zip code in currently selected address does not match that entered on homepage. Some items in your shopping cart may be deleted."
+    },
+    user_home_address_info:{
+        zh: "收货人信息：",
+        en: "Delivery Address: "
+    },
+    douhao:{
+        zh: "，",
+        en: ", "
+    },
+    de_time:{
+        zh: "预计送达时间：",
+        en: "Estimated Arrival Time: "
+    },
+    please_choose_receive_type:{
+        zh: "请选择订单的签收方式！",
+        en: "Please set up delivery instruction."
+    },
+    delivery_way_str:{
+        zh: "配送方式",
+        en: "Delivery Option"
+    },
+    Delivery_Address1_null: {
+        zh: "地址不能为空",
+        en: "Enter your address."
+    },
+    Delivery_Address2_null: {
+        zh: "街道2不能为空",
+        en: "Enter your address line 2."
+    },
+    Delivery_fullname_null: {
+        zh: "收货人不能为空",
+        en: "Enter your full name."
+    },
+    Delivery_phone_null: {
+        zh: "电话不能为空",
+        en: "Enter your phone number."
+    },
+    delivery_phone:{
+        zh: "电话",
+        en: "Phone Number"
+    },
+    delivery_address:{
+        zh: "收货地址",
+        en: "Delivery Address"
+    },
+    delivery_username:{
+        zh: "收货人",
+        en: "Recipient"
+    },
+    tax_price:{
+        zh: "税金",
+        en: "Tax"
+    },
+    home_number_format_error:{
+        zh: "电话号码为10位数字！",
+        en: "Enter 10-digit phone number."
+    },
+    home_zipcode_error:{
+        zh: "请输入5位数字的美国邮政编码！",
+        en: "Enter 5-digit US zip code."
+    },
+    limit_plan_failed:{
+        zh: "【限送货日、限量供应】",
+        en: "***LIMITED TIME & QUANTITY*** "
+    },
+    limit_plan_str1:{
+        zh: "所选日期不配送",
+        en: "Delivery not available on selected date"
+    },
+    limit_plan_str2:{
+        zh: "库存不足，剩余数量：",
+        en: "Out of stock and remaining QTY is "
+    },
+    cur_store:{
+        zh: "当前商家：",
+        en: "Feature Store: "
+    },
+    area_home:{
+        zh: "自提+送货到家",
+        en: "Pickup Location + Home Delivery"
+    },
+    toareastr:{
+        zh: "自提点",
+        en: "Pickup Location"
+    },
+    tohomestr:{
+        zh: "送货到家",
+        en: "Home Delivery"
+    },
+    alipay_in_rmb:{
+        zh:"（人民币支付）",
+        en:" (Payment in RMB)"
+    },
+    change_right_now:{
+        zh: "立即切换",
+        en: "Change Now"
+    },
+    alipay_popup_back:{
+        zh:"返回",
+        en:"Back"
+    },
+    alipay_popup_continue:{
+        zh:"继续支付",
+        en:"Continue"
+    },
+    tips: {
+        zh: "提示",
+        en: "Tips"
+    },
+    alipay_service_price:{
+        zh:"外汇交易手续费",
+        en:"Foreign Currency Transaction Fee"
+    },
+	recommend_for_you:{
+        zh:"为您推荐",
+        en:"Our Picks"
+    },
+    home_address_default_diff_refresh:{
+        zh: "您要设定的送货地址/自提点包含的邮编与选择商品时设定的邮编不同。购物车商品的价格可能会有变化，并且部分不支持配送的购物车商品将被自动移除。页面将重新加载。",
+        en: "The delivery zip code in currently selected address / pickup location does not match that entered on homepage. The items and the pricing in your shopping cart maybe changed or removed."
+    },
+    cold_pack_price:{
+        zh: "冷链包装费",
+        en: "Chilled Packaging Fee"
+    },
+    my_plus:{
+        zh: "我的会员",
+        en: "My Membership"
+    },
+    plus_title:{
+        zh: "PLUS会员",
+        en: "FreshGoGo Plus"
+    },
+    plus_goods:{
+        zh: "会员商品",
+        en: "Discount Product"
+    },
+    cur_plus_coupon:{
+        zh: "PLUS会员现金券优惠",
+        en: "Plus Member Cash Voucher"
+    },
+    plus_coupon_price:{
+        zh: "PLUS会员现金券优惠",
+        en: "Plus Member Cash Voucher"
+    },
+    zone: {
+        zh:'片区',
+        en:'Zone.'
+    },
+    card_value:{
+        zh:'1. 选择充值卡面值',
+        en:"1. Select Prepaid Card Value"
+    },
+    payment_option:{
+        zh:'2. 选择支付方式',
+        en:"2. Payment Option"
+    },
+    payment_option2:{
+        zh:'选择支付方式',
+        en:"Payment Option"
+    },
+    check_price:{
+        zh:'3.确认价格并支付',
+        en:"3. Check Price & Pay"
+    },
+    sale_price_str:{
+        zh:'销售价格：',
+        en:"Price: "
+    },
+    buy_now:{
+        zh:'立即支付',
+        en:"Submit"
+    },
+    week_sale: {
+        zh:'本周特价',
+        en:'Weekly Special'
+    },
+    limit_t: {
+       zh:'每周一团',
+       en:'Group Deal'
+    },
+    ranking_t: {
+       zh:'美食热销榜',
+       en:'Best Sellers'
+    },
+    recommended_you: {
+       zh:'为您推荐',
+       en:'Our Picks'
+    },
+    plus_t:{
+        zh:'PLUS会员',
+        en:'PLUS Member'
+    },
+    plusVoucher:{
+        zh:"会员现金券（每周赠送1张会员券）",
+        en:"Member Cash Voucher (One voucher every week)"
+    },
+    order_detail_payment:{
+        zh:"支付详情：",
+        en:"Payment Information:"
+    },
+    easternTime:{
+        zh: "美东时间",
+        en: "Eastern Standard Time"
+    },
+    reply_title:{
+        zh: "掌柜回复",
+        en: "FreshGoGo"
+    },
+    no_comment:{
+        zh: "此用户没有填写评论！",
+        en: "No comment."
+    },
+    address_notice:{
+        zh: "因每栋建筑物对食品运送的规定不同，请在下单前先与大楼管理人员确认，我们可以按照您选择的签收方式完成配送。",
+        en: "Different apartment building may have different rules for food delivery. If you live in an apartment building, please double check with your building management to make sure your selected delivery method is allowed."
+    },
+    referral_history:{
+        zh:"邀请记录",
+        en:"Referral History"
+    },
+    mobile_number:{
+        zh:"被邀请人手机号",
+        en:"Mobile Number"
+    },
+    status:{
+        zh:"被邀请人状态",
+        en:"Status"
+    },
+    see_all: {
+        zh:'查看更多>>',
+        en:'See All>>'
+    },
+    order_details: {
+        zh:'订单详情',
+        en:'Order Details'
+    },
+    order_history:{
+    	zh: "历史订单",
+    	en: "Order History"
+    },
+    new_york:{
+    	zh: "纽约",
+    	en: "New York"
+    },
+    greater_boston:{
+    	zh: "波士顿",
+    	en: "Greater Boston"
+    },
+    other_region:{
+    	zh: "其他区域",
+    	en: "Other Region"
+    },
+    greater_dc:{
+    	zh: "大华府",
+    	en: "Greater DC"
+    },
+    current_platform:{
+    	zh: "当前平台",
+    	en: "Current Platform"
+    },   //手机端添加start
+    shopping_cart:{
+        zh:"购物车",
+        en:"Your Cart"
+    }, 
+    sub_items:{
+        zh: "件商品",
+        en: " items"
+    },
+    sub_total:{
+        zh: "总额：$",
+        en: "Subtotal: $"
+    },
+    to_checkout:{
+        zh: "下一步：配送方式",
+        en: "Next: Delivery Option"
+    },
+    order_no:{
+        zh:"订单号",
+        en:"Order Number"
+    },
+    maohao:{
+        zh: "：",
+        en: ":&nbsp;"
+    },
+    yifenxiang:{
+        zh: "已晒单",
+        en: "Shared"
+    },
+    qufenxiang:{
+        zh: "邀请有礼",
+        en: "Share"
+    },
+    extra_date_stop:{
+        zh: "（超过限单额）",
+        en: " (Overbooked)"
+    },
+    over_weight_ok:{
+        zh: "我知道了",
+        en: "OK"
+    },
+    order_detail_overweight:{
+        zh: "超体积/超重费",
+        en: "Overweight/Oversize Charge"
+    },
+     Order_price: {
+        zh: "订单金额",
+        en: " at "
+    },
+    receive_reminder:{
+        zh: "签收提示：",
+        en: "Reminder: "
+    },
+   receive_notice:{
+        zh: "如果您的住家是独立屋，我们会把配送箱子留在屋门前。如果是大楼，会交给门卫，或放在邮件室或其它安全的地方。配送人员也可能电话联络您下楼取货。",
+        en: "If you reside in a single house, we will leave the boxes at the front door. If your address is an apartment building, the boxes will be handed over to the doorman or placed in the lobby/mail room or other reception area. The delivery staff will call you to pickup the goods."
+    },
+    original_address:{
+        zh: "输入的地址：",
+        en: "Original Address:"
+    },
+    suggested_address:{
+        zh: "建议的地址：",
+        en: "Suggested Address:"
+    },
+    verify_address:{
+        zh: "地址校验",
+        en: "Verify Address"
+    },
+    save:{
+    	zh: "保存",
+    	en: "Save"
+    },
+    driver_tip:{
+        zh: "配送人员小费",
+        en: "Tips for Your Delivery Person",
+    },
+     suggest_tip:{
+        zh: "★ 建议小费：",
+        en: "★ Suggested tips: ",
+    },
+     change_tip:{
+        zh: "修改小费",
+        en: "Modify Tips",
+    },
+    tip_price_title:{
+        zh: "请输入小费金额",
+        en: "Input Tips Amount",
+    },
+    es_delivery_time: {
+        zh: "预计送达时间：",
+        en: "Estimated Delivery Time:"
+    },
+   refresh:{
+        zh: "刷 新",
+        en: "Refresh"
+    },
+   e_delivery_time:{
+        zh: "送达时间：",
+        en: "Delivery Time:"
+    },
+    e_delivery_pic:{
+        zh: "送达照片：",
+        en: "Picture of Delivery:"
+    },
+    e_clickto_big:{
+        zh: "（点击放大）",
+        en: "(Click to zoom in)"
+    },
+    e_time_tracking:{
+        zh: "配送人员位置",
+        en: "Real-time Tracking"
+    },
+    apply_service: {
+          zh: "申请售后",
+          en: "Request a Refund"
+      },
+      e_service_reason: {
+          zh: "售后原因",
+          en: "Reason"
+      },
+      e_service_num: {
+          zh: "申请数量：",
+          en: "Quantity:"
+      },
+      e_choose_options:{
+          zh: "退款款项退回至",
+          en: 'Your refund will be applied (back) to'
+      },
+      e_que_des:{
+          zh: "问题描述（必填）",
+          en: 'Detailed Description (Required)'
+      },
+      e_que_des2:{
+          zh: "问题描述",
+          en: 'Detailed Description'
+      },
+      e_input_que:{
+          zh: "请输入您的问题",
+          en: 'Please type here.'
+      },
+     e_refund_tips:{
+          zh: "* 实际退款金额可能有变化。",
+          en: '* Estimated amount.'
+      },
+      e_sub_apply:{
+          zh: "提交申请",
+          en: 'Submit'
+      },
+      e_service_query: {
+          zh: "售后查询",
+          en: "View Status"
+      },
+      e_handle_pro: {
+          zh: "处理进度",
+          en: "Status"
+      },
+      e_comm_record: {
+          zh: "沟通记录",
+          en: "Contact History"
+      },
+     e_fgg_msg: {
+          zh: "客服留言：",
+          en: "Customer Service:"
+      },
+     cus_title: {
+          zh: "送货留言",
+          en: "Delivery Instruction"
+      },
+     cus_title2: {
+          zh: "送货留言：",
+          en: "Delivery Instruction:"
+      },
+     request_refund: {
+          zh: "申请售后",
+          en: "Request Refund"
+      },
+      view_refund: {
+          zh: "查看申请",
+          en: "View  Refund"
+      },
+      refund_text_1:{
+          zh: "申请已提交",
+          en: "Request Submitted"
+      },
+      refund_text_2:{
+          zh: "退款处理中",
+          en: "Processing"
+      },
+      refund_text_3:{
+          zh: "完成退款",
+          en: "Refunded"
+      },
+      refund_text_4:{
+          zh: "申请取消",
+          en: "Refund Canceled"
+      },
+      refund_mode_11:{
+          zh: "退款处理中，请稍后查看。",
+          en: "We are processing your request."
+      },
+      refund_mode_10:{
+          zh: "申请已取消",
+          en: "Refund Canceled"
+      },
+      refund_mode_11:{
+          zh: "退款处理中，请稍后查看。",
+          en: "We are processing your request."
+      },
+      estimated_refund:{
+          zh: "预计退款金额：",
+          en: "Estimated Refund:"
+      },
+      order_refund_cancel:{
+          zh: "是否要取消退款申请？",
+          en: "Cancel the refund request?"
+      },
+      e_request_refund:{
+          zh: "申请退款金额：",
+          en: "Request Refund:"
+      },
+    
+
+      refund_reason_1:{
+        zh:'缺失商品',
+        en:'Missing Product'
+    },
+    refund_reason_2:{
+        zh:'商品包装破损',
+        en:'Packaging Damaged'
+    },
+    refund_reason_3:{
+        zh:'商品质量问题',
+        en:'Quality Issue'
+    },
+    refund_reason_4:{
+        zh:'非我所订商品',
+        en:'Wrong Item Received'
+    },
+    refund_reason_5:{
+        zh:'产品数量或重量短缺',
+        en:'Quantity or Weight Shortage'
+    },
+    refund_reason_6:{
+        zh:'产品过期',
+        en:'Product Expired'
+    },
+    refund_reason_7:{
+        zh:'其他',
+        en:'Other'
+    },
+      your_payment_method:{
+          zh: "原支付通道",
+          en: "Your original payment method"
+      },
+      your_account_balance:{
+          zh: "账户余额",
+          en: "Your Account Balance"
+      },
+      area_placeholder:{
+          zh: "请在此输入",
+          en: "Please type here."
+      },
+      refund_zero:{
+            zh: "退款金额不能为0",
+            en: "Refund cannot be zero."
+      },
+      area_toast:{
+          zh: "请输入您的问题",
+          en: "Please enter detailed description."
+      },
+      returngoodtips_title:{
+          zh: "退款申请提交成功！",
+          en: "Refund request submitted."
+      },
+      mode_10:{
+          zh: "拒绝退款",
+          en: "Refund Rejected"
+      },
+      mode_11:{
+          zh: "退款已完成",
+          en: "Refunded"
+      },
+      mode_12:{
+          zh: "退款失败",
+          en: "Refund Failed"
+      },
+      mode_13:{
+          zh: "已评价",
+          en: "Reviewed"
+      },
+      mode_14:{
+          zh: "查看评价",
+          en: "My Review"
+      },
+      mode_15:{
+          zh: "订单已取消",
+          en: "Order Canceled"
+      },
+      confirm_order_refund_cancel:{
+          zh: "取消退款",
+          en: "Cancel Refund"
+      },
+      backto_order_detail:{
+          zh: "< 返回订单详情",
+          en: "< Back to Order Details"
+      },
+      e_service_reason2: {
+          zh: "售后原因：",
+          en: "Reason:"
+      },
+      yes:{
+          zh: "是",
+          en: "Yes"
+      },
+      no:{
+          zh: "否",
+          en: "No"
+      },
+      repeat_submit:{
+          zh: "重复提交",
+          en: "Repeat Submit"
+      },
+       gg_score:{
+            zh: "GoGo积分",
+            en: "GoGo Point"
+        },
+       max_1:{
+            zh:"最多可以使用点数：",
+            en:"Maximum points applicable: "
+        },
+       score_notices:{
+            zh: "★ 满100点可以使用。",
+            en: "★ Redeemable after reached 100 points."
+        },
+        select:{
+            zh: "去选择 >",
+            en: "Select >"
+        },
+        use_conditions:{
+            zh: "使用规则",
+            en: "Conditions of Use"
+        },
+        use_points:{
+            zh: "使用积分",
+            en: "Use Points"
+        },
+        select_amount:{
+            zh: "使用积分数量",
+            en: "Select amount:"
+        },
+        no_point:{
+            zh: "本单暂不使用积分",
+            en: "No points used"
+        },
+        pay_plus2_info:{
+            zh:"1. 选择会员计划",
+            en:"1. Choose Your Plan"
+        },
+       score_rule_title:{
+            zh:"GoGo积分使用规则",
+            en:"GoGo Point Terms and Conditions"
+        },
+       score_rule_h4_1:{
+            zh:"使用条件：",
+            en:"Conditions of Use"
+        },
+       score_rule_p1_1:{
+            zh:"1. 积分数量大于100点才可使用；",
+            en:"1. Points must be greater than 100 to be used;"
+        },
+       score_rule_p1_2:{
+            zh:"2. 每次最多可以使用积分的抵扣订单金额比例根据GoGo VIP等级计算；",
+            en:"2. Cannot exceed the percentage of total order amount bases on GoGo VIP levels. ;"
+        },
+       score_rule_p1_3:{
+            zh:"3. 不适用于购买FreshGoGo充值卡， PLUS会员。",
+            en:"3. Not applicable to FreshGoGo Prepaid Card and PLUS membership."
+        },
+       score_rule_h4_2:{
+            zh:"使用数量：",
+            en:"Redemption Details"
+        },
+       score_rule_p2_1:{
+            zh:"1. 可使用积分的数量是100的整数倍；",
+            en:"1. Points can only be redeemed in multiples of 100;"
+        },
+       score_rule_p2_2:{
+            zh:"2. 100积分=1美元。",
+            en:"2. 100 points = 1 dollar."
+        },
+       score_rule_p3:{
+            zh:"成为会员，获得10倍积分返还>>",
+            en:"Become a PLUS member and receive 10x more rebate>>"
+        },
+       voucher_universal:{
+            zh:"通用代金券",
+            en:"Universal Voucher"
+        },
+        voucher_category:{
+            zh:"品类代金券",
+            en:"Category Voucher "
+        },
+       voucher_category_note:{
+            zh:"",
+            en:""
+        },
+       voucher_confirm:{
+            zh:"确认使用",
+            en:"Apply"
+        },
+      join_plus_bonus:{
+            zh: "购买会员得积分",
+            en: "Member Purchase Bonus"
+      },
+      member_rebate:{
+            zh: "PLUS会员消费返利",
+            en: "PLUS Member Rebate"
+       },
+      order_rebate:{
+            zh: "消费返利",
+            en: "Order Rebate"
+       },
+      click_bonus:{
+            zh: "发起跟买被点击奖励",
+            en: "Click Bonus for Share and Earn"
+       },
+      share_rebates:{
+            zh: "邀请好友跟买回馈",
+            en: "Share and Earn Rebates"
+       },
+      order_cancel_score:{
+            zh: "订单取消返还积分",
+            en: "Order Cancellation"
+       },
+      current_point:{
+            zh: "账号总积分：",
+            en: "Current Points: "
+       },
+      score_payment :{
+            zh: "实际支付",
+            en: "Payment"
+        },
+      confirmOk:{
+          zh: "确定",
+          en: "OK"
+      },
+    score_rule_h4_3:{
+        zh:"如何获得GoGo积分：",
+        en:"How to earn GoGo Point"
+    },
+   score_rule_p3_1:{
+        zh:"1. 根据不同GoGo VIP等级，下单消费获得0.2%至2%的积分返利；",
+        en:"1. Place orders to receive between 0.2% to 2% rebates base on GoGo VIP levels."
+    },
+     score_rule_p3_2:{
+         zh:"2. PLUS会员获得2%的最高积分返利；",
+         en:"2. PLUS members to get 2% back on every purchase."
+     },
+     score_rule_p3_3:{
+          zh:"3. 跟买分享邀请好友享受折扣；",
+          en:"3. Buy With Me to invite Friends to Save with you."
+      },
+      score_rule_p3_4:{
+           zh:"4. 发布买家秀。",
+           en:"4. Post Show & Tell reviews."
+       },
+
+    order_merge_str:{
+        zh:'您在选择的送货日已经有订单，我们将合并您的订单至已有订单，并免收服务费。',
+        en:'You have already placed an order on the selected delivery date. Your order will be merged into the existing order without an additional service charge.'
+    },
+    order_merge_cancel:{
+        zh: "您要取消的订单已经与其他同一送货日、同一自提点/到家地址的订单进行了合并。取消该订单将同时取消被合并的订单。",
+        en: "The order you wish to cancel has been merged with other order(s) with the same delivery date and pickup/delivery location. Canceling the order will cancel any merged order(s)."
+    },
+    friendly_reminder_title:{
+        zh: "温馨提示",
+        en: "Friendly Reminder",
+    },
+    your_payment_method:{
+        zh: "原支付通道",
+        en: "Your original payment method"
+    },
+    your_account_balance:{
+        zh: "账户余额",
+        en: "Your Account Balance"
+    },
+    area_placeholder:{
+        zh: "请在此输入",
+        en: "Please type here."
+    },
+    refund_zero:{
+          zh: "退款金额不能为0",
+          en: "Refund cannot be zero."
+    },
+    area_toast:{
+        zh: "请输入您的问题",
+        en: "Please enter detailed description."
+    },
+    returngoodtips_title:{
+        zh: "退款申请提交成功！",
+        en: "Refund request submitted."
+    },
+    mode_10:{
+        zh: "拒绝退款",
+        en: "Refund Rejected"
+    },
+    mode_11:{
+        zh: "退款已完成",
+        en: "Refunded"
+    },
+    mode_12:{
+        zh: "退款失败",
+        en: "Refund Failed"
+    },
+    mode_13:{
+        zh: "已评价",
+        en: "Reviewed"
+    },
+    mode_14:{
+        zh: "查看评价",
+        en: "My Review"
+    },
+    mode_15:{
+        zh: "订单已取消",
+        en: "Order Canceled"
+    },
+    confirm_order_refund_cancel:{
+        zh: "取消退款",
+        en: "Cancel Refund"
+    },
+    backto_order_detail:{
+        zh: "< 返回订单详情",
+        en: "< Back to Order Details"
+    },
+    e_service_reason2: {
+        zh: "售后原因：",
+        en: "Reason:"
+    },
+    yes:{
+        zh: "是",
+        en: "Yes"
+    },
+    no:{
+        zh: "否",
+        en: "No"
+    },
+    repeat_submit:{
+        zh: "重复提交",
+        en: "Repeat Submit"
+    },
+    points: {
+    	zh: "点",
+    	en: "points"
+    },
+    see_score: {
+    	zh: "查看积分",
+    	en: "Point History"
+    },
+    plus_validity:{
+        zh: "会员有效期：",
+        en: "Valid Period: "
+    },
+    plus_certificate:{
+        zh: "免费会员券：",
+        en: "Cash Voucher: "
+    },
+    plus_rebate_tit:{
+        zh: "消费返利：",
+        en: "Cash Rebate: "
+    },
+    plus_effective_date_tit:{
+        zh: "生效日期：",
+        en: "Effective date: "
+    },
+    plus_rebate:{
+        zh: "商品售价的2%（比非会员返利高10倍）",
+        en: " 2% rebate in GoGo Points (10x more rebate than non-members)"
+    },
+    plus_effective_date:{
+        zh: "购买日生效",
+        en: "on the day of membership purchase"
+    },
+    rule_notice:{
+        zh: "会员券和返利说明",
+        en: "Cash Voucher & Rebate"
+    },
+    rule_h4_1:{
+        zh: "会员券",
+        en: "Cash Voucher"
+    },
+    rule_p1_1:{
+        zh: "PLUS会员券每周发放1张，有效期14天。同一个配送日只可在一个主订单使用一张会员券，合单的副订单不可使用。",
+        en: "PLUS members will receive one cash voucher per week, valid for 14 days. Only one cash voucher may be redeemed per purchase. Not applicable to add-on order."
+    },
+    rule_p1_2:{
+        zh: "可跟其他商品代金券一起使用。",
+        en: "Can be combined with other product vouchers."
+    },
+    rule_h4_2:{
+        zh: "消费返利",
+        en: "Cash Rebate"
+    },
+    rule_p2_1:{
+        zh: "消费返利以积分形式返还。加入会员后，配送成功的订单产品金额每满1美元，返还2积分。",
+        en: "Cash rebate will be rewarded in GoGo Points. After becoming a PLUS member, every dollar spent will be rewarded 2 points after order is delivered."
+    },
+    rule_p2_2:{
+        zh: "积分可用于支付订单，100积分=1美元，每次最多可以使用积分抵扣订单金额的50%。",
+        en: "GoGo Points can be used as a method of payment; 100 points equal to 1 dollar. Cannot exceed 50% of the total amount of a purchase if paying by points."
+    },
+    rule_p2_3:{
+        zh: "积分的计算到个位数，无四舍五入。",
+        en: "Decimal values of points leave to 1 without rounding."
+    },
+    rule_p2_3:{
+        zh: "积分的计算到个位数，无四舍五入。",
+        en: "Decimal values of points leave to 1 without rounding."
+    }, 
+    gg_score:{
+        zh: "GoGo积分",
+        en: "GoGo Point"
+    },
+     rebate_history:{
+           zh: "获得",
+           en: "Received"
+       },
+     transactions:{
+           zh: "消费",
+           en: "Spent"
+      },
+      registration_bonu:{
+            zh: "注册账户得积分",
+            en: "Account Registration Bonus"
+       },
+      member_rebate:{
+            zh: "PLUS会员消费返利",
+            en: "PLUS Member Rebate"
+       },
+      order_rebate:{
+            zh: "消费返利",
+            en: "Order Rebate"
+       },
+      click_bonus:{
+            zh: "发起跟买被点击奖励",
+            en: "Click Bonus for Share and Earn"
+       },
+      share_rebates:{
+            zh: "邀请好友跟买回馈",
+            en: "Share and Earn Rebates"
+       },
+      order_cancel_score:{
+            zh: "订单取消返还积分",
+            en: "Order Cancellation"
+       },
+      score_order:{
+            zh: "订单号",
+            en: "Order"
+       },
+       score_order:{
+             zh: "订单号",
+             en: "Order"
+        },
+      score_invited:{
+            zh: "跟买人",
+            en: "Invited"
+       },
+      score_del_date:{
+            zh: "送货日",
+            en: "Delivery Date"
+       },
+      score_detail: {
+           zh: "积分明细",
+           en: "Point History"
+       },
+      gogoRecipe:{
+          zh: "GoGo菜谱",
+          en: "GoGo Recipe"
+      },
+      gogoRecipe2:{
+          zh: "GoGo菜谱：",
+          en: "GoGoRecipe: "
+      },
+      gogoRecipe3:{
+         zh: "GoGo菜谱",
+         en: "Recipe"
+      },
+       menu_all:{
+            zh: "全部",
+            en: "All"
+        },
+        recommended_recipe:{
+           zh: "推荐做法",
+           en: "Recommended Recipe"
+       },
+        ingredient_list:{
+           zh: "食材清单",
+           en: "List of Ingredients"
+       },
+       main_ingredient:{
+           zh: "主料",
+           en: "Main Ingredients:"
+       },
+       recommended_recipe:{
+           zh: "辅料",
+           en: "Seasoning Ingredients:"
+       },
+       main_ingredient2:{
+           zh: "主料商品",
+           en: "Main Products"
+       },
+       recommended_recipe2:{
+           zh: "辅料商品",
+           en: "Seasoning Products"
+       },
+       cooking_steps:{
+           zh: "烹饪步骤",
+           en: "Cooking Instructions"
+       },
+      cooking_diff:{
+           zh: "难度：",
+           en: "Difficulty: "
+       },
+       cooking_time:{
+           zh: "时长：",
+           en: "Cook Time: "
+       },
+         recomm_recipe_lan:{
+            zh: "推荐菜谱",
+            en: "Recommended Recipe"
+        },
+      
+          input_tel_email:{
+            zh: "输入手机号码",
+            en: "Enter Phone Number"
+        },
+        
+        success_received:{
+            zh: "领取成功！请用输入的手机号注册为FreshGoGo账户，方可使用代金券。",
+            en: "Success! Please use the same mobile number you entered to sign up for a FreshGoGo account in order to receive the referral voucher."
+        },
+        success_received2:{
+            zh: "领取成功！请用输入的手机号注册为FreshGoGo账户，方可使用优惠。",
+            en: "Success! Please use the same mobile number you entered to sign up for a FreshGoGo account in order to receive this special offer. "
+        },
+        enter_correct_number:{
+            zh: "输入正确的手机号进行领取！",
+            en: "Please enter the correct mobile number format."
+        },
+        i_ok:{
+          zh: "知道了",
+          en: "OK"
+        },
+        area2_toast:{
+            zh: "请输入评价文字",
+            en: "Please input your review."
+          },
+       request_refund_tips:{
+            zh: "请上传图片",
+            en: "Please upload photos.",
+        },
+        mjx_comment_area1:{
+             zh: "撰写30字以上内容，赢取额外奖励",
+             en: "Input at least 30 characters to earn points."
+         },
+         mjx_comment_p1_01:{
+              zh: "晒美食、秀厨艺、分享好物，GoGo积分赚不停！撰写30字以上内容并上传图片，每条成功发布的晒单可得 ",
+              en: "Show off your cooking skills, share your favorite dish, or reveal a goodie and earn unlimited GoGo Points! You will receive "
+          },
+         mjx_comment_p1_02:{
+              zh: "。",
+              en: " for each approved Show & Tell."
+          },
+         mjx_comment_p2_01:{
+              zh: "晒单被评为“人气买家秀”，再得 ",
+              en: "You will receive extra "
+          },
+         mjx_comment_p2_02:{
+              zh: "。",
+              en: "  for each Top Show & Tell awarded."
+          },
+         mjx_comment_p3_01:{
+              zh: "其他客户点赞您的晒单，可得 ",
+              en: "You will earn "
+          },
+         mjx_comment_p3_02:{
+              zh: "。",
+              en: " for each like you receive."
+          },
+          e_sub_apply:{
+              zh: "确认提交",
+              en: 'Submit'
+          },
+        mjx_zan_score:{
+            zh: "买家秀被点赞",
+            en: "Like from Show & Tell"
+        },
+        mjx_pass_score:{
+            zh: "买家秀审核通过",
+            en: "Show & Tell Approved"
+        },
+        mjx_top_score:{
+            zh: "被评为人气买家秀",
+            en: "Top Show & Tell Awarded"
+        },
+        remove_comfirm:{
+            zh: "从购物车删除商品？",
+            en: "Delete item from your cart?"
+        },
+        delivery_home2:{
+            zh: "(订购满额免收配送费)",
+            en: "(Free shipping with minimum purchase)"
+        },
+        choose_time_lan:{
+            zh: "配送日期",
+            en: "Delivery Date"
+        },
+        get_lan:{
+            zh: "领取",
+            en: "Redeem"
+        },
+        max_num_lan:{
+            zh: "最大数量为",
+            en: "Limit "
+        },
+        add_goods_lan:{
+            zh: "凑单商品",
+            en: "Free Gift with Purchase"
+        },
+        give_away_lan:{
+            zh: "【免费赠送】",
+            en: "[Free Gift]"
+        },
+        short_price_lan:{
+            zh: " 还需购买 $",
+            en: " Need $"
+        },
+        short_price_lan2:{
+            zh: " 可以换购",
+            en: " more to qualify."
+        },
+        go_agoods_lan:{
+            zh: "去凑单 >",
+            en: "Shop now >"
+        },
+        cart_notice_lan:{
+            zh: "促销商品需要先购买主商品，将主商品加入购物车？",
+            en: "Must add eligible product to shopping cart in order to redeem promotional product. Add now?"
+        },
+        search_result_lan:{
+            zh: "搜索结果> ",
+            en: "Search Result > "
+        },
+        cart_checkout_str1:{
+            zh: "删除产品",
+            en: "Remove Item(s)"
+        },
+        cart_checkout_str2:{
+            zh: "重新选择送货日",
+            en: "Change Date"
+        },
+        cart_not_covered:{
+            zh: "所选日期不配送",
+            en: "Delivery Not Available"
+        },
+        confirm_submit2: {
+        	zh: "立即注册",
+        	en: "Sign Up Now"
+        },
+         delete_all:{
+            zh: "删除所有商品",
+            en: "Delete All Items"
+        },
+        delete_all_notice:{
+            zh: "从购物车删除所有商品？",
+            en: "Delete all items from your cart?"
+        },
+        goods_recipe:{
+            zh: "GoGo菜谱",
+            en: "GoGo Recipe"
+        },
+         plus_validity2:{
+          zh: "会员有效期:",
+          en: "Valid Period:"
+       },
+          renew_title1:{
+            zh: "自动续费",
+            en: "Auto-Renew"
+        },
+        renew_btn1:{
+            zh: "立即续费",
+            en: "Renew Now"
+        },
+        renew_btn2:{
+            zh: "取消自动续费",
+            en: "Cancel Auto-Renew"
+        },
+        renew_p1:{
+            zh: "为持续享受会员权益，会员计划默认是到期自动续费。在会员到期日，我们会从您账户保存的信用卡扣款进行自动续费。",
+            en: "To ensure continuous access to member benefits, our membership plans default to automatic renewal. On the membership expiration date, we will automatically renew the membership period by charging the credit card on file in your account."
+         },
+        renew_p2:{
+            zh: "购买会员后，您可以在【我的会员】页面随时取消自动续费。",
+            en: "After purchasing a membership, you can cancel the automatic renewal at any time on the [My Membership] page."
+         },
+        renew_p199:{
+              zh: "为持续享受会员权益，支付方式选择信用卡购买会员，计划到期自动续费。选择其他支付方式不支持自动续费，为一次性购买52周会员。",
+              en: "To ensure continuous access to Plus member benefits, this plan will default to automatically renewal for credit card purchases. On the membership expiration date, we will automatically renew the membership period by charging the credit card on file in you account. Any other payment method purchases will not be automatically renewal, but you can renew the membership before the expiration date. "
+           },
+         renew_p299:{
+              zh: "信用卡购买会员14天后，您可以在【我的会员】页面取消自动续费。其他支付方式购买会员，可以在到期前支付续约会员。",
+              en: "After 14 days of credit card purchased membership, you can cancel the automatic renewal at any time on the [My Plus Membership] page."
+         },
+        renew_box1:{
+            zh: "取消到期自动续费，您可能会错过：<br/> 1. 每周1张$3现金券（结账时自动扣减）；<br/> 2. 2%的商品消费积分返利； <br/> 3. 数十种会员专享商品折扣。<br/> 取消自动续费，不会影响您当前的会员福利。",
+            en: "If you cancel automatic renewal, you may miss: <br/> 1. One $3 Member Voucher per week (automatic deduction at checkout); <br/> 2. 2% back on every purchase; <br/> 3. Dozens of member only discounted products. <br/><br/> Cancelling automatic renewal does not affect your current member benefits."
+       },
+        renew_cancel1:{
+            zh: "确定",
+            en: "Confirm cancellation"
+        },
+       renew_back1:{
+            zh: "返回",
+            en: "Back"
+        },
+        renew_notice1:{
+            zh: "您的会员自动续费功能已取消。",
+            en: "Your membership automatic renewal has been canceled."
+        },
+        renew_intro1:{
+            zh: "到期日自动续费。可随时取消自动续费。",
+            en: "Renew on the expire date. Can be cancelled at anytime."
+        },
+        add_buy_lan:{
+            zh: "低价加买",
+            en: "Buy More & Save"
+        },
+        cart_notice1_lan:{
+            zh: "促销商品需要先购买主商品，将主商品加入购物车？",
+            en: "Must add eligible product to shopping cart in order to redeem promotional product. Add now?"
+        },
+        limit_one_lan:{
+            zh: "限1件",
+            en: "Limit 1"
+        },
+        second_off_lan1:{
+            zh: "第二件",
+            en: "Second Item "
+        },
+        second_off_lan2:{
+            zh: "折，还差一件",
+            en: " Off, Add a second item."
+        },
+        second_off_lan3:{
+            zh: "折，已优惠$",
+            en: " Off,  Saved $"
+        },
+        second_off_lan4:{
+            zh: "折",
+            en: " Off"
+        },
+        Present_str:{
+            zh: "购物车金额已不满足赠送/超值换购商品条件。赠送/超值换购商品将被删除。",
+            en: "The total amount in your shopping cart no longer meets the minimum requirement of the gift item(s) or add-on item(s). These items will be removed."
+        },
+        is_online_name:{
+            zh: "【已下架】",
+            en: " [Discontinued]"
+        },
+        delete_all:{
+            zh: "删除所有商品",
+            en: "Delete All Items"
+        },
+        delete_all_notice:{
+            zh: "从购物车删除所有商品？",
+            en: "Delete all items from your cart?"
+        },
+        to_shopping_lan:{
+            zh: "去凑单",
+            en: "Browse"
+        } ,
+         to_exchange_lan:{
+            zh: "去换购",
+            en: "Get Add-on Deals"
+        } ,
+        to_exchange_again_lan:{
+            zh: "重新换购",
+            en: "Reselect"
+        },
+        exchange_goods_lan:{
+            zh: "凑单商品",
+            en: "Filler Items"
+        },
+        to_exchange_goods_lan:{
+            zh: "超值换购",
+            en: "Add-on Deals"
+       },
+      plus_validity2:{
+          zh: "会员有效期：",
+          en: "Valid Period:"
+       },
+        renew_title1:{
+            zh: "自动续费",
+            en: "Auto-Renew"
+        },
+        maohao:{
+            zh: "：",
+            en: ": "
+        },
+        renew_btn1:{
+            zh: "立即续费",
+            en: "Renew Now"
+        },
+        renew_btn2:{
+            zh: "取消自动续费",
+            en: "Cancel Auto-Renew"
+        },
+        renew_p1:{
+            zh: "为持续享受会员权益，会员计划默认是到期自动续费。在会员到期日，我们会从您账户保存的信用卡扣款进行自动续费。",
+            en: "To ensure continuous access to member benefits, our membership plans default to automatic renewal. On the membership expiration date, we will automatically renew the membership period by charging the credit card on file in your account."
+         },
+        renew_p2:{
+            zh: "购买会员后，您可以在【我的会员】页面随时取消自动续费。",
+            en: "After purchasing a membership, you can cancel the automatic renewal at any time on the [My Membership] page."
+         },
+        renew_box1:{
+            zh: "取消到期自动续费，您可能会错过：<br/> 1. 每周1张$3现金券（结账时自动扣减）；<br/> 2. 2%的商品消费积分返利； <br/> 3. 数十种会员专享商品折扣。<br/> 取消自动续费，不会影响您当前的会员福利。",
+            en: "If you cancel automatic renewal, you may miss: <br/> 1. One $3 Member Voucher per week (automatic deduction at checkout); <br/> 2. 2% back on every purchase; <br/> 3. Dozens of member only discounted products. <br/><br/> Cancelling automatic renewal does not affect your current member benefits."
+       },
+        renew_cancel1:{
+            zh: "确定",
+            en: "Confirm cancellation"
+        },
+       renew_back1:{
+            zh: "返回",
+            en: "Back"
+        },
+        renew_notice1:{
+            zh: "您的会员自动续费功能已取消。",
+            en: "Your membership automatic renewal has been canceled."
+        },
+        exchange_goods_lan2:{
+            zh: "凑单商品区",
+            en: "Filler Items"
+        },
+        choose_exgoods_lan1:{
+            zh: "选择换购商品",
+            en: "Choose Add-on Items"
+        },
+        max_num_lan1:{
+            zh: "最多可选择2种换购商品",
+            en: "You can select up to 2 items."
+        },
+        max_num_lan2:{
+            zh: "该商品最多换购1件",
+            en: "Limit 1"
+        },
+        picking_list_lan1:{
+            zh: "包装清单(各1份)：",
+            en: "Includes (one of each):"
+        },
+        addon_short_lan1:{
+            zh: "还差$",
+            en: "Needs more $"
+        },
+        addon_short_lan2:{
+            zh: "可以换购",
+            en: "."
+        },
+        addon_chosen_lan1:{
+            zh: "件已选择",
+            en: " selected"
+        },
+       renew_intro1:{
+            zh: "到期日自动续费。可随时取消自动续费。",
+            en: "Renew on the expire date. Can be cancelled at anytime."
+        },
+        remarks:{
+             zh: "备注",
+             en: "Remark"
+        },
+         etf_egift_card:{
+            zh: "礼品卡",
+            en: "eGift Card"
+        },
+        etf_recipient:{
+             zh: "受赠人：",
+             en: "Recipient: "
+         },
+        etf_sender:{
+             zh: "赠礼人：",
+             en: "Sender: "
+         },
+         gift_message:{
+             zh: "留言：",
+             en: "Message: "
+         },
+         credit_card:{
+             zh: "信用卡",
+             en: "Credit Card"
+         },
+         type1hb:{
+             zh: "领取红包",
+             en: "Cash Bonus"
+         },
+         type4hb:{
+             zh: "已使用",
+             en: "Used"
+         },
+         type5hb:{
+             zh: "已过期",
+             en: "Expired"
+         },
+         hongbao_mask2_btn:{
+             zh:"确认红包翻倍",
+             en:"Confirm Multiplication"
+         },
+         hongbao_mask2_later:{
+            zh:"我再想想",
+            en:"Maybe later"
+         },
+         headCart:{
+             zh:"件",
+             en:"items"
+         },
+         cash_bonus:{
+             zh:"本周红包",
+             en:"Cash Bonus"
+         },
+         
+        cmask_h4_lan:{
+            zh:"到货提醒",
+            en:"Restock Alert"
+        },
+        cmask_p_lan1:{
+            zh:"设置到货提醒后，售罄的商品再次上架，我们会第一时间通知您!",
+            en:"Be notified when this product is back in stock!"
+        },
+        cmask_p_lan2:{
+            zh:"请确认您接收到货提醒的邮箱和手机号码。",
+            en:"Please confirm your email address and mobile number for alerts."
+        },
+        remind_lan:{
+            zh:"到货提醒",
+            en:"Notify Me"
+        },
+        remindrd_lan:{
+            zh:"已设置到货提醒",
+            en:"Alert On"
+        },
+        mobile_email_null: {
+            zh:"请输入您的邮箱或手机号！",
+            en:"Please input your mobile number or email address."
+        },
+        month_sell_lan1:{
+            zh:"月销量：",
+            en:""
+        },
+        month_sell_lan2:{
+            zh:"",
+            en:" sold"
+        },
+        shopping_tit:{
+            zh:"美食商城",
+            en:"Food Court"
+        },
+        shopping_tit_scan:{
+            zh:"按餐厅浏览",
+            en:"ALL RESTAURANTS"
+        },
+        food_categories:{
+            zh:"按美食分类浏览",
+            en:"VIEW BY CATEGORIES"
+        },
+        related_products: {
+            zh:'相关商品',
+            en:'Related Products'
+        },
+        frequently_bought_together: {
+            zh:'经常一起买',
+            en:'Frequently Bought Together'
+        },
+        buy_ingredients: {
+            zh:'购买食材',
+            en:'Buy Ingredients'
+        },
+        buy_now2: {
+            zh:'一键加购',
+            en:'Buy Now'
+        },
+        ingredient:{
+            zh: "食材",
+            en: "Ingredient"
+        },
+        get_all: {
+            zh:'一键领取',
+            en:'Claim All'
+        },
+        claimed: {
+            zh:'领取成功',
+            en:'Claimed'
+        },
+        checking_account: {
+            zh:'银行支票账户ACH Pay',
+            en:'Checking Account ACH Pay'
+        },
+        ach_pay_title1: {
+            zh:'1.在支付程序完成后，购买金额会自动充值到账户余额',
+            en:'1.Credit balance will be refilled upon payment cleared.'
+        },
+        ach_pay_title2: {
+            zh:'2.预估支付需要3个工作日完成',
+            en:'2.The estimated wait time is around 3 working days.'
+        },
+        ach_pay_title3: {
+            zh:'3.您可以在充值卡页面查询支付状态和交易记录',
+            en:'3.You may check the payment status under Prepaid Card.'
+        },      
+        your_saving: {
+            zh:'您节省了',
+            en:'Your Saving'
+        },
+        account_name: {
+            zh:'账户持有人姓名',
+            en:'Name on Account'
+        },
+        bank_routing_number: {
+            zh:'银行Routing Number 或ABA Code',
+            en:'Bank Routing Number'
+        },
+        usbank_address1: {
+            zh:'地址',
+            en:'Address'
+        },
+        usbank_locality: {
+            zh:'城市',
+            en:'City'
+        },
+        checking_account_number: {
+            zh:'支票账户号码',
+            en:'Checking Account Number'
+        },
+        zip_code: {
+            zh:'邮编',
+            en:'Zip Code'
+        },
+        routing_checking_title: {
+            zh:'哪里能找到我的银行Routing Number和支票账户(Checking Account)号码?',
+            en:'Where are my bank routing and checking account number?'
+        },
+        first_name: {
+            zh: "请输入名字",
+            en: "First Name"
+        },
+        last_name: {
+            zh: "请输入姓氏",
+            en: "Last Name"
+        },
+        submit_apply:{
+            zh: "提交",
+            en: 'Submit'
+        },
+        reenter_checking_number: {
+            zh:'再次输入支票账户号码',
+            en:'Re-enter Checking Account Number'
+        },
+        id_number: {
+            zh:'驾照号码或其他州发行的ID号码',
+            en:"Driver's License Number or other State-issued ID"
+        },
+        total_savings:{
+            zh:'累计节省',
+            en:'Total Savings'
+        },
+        purchases:{
+            zh:'次购买',
+            en:' purchases'
+        },
+        card_order_history:{
+            zh:'充值卡购买记录',
+            en:'Prepaid Card Order History'
+        },
+        pay_1:{
+            zh:'交易进行中',
+            en:'Processing'
+        },
+        pay_2:{
+            zh:'支付已完成',
+            en:'Complete'
+        },
+        pay_3:{
+            zh:'支付失败',
+            en:'Failed'
+        },
+        cardprice:{
+            zh:"面值",
+            en:"Value"
+        },
+        payment_price:{
+            zh:'支付金额',
+            en:'Price'
+        },
+        payment_status:{
+            zh:'支付状态',
+            en:'Payment Status'
+        },
+        iopen_app_intro: {
+             zh: "你正在使用iPad访问FreshGoGo，我们建议您安装FreshGoGo App，获得更完美的购物体验。",
+             en: "For your convenience, you can also choose to browse items and order through our iPad app."
+        },
+        iopen_app_btn: {
+             zh: "立即打开",
+             en: "Open"
+        },
+        sale_price_lan:{
+            zh:'售价: ',
+            en:"Price: "
+        },
+        add_plus_Plan:{
+            zh:'Plus会员计划',
+            en:'Plus Member Plan'
+        },
+        add_plus_Products: {
+            zh:'本期会员商品',
+            en:'Member Discount'
+        },
+        account_info:{
+            zh:'基本信息',
+            en:'Account Info'
+        },
+        delivery_date:  {
+            zh:'送货日：',
+            en:'Delivery Date: '
+        },
+        voucher:{
+            zh:'现金券 + 2%消费返利 + 独享折扣',
+            en:'Voucher, 2% rebate & exclusive discount'
+        },
+        member_discount:{
+            zh:'本期会员商品',
+            en:'Member Discount'
+        },
+        join_now:{
+            zh:'开通Plus会员',
+            en:'Join Now'
+        },
+        pickup_location_remove: {
+            zh:'删除',
+            en:'Remove'
+        },
+        choose_pickup_location:{
+            zh:'选择自提点',
+            en:'Choose Pickup Location'
+        },
+        
+        home_delivery_coverage:{
+            zh:'送货到家覆盖范围',
+            en:'Home Delivery Coverage'
+        },
+        delivery_address: {
+            zh:'收货地址',
+            en:'Delivery Address'
+        },
+        alipay_in_rmb:{
+            zh:"微信支付（人民币支付）",
+            en:"WeChat Pay (Payment in RMB)"
+        },
+        prepared_food: {
+            zh:"快手菜与成品菜",
+            en:'Prepared Food'
+        },
+  
+        all_prepared_food: {
+          zh:"优选快手菜与成品菜",
+          en:'Featured Product'
+        },
+        special_voucher:{
+            zh: "特别优惠",
+            en: "Special Offer"
+        },
+        hongbao_status4:{
+            zh: "已使用",
+            en: "Used"
+        },
+        plus_voucher:{
+            zh:"会员现金券",
+            en:"Plus Voucher"
+        },
+        auto_deduction_checkout:{
+            zh:"结算时自动扣减",
+            en:"Auto deduction at checkout"
+        },
+        my_yhvoucher2:{
+            zh: "我的优惠",
+            en: "My Voucher"
+        },
+        order_review: {
+            zh: "订单评价",
+            en: "Review"
+        },
+        order_rating: {
+            zh: "购物体验评分",
+            en: "Overall Rating"
+        },
+        overall_rating_placeholder: {
+            zh: "填写您对整个购物过程的评价，我们将为您提供更好的服务！",
+            en: "Please tell us about your overall shopping experience. We are constantly striving for you to have a better experience."
+        },
+        order_logistics_rating: {
+            zh: "配送服务评分",
+            en: "Logistics Rating"
+        },
+        logistics_rating_placeholder: {
+            zh: "在此输入您对我们配送服务的评价！",
+            en: "Enter feedback on the delivery service."
+        },
+        order_product_rating: {
+            zh: "商品评分",
+            en: "Product Rating"
+        },
+        order_submit_review: {
+            zh: "提交评价",
+            en: "Submit Review"
+        },
+        order_exit_review: {
+            zh: "确认退出评价吗？",
+            en: "Exit review?"
+        },
+        order_continue: {
+            zh: "继续评价",
+            en: "Continue"
+        },
+        order_review_save: {
+            zh: "已编辑的内容将自动保存",
+            en: "Edited review will be saved automatically."
+        },
+        order_Exit: {
+            zh: "退出评价",
+            en: "Exit"
+        },
+        order_reviewed_on: {
+            zh: "评价时间",
+            en: "Reviewed on"
+        },
+        save_failed: {
+            zh: "保存失败！",
+            en: "Save failed"
+        },
+        gift_card:{
+            zh: "购买礼品卡",
+            en: "Send Card"
+        },
+        my_gift_card:{
+            zh: "礼品卡",
+            en: "eGift Card"
+        },
+        select_toFriends:{
+            zh: "选择礼品卡",
+            en: "eGift Card"
+        },
+        giftCard_toFriends:{
+            zh: "赠送礼品卡",
+            en: "eGift Card"
+        },
+        giftCard_record:{
+            zh: "买赠记录",
+            en: "History"
+        },
+        my_gift_card_lan:{
+            zh: "我的礼品卡",
+            en: "My eGift Cards"
+        },
+        to_more_view:{
+            zh: "去看看",
+            en: "Check it out!"
+        },
+        enter_amount:{
+            zh: "输入礼卡金额",
+            en: "Enter gift card amount"
+        },
+        confirm_exchange:{
+            zh: "购买确认",
+            en: "Order Confirmation"
+        },
+        select_recipient:{
+            zh: "选择受赠人",
+            en: "Select Recipient"
+        },
+        recipient_phone:{
+            zh: "受赠人手机号：",
+            en: "Recipient's Phone #: "
+        },
+        tel_not_register:{
+            zh: "该手机号尚未注册为FreshGoGo账户。购买后我们将以短信方式通知Ta注册账户。注册账户后，充值金额将自动加到Ta的账户余额。",
+            en: "This phone number is not registered for FreshGoGo. After purchase, the recipient will be notified to register a new account via text. After account registration, the gift card amount will be automatically added to recipient’s account balance."
+        },
+        tel_has_registered:{
+            zh: "该手机号已经注册为FreshGoGo账户。购买成功后，充值金额将自动加到Ta的账户余额。",
+            en: "This phone number is linked to a FreshGoGo account. After purchase, the gift card amount will be added to recipient’s account balance."
+        },
+        etf_card_amount:{
+            zh: "礼品卡金额：",
+            en: "eGift Card Amount: "
+        },
+        
+        message_here:{
+            zh: "在此输入留言。",
+            en: "Enter gift message here."
+        },
+        etf_sel_card:{
+            zh: "选择礼品卡金额",
+            en: "Select Gift Card Amount"
+        },
+        enter_recipient_phone:{
+            zh: "输入受赠人手机号",
+            en: "Enter recipient's phone number"
+        },
+        send_gift:{
+            zh: "去送礼",
+            en: "Send Gift"
+        },
+        etf_buy_giftcard:{
+            zh: "购买礼品卡",
+            en: "Buy eGift Card"
+        },
+        etf_pay_title3: {
+            zh:'3.您可以在礼品卡页面查询支付状态和交易记录',
+            en:'3.You may check the payment status under eGift Card.'
+        },
+        gift_card_message:{
+            zh: "礼品卡留言",
+            en: "Gift Message"
+        },
+        gift_user_del:{
+            zh: "删除",
+            en: "Delete"
+        },
+        order_anything:{
+            zh: "您尚未提交评价信息",
+            en: "You have not rated anything yet!"
+        },
+        driver_service_rating: {
+            zh: "配送小哥服务评分",
+            en: "Driver Service Rating"
+        },
+        driver_service_rating2: {
+            zh: "请对我们配送小哥的服务进行评价!",
+            en: "Please rate the service quality of our driver on this order delivery!"
+        },
+        overall_rating: {
+            zh: "总体体验评分",
+            en: "Overall Rating"
+        },
+        Giveaway_closed:{
+           zh:"已抢光",
+           en:"Giveaway Closed"
+        },
+        is_post_yes:{
+             zh: "* 该地址支持邮寄到家",
+             en: "* We offer mail order service in your area."
+         },
+         is_home_post_no:{
+             zh: "* 该地址暂不在配送范围内",
+             en: "* Delivery service is not available in your area."
+         },
+         zipcode_home_post_notice:{
+              zh: "当前邮编不在配送范围内",
+              en: "Our service has not covered your zip code."
+         },
+         post_to_home:{
+              zh: "邮寄到家",
+              en: "Mail Order"
+         },
+         post_tips:{
+             zh: "我们已经开通全美快递业务，你的订单会通过第三方快递配送。",
+             en: "We have launched Mail Order service in most US areas. Your order will be delivered by 3rd-party companies."
+         },
+         post_notice:{
+             zh: "我们已经开通全美快递业务，你的订单会通过第三方快递配送。<br/>订单提交成功后，预估3-4日内送达。",
+             en: "We have launched Mail Order service in most US areas. Your order will be delivered by 3rd-party companies.<br/>Your order will be delivered in 3 to 4 days after submitted."
+         },
+        no_home_post_notice:{
+            zh: "您的邮编【#zipcode#】暂不支持送货到家。您可以选择自提点取货。",
+            en: "Home Delivery or Mail Order is not available in your address with zip code #zipcode#. You can choose to pick up orders."
+        },
+        updata_zipcode_lan:{
+            zh: "更新我的邮编",
+            en: "Update Zip Code"
+        },
+        address_not_post:{
+            zh: "* 以上地址暂不支持直邮到家",
+            en: "* Delivery service is not available in your area."
+        },
+        delivery_not_available_post:{
+            zh: "当前地址不支持直邮到家。",
+            en: "Our service has not covered your address."
+        },
+        edit_address_lan2: {
+            zh: "修改收货地址",
+            en: "Edit My Address"
+        },
+        icon_to_use: {
+            zh: "确认使用",
+            en: "Use It"
+        },
+        index_zipcode_no_post_msg:{
+            zh: "您的邮编【#zipcode#】支持直邮到家。请输入您的收货地址。",
+            en: "Delivery service is available in your zip code #zipcode#. Please input your delivery address."
+        },
+        to_use2:{
+            zh: "去使用 >",
+            en: "USE >"
+        },
+         my_address:{
+            zh: "我的收货地址",
+            en: "My Address"
+        },
+        add_edit_home_address:{
+            zh: "新增/修改收货地址",
+            en: "Add/Edit Delivery Address"
+        },
+        continue_shopping:{
+            zh:"继续购物",
+            en:"Continue Shopping"
+        },
+        volume_weight_unit:{
+            zh:"包装单位：",
+            en:"Shipping Unit: "
+        },
+        cold_fee:{
+            zh:"冷链包装费",
+            en:"Frozen Packaging Fee"
+        },
+        postage:{
+            zh:"邮寄费",
+            en:"Shipping Fee"
+        },
+        postage_detail:{
+            zh:"运费详情",
+            en:"Shipping Fee Detail"
+        },
+        pgoods_detail:{
+            zh:"商品金额：",
+            en:"Total Price: "
+        },
+        pgoods_detail2:{
+            zh:"商品金额：",
+            en:"Items Subtotal: "
+        },
+         basic_postage:{
+            zh:"基础邮寄费：",
+            en:"Basic Shipping Fee: "
+        },
+        basic_postage2:{
+            zh:"基础邮寄费",
+            en:"Basic Charge"
+        },
+        total_weight_unit:{
+            zh:"总包装单位：",
+            en:"Total Shipping Unit: "
+        },
+        excess_volume_weight:{
+            zh:"超标包装单位：",
+            en:"Paid Shipping Unit: "
+        },
+        added_postage:{
+            zh:"超标邮寄费：",
+            en:"Paid Shipping Fee: "
+        },
+        ups_add_postage:{
+            zh:"偏远地区附加费：",
+            en:"Area Surcharge: "
+        },
+        total_postage:{
+            zh:"合计邮寄费：",
+            en:"Total Shipping Fee: "
+        },
+        postage_rules:{
+            zh:"邮寄费收取规则：",
+            en:"Shipping Fee Charge Rule: "
+        },
+        item_weights:{
+            zh:"基础包装单位",
+            en:"Basic Shipping Unit"
+        },
+        renewal_weight:{
+            zh:"续费重量：",
+            en:"Overranging Packing Unit: "
+        },
+        more_than249:{
+            zh:"$249.99以上",
+            en:"Above $249.99"
+        },
+        cold_fee_detail:{
+            zh:"冷冻包装费详情",
+            en:"Frozen Packaging Fee Detail"
+        },
+        cold_fee_intro:{
+            zh:"冷冻商品所需保温箱如下：",
+            en:"Frozen packaging fee summary: "
+        },
+        big_boxs_lan:{
+            zh:"大包装盒 ",
+            en:"Big box(es) "
+        },
+        small_boxs_lan:{
+            zh:"小包装盒 ",
+            en:"Small box(es) "
+        },
+        arrive_time_lan2:{
+            zh: "预计送达时间",
+            en: "Estimated Arrival Time"
+        },
+        postage_notice_lan:{
+            zh:"您的订单会通过第三方快递配送。",
+            en:"Your order will be delivered by 3rd-party companies (UPS, FedEx)."
+        },
+        confirm_01:{
+            zh: "确认",
+            en: "Yes"
+        },
+        ea_lan:{
+            zh: "个",
+            en: "ea"
+        },
+        free_shipping_lan:{
+            zh: "免邮费包装单位：",
+            en: "Basic Shipping Unit: "
+        },
+        mail_order_lan:{
+            zh:"直邮订单",
+            en:"Mail Order"
+         },
+         postageSubNotice:{
+            zh:"订单一旦下达将无法取消或更改，请确认下单。",
+            en:"The order is not cancellable or editable once it is placed."
+        },
+        orderSub_notice_lan:{
+            zh: "温馨提示：订单一旦下达，将很快进入准备程序，可能无法取消。",
+            en: "FRIENDLY REMINDER: The order will be processed soon after it is received, and any cancellation request is not guaranteed."
+        },
+        standard_notice_lan:{
+            zh: "以快递公司追踪结果为准",
+            en: "The delivery date is subject to the tracking results from shipping carrier."
+        },
+        post_name_notice_lan:{
+            zh: "姓名必须是字母和空格",
+            en: "Name must be in English alphabets and spaces."
+        },
+        error_home_post_alert:{
+            zh: "您的默认收货地址尚未完善或默认收货地址暂不支持直邮或到家配送服务。请点击按钮增加/更改送货地址。您也可以选择附近自提点取货。",
+            en: "Your default delivery address is incomplete or not covered for shipping or home delivery. Please add new or edit your address. You may also select nearby pickup locations."
+        },
+        type5hb2:{
+            zh: "输入的有效期已过期",
+            en: "Expiration date is expired!"
+        },
+        update_address:{
+            zh: "更改收货地址",
+            en: "Update Address"
+        },
+        add_new_address:{
+            zh: "点击按钮增加/更改收货地址来验证覆盖和完成地址输入。",
+            en: "Please add or edit your delivery address to verify and continue."
+        },
+        add_address: {
+            zh: "新增收货地址",
+            en: "Add Address"
+        },
+        select_address:{
+            zh: "选择此地址",
+            en: "Select"
+        },
+        selected_address:{
+            zh: "已选择此地址",
+            en: "Selected"
+        },
+        no_support_to_home:{
+            zh: "您的地址邮编暂不支持配送或邮寄到家服务。",
+            en: "Your saved address does not support home delivery/mail order service yet."
+        },
+        support_post:{
+            zh: "您保存的地址支持全美直邮服务，请确认地址选择此配送方式。(部分产品可能不支持直邮到家服务，请选择后确认购物车再继续结账。）",
+            en: "Your saved address is covered for mail order service. Please verify address for your selection. (Mail order service may be limited on certain products for delivery. Please check the shopping cart before proceed to checkout.)"
+        },
+        support_home:{
+            zh: "您保存的地址支持配送到家服务，请确认/输入地址并选择此配送方式。",
+            en: "Your saved address is covered for home delivery service. Please verify/input address for your selection."
+        },
+        nearby_lan:{
+            zh: "区域：离我最近",
+            en: "Area: Nearby"
+        },
+        default_delivery_address:{
+            zh: "默认收货地址",
+            en: "Default Address"
+        },
+        other_delivery_address:{
+            zh: "其他收货地址",
+            en: "Other Addresses"
+        },
+        delete_address_confirm:{
+        	zh: "确认从您的账户删除该送货地址？",
+        	en: "Delete this address from your account?"
+        },
+        clear_lan:{
+            zh: "清除",
+            en: "Clear"
+        },
+        confirm_lan:{
+            zh: "确定",
+            en: "Confirm"
+        },
+        skip_lan:{
+            zh: "跳过",
+            en: "Skip"
+        },
+        use_lan:{
+            zh: "去使用",
+            en: "Select"
+        },
+        delivery_option_lan:{
+            zh: "订单配送方式",
+            en: "Delivery Option"
+        },
+        delivery_to_home_lan:{
+            zh: "配送到家",
+            en: "Home Delivery"
+        },
+        delivery_to_home_notice_lan:{
+            zh: "（FreshGoGo配送或邮寄到家）",
+            en: "(Home Delivery or Mail Order)"
+        },
+        delivery_to_post_notice_lan:{
+            zh: "（选择离您最近的FreshGoGo自提点取货）",
+            en: "(Pick up your order at a nearby pickup location.)"
+        },
+        add_ziti_lan:{
+            zh:"+ 新增自提点",
+            en:"+ Add Pickup Location"
+        },
+        edit_lan: {
+        	zh: "编辑",
+        	en: "Edit"
+        },
+        del_lan:{
+            zh: "删除",
+            en: "Delete"
+        },
+        not_support_delivery_lan:{
+            zh: "该地址不支持配送",
+            en: "Delivery service is not available in your area."
+        },
+        sel_home_address_lan:{
+            zh: "选择 (送货)",
+            en: "Select (Home Delivery)"
+        },
+        sel_post_address_lan:{
+            zh: "选择 (邮寄)",
+            en: "Select (Mail Order)"
+        },
+        change_pick_up:{
+            zh: "更改配送方式",
+            en: "Change Delivery Option"
+        },
+        more_pick_up:{
+            zh: "更多配送方式",
+            en: "More Delivery Options"
+        },
+        daojia_title:{
+            zh: "送货到家",
+            en: "Home Delivery"
+        },
+        zhiyou_title:{
+            zh: "邮寄到家",
+            en: "Mail Order"
+        },
+        shop_cart_notice1:{
+            zh: "附近发现有更近可取货自提点!",
+            en: "A closer by pickup location discovered!"
+        },
+        shop_cart_notice2:{
+            zh: "您的邮编【#zipcode#】支持送货到家。",
+            en: "Your zip code #zipcode# is covered for Home Delivery service."
+        },
+        shop_cart_notice3:{
+            zh: "您的邮编【#zipcode#】不支持送货到家。",
+            en: "Your zip code #zipcode# is not covered for Home Delivery service."
+        },
+        shop_cart_notice4:{
+            zh: "您的邮编【#zipcode#】支持邮寄到家 。",
+            en: "Your zip code #zipcode# is covered for Mail Order service."
+        },
+        shop_cart_notice5:{
+            zh: "您的邮编【#zipcode#】不支持邮寄到家。",
+            en: "Your zip code #zipcode# is not covered for Mail Order service."
+        },
+        shop_cart_notice6:{
+            zh: "您的地址支持送货到家。",
+            en: "Home Delivery is available in your address."
+        },
+        shop_cart_notice7:{
+            zh: "您的地址不支持送货到家。",
+            en: "Home Delivery is not available in your address."
+        },
+        shop_cart_notice8:{
+            zh: "您的地址支持邮寄到家 。",
+            en: "Mail Order is available in your address."
+        },
+        shop_cart_notice9:{
+            zh: "您的地址不支持邮寄到家。",
+            en: "Mail Order is not available in your address."
+        },
+        
+        shop_cart_notice12:{
+            zh: "附近发现有可取货自提点!",
+            en: "A nearby pickup location discovered!"
+        },
+        shop_cart_notice13:{
+            zh: "您可以尝试选择附近自提点取货。",
+            en: "You may try find a nearby pickup location for scheduled order pickups."
+        },
+        delivery_self_suggest:{
+            zh: "自提点取货（推荐使用）",
+            en: "Pick Up Orders (Recommended)"
+        },
+        index_mask_notice1:{
+            zh: "很抱歉！该邮编不在送货范围内。",
+            en: "Our service has not covered your zip code."
+        },
+        
+        
+        pickup_location_notice: {
+            zh: '我们在美东22个州开通了送货到家服务！<br/>您下单后，我们会将订单送到您的地址。除了送货或邮寄到家，您还可以依据配送时间线路选择附近自提点取货。',
+            en: 'Home delivery is now available in 22 states!<br/> We will deliver your order to your address. In additional to home or mail delivery, you can choose to pick up your order at a nearby pickup location with schedule route.'
+        },
+        delivery_home2:{
+            zh: "送货到家覆盖区域",
+            en: "Home Delivery Coverage"
+        },
+        cart_error1:{
+            zh: "请选择正确的配送方式",
+            en: "Please select delivery option."
+        },
+        
+        shop_cart_notice10:{
+            zh: "您的以上地址不支持送货到家，但是您的其他地址支持送货到家。",
+            en: "Home Delivery is not available in your above address but is available in your other address(es)."
+        },
+        shop_cart_notice11:{
+            zh: "您的以上地址不支持邮寄到家，但是您的其他地址支持邮寄到家。",
+            en: "Mail Order is not available in your above address but is available in your other address(es)."
+        },
+        shop_cart_notice14:{
+            zh: "您尚未配置收货地址。",
+            en: "You have not set up delivery address."
+        },
+        adddress_diff_notice:{
+            zh: "您更新了订单配送方式，部分不支持配送的购物车商品将被自动移除。",
+            en: "Your delivery option has been changed. Some items in your shopping cart may be deleted."
+        },
+        
+        zRemindTitleLan:{
+            zh: "我们的配送范围在扩大，配送方式也在增加（目前支持送货到家、邮寄到家和自提点取货等三种配送方式）",
+            en: "Our delivery regions are expanding and more delivery options are available (Home Delivery, Pickup and Mail Order)."
+        },
+        zRemindIntroLan:{
+            zh: "请再次输入您的邮编：",
+            en: "Please re-enter your zip code: "
+        },
+        suggest_lan:{
+            zh: "（推荐使用）",
+            en: " (Recommended)"
+        },
+        select_lan:{
+            zh: "去选择",
+            en: "Select"
+        },
+        china_post_lan:{
+            zh: "(店铺直邮)",
+            en: "(Direct Store Delivery)"
+        },
+        not_post_notice:{
+            zh: "您的地址不支持当前商户配送。",
+            en: "Store Delivery is not available in your address."
+        },
+        come_from_lan:{
+            zh:"发货地:",
+            en:"Ship From:"
+        },
+        shipping_fee_lan:{
+            zh:"运费:",
+            en:"Shipping Fee:"
+        },
+        timeliness_lan:{
+            zh:"配送时效:",
+            en:"ETA:"
+        },
+        arrive_time_lan3:{
+            zh: "预计送达：",
+            en: "ETA: "
+        },
+        stores_post_lan:{
+            zh: "店铺直邮",
+            en: "Direct Store Delivery"
+        },
+        select_star_lan:{
+            zh: "请点击星号进行评分！",
+            en: "Please tap on the stars to rate."
+        },
+        home_delivery_lan:{
+            zh: "FreshGoGo配送",
+            en: "FreshGoGo Delivery"
+        },
+        stores_postage_lan:{
+            zh: "店铺直邮",
+            en: "Direct Store Delivery"
+        },
+        support_deliveryway_lan:{
+            zh: "自营配送服务",
+            en: "Self-managed Delivery Service"
+        },
+        cart_fans_list2:{
+            zh:"粉丝数:",
+            en:""
+        },
+        cart_fans_list3:{
+            zh:"",
+            en:" fans"
+        },
+        cart_rating_list2:{
+            zh:"星级:",
+            en:"Rating:"
+        },
+        not_covered_lan:{
+            zh: "不支持配送",
+            en: "Delivery not supported"
+        },
+        select_cart_lan:{
+            zh: "我的购物车",
+            en: "My Cart"
+        },
+        id_info_lan:{
+              zh: "收货时必须出示年满21周岁的有效ID",
+              en: "Must present a valid ID of 21+ at delivery"
+          },
+          cart_wine_info_lan:{
+              zh: "购物车包含酒类产品，收货时必须出示证明年满21周岁有效ID。",
+              en: "The cart contains Alcohol products! Must present a 21+ years old valid ID at delivery."
+          },
+          wine_policy_title:{
+              zh: "酒类商品服务政策",
+              en: "Liquor Products Business Rule"
+          },
+          wine_policy_notice:{
+              zh: "请确认您已满21岁！购买及收取酒类商品时需要提供政府颁发有效证件。",
+              en: "Valid ID Needed: Must be 21+ to purchase alcohol and present a valid government issued photo ID at delivery."
+          },
+          cart_wine_policy_title:{
+              zh: "酒精类产品消费协议",
+              en: "Alcohol Purchase Agreement"
+          },
+          odetail_wine_notice1:{
+              zh: "温馨提示：请查收订单并核对产品，及时将订单中的冷藏产品转移到冰箱保存。",
+              en: "Friendly notice: Please check the order package asap, move all ordered frozen items to refrigerator immediately."
+          },
+          agree_next_lan:{
+              zh: "同意，继续下一步",
+              en: "Accept and Continue"
+          },
+          china_direct:{
+              zh: "中国大牌直邮",
+              en: "China Direct"
+          },
+          china_partner_tit:{
+              zh: "中国大牌直邮",
+              en: "China Direct"
+          },
+          tobepay_lan:{
+              zh: "待支付费用",
+              en: "Pending Payment"
+          },
+          pay_intro_lan:{
+              zh: "补收说明",
+              en: "Description"
+          },
+          spend_lan:{
+              zh: "费用明细",
+              en: "Details"
+          },
+          account_lan1: {
+              zh: "账户：",
+              en: "Account: "
+          },
+          tobepay_price_lan:{
+              zh: "补收金额",
+              en: "Amount"
+          },
+          total_tbpay_price_lan:{
+              zh: "总计补收金额：",
+              en: "Total Amount: "
+          },
+          remind_me_lan:{
+              zh: "稍后提醒",
+              en: "Later"
+          },
+          fbtopay_lan:{
+              zh: "支付信息",
+              en: "Payment Info."
+          },
+          payment_amount_lan:{
+              zh: "支付金额",
+              en: "Pay Amount"
+          },
+          payment_received:{
+              zh: "支付完成! ",
+              en: "Payment Received!"
+          },
+          thanks_support:{
+              zh: "感谢您的理解与支持",
+              en: "Thank you for the support!"
+          },
+          os_imgp3:{
+              zh: "支付成功",
+              en: "Payment Successful"
+          },
+        pay_card_way2:{
+            zh:"选择支付方式",
+            en:"Payment Option"
+        },
+        paypal_lan:{
+            zh: "PayPal",
+            en: "PayPal"
+        },
+        alipay_lan:{
+            zh:"支付宝",
+            en:"Alipay"
+        },
+        weChat_lan:{
+            zh:"微信支付",
+            en:"WeChat Pay"
+        },
+        order_time: {
+            zh: "下单时间",
+            en: "Order Time"
+        },
+        payment_price2:{
+            zh:'支付金额：',
+            en:'Price: '
+        },    
+        index_topic:{
+            zh: "优选美食店家",
+            en: "Feature Store"
+        },
+        china_direct:{
+            zh: "中国大牌直邮",
+            en: "China Direct"
+        },
+        registered_to_home:{
+            zh: "返回首页",
+            en: "Home"
+        },
+        sms_notice1:{
+            zh: "您是否愿意接收来自FreshGoGo的SMS短信通知：",
+            en: "Would you like to receive SMS notifications from FreshGoGo: "
+        },
+        sms_notice2:{
+            zh: "是, 我愿意接收短信通知和促销信息发送到注册手机号码",
+            en: "Yes, I would like to receive text messages about notification and marketing to the register phone number."
+        },
+        view_notice2:{
+            zh: "请在地图上选择自提点查看详情。(下面地图列出了所有FreshGoGo自营送货到家和自提点取货区域，我们也同时提供全美直邮通过UPS/FedEx配送到家服务）",
+            en: "Choose pickup location to view details. (Below map only shows where the FreshGoGo home delivery and pickup locations are covered, but we do ship to all U.S. mainland via UPS/FedEx with ground service covered.)"
+        },
+        click_more2:{
+            zh:'点击加载更多>>',
+            en:'Click to Load More>>'
+        },
+        no_more2:{
+            zh: "到底了~",
+            en: "End~"
+        },
+        comment_title:{
+            zh: "看看购买过的用户怎么说：",
+            en: "What customers are saying:"
+        },
+        loading_lan:{
+            zh: "加载中...",
+            en: "Loading..."
+        },
+        select_star_lan:{
+            zh: "请点击星号进行评分！",
+            en: "Please tap on the stars to rate."
+        },
+        select2:{
+            zh: "去选择",
+            en: "Select"
+        },
+        mhaa_msg_title:{
+           zh:"给配送人员的留言",
+           en:"Message to Driver"
+        },
+        mhaa_msg_pholder:{
+           zh:"如: 大门密码1234/放到侧门/交给门卫....",
+           en:"examples: door passcode: 1234 / bring to side door / give to doorman..."
+        },
+        mhaa_msg_notice:{
+           zh:"（到家配送显示）",
+           en:"(For Home Delivery)"
+        },
+        suggest_lan2:{
+            zh: "（推荐的附近取货点）",
+            en: " (Suggested nearby location)"
+        },
+        commodity_sell_out:{
+           zh:"商品已售罄",
+           en:"Sold Out"
+        },
+        commodity_out_line:{
+           zh:"商品已下架",
+           en:"Delisted Product"
+        },
+        goodsDesNotice1:{
+           zh:"商品不存在",
+           en:"The product page does not exist!"
+        },
+        goodsDesNotice2:{
+           zh:"对不起，该商品查询不存在， ",
+           en:"Sorry, the product you are looking for does not exist. "
+        },
+        goodsDesNotice3:{
+           zh:"您可以尝试搜索其他商品。",
+           en:"You may try search the product name or view available products"
+        },
+        pageNotice1:{
+           zh:"页面不存在",
+           en:"Page Not Found"
+        },
+        pageNotice2:{
+           zh:"对不起，查询页面不存在",
+           en:"Sorry, page does not exist!"
+        },
+        pageNotice3:{
+           zh:"您可以尝试点击浏览其他页面",
+           en:"You may try view other pages."
+        },
+        buy_again_lan:{
+           zh:'再次购买',
+           en:'Buy Again'
+        },
+        buyagain_no_data: {
+            zh: "暂无商品。",
+            en: "No item yet."
+        },
+        cartNotice1_h4:{
+            zh: "您选择的配送日订单配额已满，请选择其他日期或切换至直邮配送。",
+            en: "The order quota for the delivery date you selected has been reached. Please select another date or switch to direct mail delivery."
+        },
+        cartNotice1_p:{
+            zh: "我们选择UPS/Fedex直邮配送订单。部分购物车产品可能不支持直邮，价格也可能有所差异。",
+            en: "UPS/Fedex is used for direct mail delivery. Some products in your cart may not support direct mail, and prices may vary."
+        },
+        cartNotice1_btn1:{
+            zh: "选择其他日期",
+            en: "Change Date"
+        },
+        cartNotice1_btn2:{
+            zh: "切换直邮配送",
+            en: "Select Direct Mail"
+        },
+        vip_title1:{
+            zh: "GoGo VIP",
+            en: "GoGo VIP"
+        },
+        vip_level:{
+            zh: "当前会员等级",
+            en: "Current VIP level"
+        },
+        vipH4_lan:{
+            zh: "本月已消费金额",
+            en: "Spending on Current Month"
+        },
+        consumed_lan:{
+            zh: "已消费",
+            en: "Spent"
+        },
+        consumed_lan:{
+            zh: "已消费",
+            en: "Spent"
+        },
+        vipUl_lan1:{
+             zh: "本月消费金额按照送货日(非直邮订单)和发货日(直邮订单)统计。",
+             en: "Spending on Current Month is calculated base on delivery date for home delivery or pickup location orders. Mail orders will be calculated base on the shipping date."
+         },
+         vipUl_lan2:{
+             zh: "每月1日，我们会根据您上个月的消费金额重新计算您的会员等级。",
+             en: "First day of every month, your VIP level will be re-evaluated base on your accumulated spending total of previous month."
+         },
+         vipNoticeMore:{
+             zh: "更多GoGo VIP会员计划的详细信息>>",
+             en: "Learn more about GoGo VIP Program"
+         },
+cart_is_empty:{
+             zh: "购物车暂无商品！",
+             en: "Cart is empty."
+         },
+         gift_card_list:{
+              zh:"购买礼品卡得积分",
+              en: "Gift Card Purchase Bonus"
+          },
+          reward_points_lan:{
+              zh:"积分奖励",
+              en: "Reward Points"
+          },
+          card_share_score:{
+              zh:"充值卡跟买奖励",
+              en: "Prepaid Card Share and Earn Rebates"
+          },
+          other_lan:{
+              zh: "其他",
+              en: "Others"
+          },
+          howto_earnpoint:{
+              zh:"如何获得更多积分？",
+              en:"How to earn more Points?"
+          },
+		  remind_lan2:{
+              zh:"到货提醒",
+              en:"Notify Me"
+          },
+          reminded_lan2:{
+              zh:"已提醒",
+              en:"Alert On"
+          },
+          points3:{
+              zh: "总积分",
+              en: "Points"
+          },
+          values_lan:{
+              zh: "价值：",
+              en: "Value: "
+          },
+          earnings_lan:{
+              zh: "查看加速规则 >",
+              en: "Speed Up Earnings >"
+          },
+          score_period_intro1:{
+              zh: "积分有效期为1年，以季度为记录周期，下一年同季度结束后失效。规定如下，以 2024 年为例：2024年1月1日至3月31日的积分有效期至2025年3月31日，这期间的累积积分在4月1日失效。4月1至6月30日第二季度的积分有效期至2025年7月1日。即每个季度累计的积分有效期为一年，逾期失效。另参与积分类活动获赠的积分，有效期以活动规则为准。",
+              en: "Points earned in each quarter have a one-year validity period. For example, points earned from January 1st to March 31st, 2024, will expire on April 1st, 2025. Points obtained through promotional activities will follow the rules of each activity for their validity period."
+          },
+          score_period_title1:{
+              zh: "积分有效期",
+              en: "Validity period"
+          },
+          score_rule_h4_4:{
+               zh:"积分有效期：",
+               en:"Validity period:"
+           },
+          score_rule_p4_1:{
+               zh:"积分有效期为1年，以季度为记录周期，下一年同季度结束后失效。",
+               en:"Points earned in each quarter have a 1 year validity period. "
+           },
+           claimed2:{
+               zh: "已领取",
+               en: "Claimed "
+           },
+           sent_gifts:{
+               zh: "VIP赠礼",
+               en: "VIP Gift"
+           },
+           freeget_lan:{
+               zh: "免费领取",
+               en: "Claim"
+           },
+           sent_vouchers:{
+               zh: "VIP代金券",
+               en: "VIP Voucher"
+           },
+           coupon_use2:{
+                zh:"张有效",
+                en:" valid"
+            },
+            register_successH4:{
+                zh:"恭喜您，注册成功！",
+                en:"Congratulations! You are now registered!"
+            },
+            register_successP1:{
+                zh:"$20代金券已经发送至您的账户。",
+                en:"$20 Sign up vouchers are in your account wallet now. Please use the special offers before expire."
+            },
+            register_successP2:{
+                zh:"您可以在FreshGoGo App或网站使用手机号8900082134和设置的密码进行登录，开启高品质的购物之旅。",
+                en:"You may login using your phone number with set password now or other sign in methods. Enjoy your savings with FreshGoGo Now!"
+            },
+            password_len1:{
+                zh: "输入密码",
+                en: "Please enter password"
+            },
+            passwordagain_len2:{
+                zh: "再次输入密码",
+                en: "Please confirm password"
+            },
+            welcome_fgg_lan:{
+                zh: "欢迎来到FreshGoGo",
+                en: "Welcome to join FreshGoGo!"
+            },
+            login_orsignup_lan:{
+                zh: "请输入手机号码/邮箱",
+                en: "Please enter your phone number/email"
+            },
+            next_lan:{
+                zh:"继续",
+                en:"Next"
+            },
+            enter_pass:{
+                zh:"请输入密码登录",
+                en:"Please enter password to sign in."
+            },
+            register_lan:{
+                zh: "注册新账户",
+                en: "Sign Up"
+            },
+            loginorsign_lan:{
+                zh: "登录 / 注册",
+                en: "Log in/Sign Up"
+            },
+            to_home_lan:{
+                zh: "开始购物",
+                en: "Home"
+            },
+            email_not_verify1:{
+                zh: "填写并验证邮箱，我们将赠送给您100 GoGo Points(价值$1)。",
+                en: "Enter and verify your email, you will receive 100 GoGo Points (worth $1)."
+            },
+            email_not_verify2:{
+                zh: "邮箱尚未验证，通过验证后将获得100 GoGo积分奖励(价值$1)。",
+                en: "Email is not verified. You will receive 100 GoGo Points upon verifying your email."
+            },
+            account_balance2:{
+            	zh: "账户余额>",
+            	en: "Account Balance>"
+            },
+            login_now:{
+                zh: "已有账号，立即登录",
+                en: "Already registered? Login here"
+            },
+            gg_score2:{
+                 zh: "GoGo积分>",
+                 en: "GoGo Point>"
+             },
+            cou_name3:{
+                 zh:'张代金券>',
+                 en:'Voucher>'
+            },
+            enter_email_notice1: {
+                zh:"请输入您的邮箱",
+                en:"Please input your email address"
+            },
+            enter_email_notice2: {
+                zh:"验证您的邮箱",
+                en:"Verify Email Address"
+            },
+            password_low_six:{
+                zh: "密码至少为6位",
+                en: "Password should be at least 6 digits."
+            },
+            send_email_lan:{
+                zh: "发送验证邮件",
+                en: "Send Email"
+            },
+            reset_passowrd:{
+                zh: "重置密码",
+                en: "Reset Password"
+            },
+            
+           gift_to_claim: {
+               zh: "赠品待领取",
+               en: "Gift to claim"
+           },
+           receive_bonus_lan:{
+               zh:"验证手机号，领取$20新人礼包！",
+               en:"Verify phone Now to Claim $20 Sign-Up Bonus!"
+           },
+           skip_input_lan:{
+               zh:"跳过输入手机号？",
+               en:"Skip Input Phone Number?"
+           },
+           receive_bonus_confirm_lan1:{
+               zh:"绑定手机号，您将获得",
+               en:"You will receive "
+           },
+           receive_bonus_confirm_lan2:{
+               zh:"的新客礼包，确认放弃领取吗？",
+               en:" Sign-Up bonus upon Link your number. Are you sure to Skip?"
+           },
+           notice_layer1:{
+               zh:"请输入您的邮箱或手机号！",
+               en:"Please input your mobile number or email address."
+           },
+           telpholder_lan1:{
+               zh: "10位手机号",
+               en: "10-digit mobile number"
+           },
+           emailpholder_lan1:{
+               zh: "email",
+               en: "email"
+           },
+           reput2:{
+                zh: "重新输入手机号",
+                en: "Retype Phone Number"
+            },
+            band2:{
+                zh: "绑定手机号",
+                en: "Link Phone Number"
+            },
+            noband2:{
+                zh: "号码无误，不想绑定",
+                en: "Confirm phone number without linking"
+            },
+            layertit_lan2:{
+                zh: "验证手机号",
+                en: "Verified"
+            },
+            layerintro_lan2:{
+                zh: "我们会通过短信和电子邮件方式通知您订单送达自提点，请提供您的手机号以便接收送达通知。",
+                en: "我们会通过短信和电子邮件方式通知您订单送达自提点，请提供您的手机号以便接收送达通知。en"
+            },
+            tel_lan1:{
+                zh: "绑定账户",
+                en: "LINK ACCOUNTS"
+            },
+            getcode3:{
+                zh: "获取验证码",
+                en: "Get verification code"
+            },
+            subcode3:{
+                zh: "提交验证",
+                en: "Enter Code"
+            },
+            code_success_lan1:{
+                zh: "验证成功",
+                en: "Verified"
+            },
+            set_later:{
+                zh: "稍后设置",
+                en: "Skip"
+            },
+           confim_pass1:{
+                zh: "提交密码",
+                en: "Submit"
+            },
+            password4_len1:{
+                zh: "请输入登录密码",
+                en: "Please enter password"
+            },
+            passwordagain4_len2:{
+                zh: "请再次输入登录密码",
+                en: "Please confirm password"
+            },
+            phone_exists:{
+                zh: "手机号已存在",
+                en: "Phone Number Already Exists"
+            },
+            phone_linked:{
+                zh: "手机号绑定成功",
+                en: "Phone Number Linked"
+            },
+            Mobile_code: {
+                zh: "请输入验证码",
+                en: "Verification code"
+            },
+            please_enter_nickname:{
+                zh: "输入名字",
+                en: "First name"
+            },
+            layertit_lan1:{
+                zh: "输入手机号和email",
+                en: "Enter Phone Number and Email"
+            },
+            layerintro_lan1:{
+                zh: "我们会通过手机短信、拨打电话或email与您联络，包括但不限于订单状态更新、取货通知等。请提供您的手机号和email以便接收通知。",
+                en: "We will contact you via text message, phone call and/or email including but not limited to order status updates and pickup notifications. Please provide your mobile phone number and email address below."
+            },
+            input_tel:{
+                zh: "手机号",
+                en: "Mobile Number"
+            },
+            input_email:{
+                zh: "邮箱",
+                en: "Email"
+            },
+            input_skip:{
+                zh: "跳过",
+                en: "Skip"
+            },
+            input_submit:{
+                zh: "确认保存",
+                en: "Save"
+            },
+            back:{
+                zh:"返回",
+                en:"Back"
+            },
+            telpholder_lan2:{
+                zh: "请输入10位手机号",
+                en: "10-digit mobile number"
+            },
+            emailpholder_lan2:{
+                zh: "请输入您的邮箱",
+                en: "Email"
+            },
+            register_successH42:{
+                zh:"恭喜您，注册成功！",
+                en:"Congratulations!<br/> You are now registered!"
+            },
+            email_format_false: {
+                zh: "邮箱格式不正确",
+                en: "Incorrect email address format."
+            },
+            band_successH4:{
+                zh:"恭喜您，绑定成功！",
+                en:"Congratulations! Phone Number Linked Successful!"
+            },
+            band_tel_error2:{
+                zh: "验证码错误",
+                en: "Invalid verification code."
+            },
+            band_tel_error3:{
+                zh:"绑定失败",
+                en:"Failed"
+            },
+            cancel_skip_lan:{
+            	zh: "输入手机号",
+            	en: "Input Phone Number"
+            },
+            confirm_skip_lan:{
+            	zh: "开始购物",
+            	en: "Go Shopping"
+            },
+            login_success: {
+                zh: "登录成功",
+                en: "Login successfully."
+            },
+            bandtel:{
+                zh: "绑定手机号",
+                en: "Link Phone Number"
+            },
+            input_tel_email2:{
+                zh: "请输入手机号码",
+                en: "Enter Phone Number"
+            },
+            code2:{
+                zh:'验证码',
+                en:'Verification code'
+            },
+            password4_len12:{
+                zh: "登录密码",
+                en: "Enter password"
+            },
+            passwordagain4_len22:{
+                zh: "再次输入登录密码",
+                en: "Confirm password"
+            },
+            Number_null: {
+                zh: "手机号不能为空",
+                en: "Enter your mobile number."
+            },
+            band_successP1:{
+                zh:"$5代金券已经发送至您的账户。",
+                en:"$5 Sign up vouchers are in your account wallet now. Please use the special offers before expire."
+            },
+            band_tel_error1:{
+                zh:"绑定账号已存在",
+                en:"Phone No. has registered already"
+            },
+            quickly_login_lan:{
+                zh: "快速登录/注册：",
+                en: "Login/Sign Up by: "
+            },
+            google_login_lan:{
+                zh: "使用Google登录",
+                en: "Login with Google"
+            },
+            input_tel_email3:{
+                zh: "请输入手机号码/邮箱",
+                en: "Enter Phone Number/Email"
+            },
+            code_lan: {
+                zh: "验证码",
+                en: "Verification Code"
+            },
+            code_sent_lan1:{
+                zh: "验证已发送",
+                en: "Verification code sent."
+            },
+            ok_lan: {
+                zh: "好的",
+                en: "Ok"
+            },
+            notExist:{
+                zh:'登录账户不存在，请核对信息再尝试！',
+                en:'Phone or Emaill you input is not found, please check the info and try again.'
+            },
+            number_noreg_error1:{
+                zh: "您输入的手机号或邮箱未找到，请检查后再尝试！",
+                en: "Phone No. or Email Address input does not exist, please check and try again! "
+            },
+            collapse_lan:{
+                 zh: "收起",
+                 en: "Collapse"
+            },
+            viewAll_lan:{
+                 zh: "查看全部换购商品",
+                 en: "View all Add-On Sale"
+            },
+        
+            optional_lan:{
+                 zh: "选填",
+                 en: "Optional"
+            },
+            regCommonp_lan:{
+                 zh: "*输入并确认您的Email地址能收到100个GoGo积分奖励 (价值$1)。您将会通过邮件收到订单通知和特殊优惠信息。",
+                 en: "*Enter and verify your email to receive 100 GoGo Points (worth $1), and you will not miss any order notifications or special offers."
+            },
+            phone_email_null: {
+            	zh: "账号不能为空！",
+            	en: "Enter your Account Number."
+            },
+            enter_notice_num_lan: {
+                zh: "请输入订单通知号码",
+                en: "Please input your contact phone number for order notifications."
+            },
+            see_more2: {
+                zh:'更多 >',
+                en:'More >',
+            },
+            enter_notice_num_lan: {
+                zh: "请输入订单通知号码",
+                en: "Please input your contact phone number for order notifications."
+            },
+            share_tel_lan: {
+                zh: "输入您的手机号码领取优惠",
+                en: "Enter your phone number"
+            },
+            claim_now_lan:{
+                zh:"领取优惠",
+                en:"Claim Now"
+            },
+            follow_us_lan1:{
+                zh:"下载App使用$30优惠券",
+                en:"Download FreshGoGo App"
+            },
+            follow_us_lan2:{
+                zh:"适用于ios和Android",
+                en:"for iOS and Android"
+            },
+            follow_us_tit1:{
+                zh:"关注我们",
+                en:"Follow Us"
+            },
+            claimed_success:{
+                zh: "领取成功！",
+                en: "Claimed!"
+            },
+            claimed_success_p1:{
+                zh: "请使用领取优惠的手机号注册<br/>FreshGoGo账户，立享$30优惠！",
+                en: "Please use the same mobile number you entered to sign up for a FreshGoGo account in order to receive the referral voucher."
+            },
+            claimed_success_btn1:{
+                zh: "访问手机版/PC网站",
+                en: "Visit Mobile/Desktop Website"
+            },
+            featured_topics:{
+                zh: "精选主题",
+                en: "Featured Topics"
+            },
+            shopping_intro:{
+                zh:"（与生鲜订单一起配送）",
+                en:"(Delivered with groceries)"
+            },
+            chinaDirect_intro:{
+                zh:"（店铺邮寄发货）",
+                en:"(Store delivery)"
+            },
+            plus_discount:{
+                zh:"PLUS会员折扣",
+                en:"PLUS Member Discount"
+            },
+            plus_plan:{
+                zh:"了解PLUS会员计划 >",
+                en:"Learn more about Plus Member Plan >"
+            },
+            invite_method_tit1:{
+                zh: "邀请方式（一）",
+                en: "Invitation Method 1"
+            },
+            invite_method_p1:{
+                zh: "分享邀请链接至社交软件",
+                en: "Share or copy this link to your social media."
+            },
+            invite_method_span1:{
+                zh: "立即邀请好友",
+                en: "Invite friend & family now"
+            },
+            invite_method_tit2:{
+                zh: "邀请方式（二）",
+                en: "Invitation Method 2"
+            },
+            invite_method_p2:{
+                zh: "告诉好友您的邀请码，好友注册或下单时直接领取优惠。",
+                en: "Tell friend & family your invitation code, and he/she register or place order with the code to save. "
+            },
+            invite_method_num2:{
+                zh: "您的邀请码：",
+                en: "Your Invitation Code: "
+            },
+            invite_method_span2:{
+                zh: "复制邀请码",
+                en: "Copy Code"
+            },
+            enter_gift_code:{
+                zh: "邀请码 (选填)",
+                en: "Invitation Code (Optional)"
+            },
+            invite_code:{
+                zh: "邀请码",
+                en: "Invitation Code"
+            },
+            enter_invite_code:{
+                zh: "请输入邀请码",
+                en: "Enter Invitation Code"
+            },
+            invite_tit_lan:{
+                zh: "邀请有礼",
+                en: "Refer a friend/family"
+            },
+            invite_intro_lan:{
+                zh: "如果您有亲友邀请或其他渠道的活动邀请码, 请在此输入。",
+                en: "If you have any friend & family invitation code or invitation codes from other networks, please input here."
+            },
+            ok_lan:{
+                zh: "我知道了",
+                en: "OK"
+            },
+            inviteCode_null: {
+                zh: "邀请码不能为空",
+                en: "Invitation Code can not be empty."
+            },
+            invite_success_tit: {
+                zh: "邀请码验证成功",
+                en: "Invitation Verified Successful"
+            },
+            invite_success_intro: {
+                zh: "邀请码验证成功，代金券已发送，请选择代金券使用！",
+                en: "Invitation code is verified, and your offer voucher(s) is assigned to your account. You may select the voucher(s) to apply to order. "
+            },
+            use_vouchers: {
+                zh: "使用代金券",
+                en: "Select voucher(s)"
+            },
+            reg_giftcode_notice: {
+                zh: "邀请码输入错误，请重新输入或跳过邀请码直接注册!",
+                en: "Invitation code entered is not verified, please enter again or skip to continue with register! "
+            },
+            continue_reg:{
+                zh: "继续注册",
+                en: "Continue"
+            },
+            input_again:{
+                zh: "请重新输入",
+                en: "Enter again"
+            },
+            invite_code2:{
+                zh: "邀请码：",
+                en: "Invitation Code:"
+            },
+            learn_more_giftcode: {
+                zh: "什么是邀请码？",
+                en: "Learn more about Invitation Code>"
+            },
+            input_giftcode: {
+                zh: "请输入邀请码",
+                en: "Enter Invitation Code"
+            },
+            stores_postage_tit:{
+                zh: "店铺直邮",
+                en: "Store Delivery"
+            },
+            gift_lan1: {
+                zh: "赠品：",
+                en: "Gift: "
+            },
+            gift_intro1: {
+                zh: "* 充值成功后，赠品自动加入到您的购物车。",
+                en: "* Gift will be added into your shopping cart automatically after purchase."
+            },
+            selected_lan:{
+                zh: "已选: ",
+                en: "Selected: "
+            },
+            selected_lan2:{
+                zh: "规格: ",
+                en: "Variation: "
+            },
+            selected_lan3:{
+                zh: "请选择",
+                en: "Please select"
+            },
+            reg_success_lan1:{
+                zh: "感谢您注册FreshGoGo服务！",
+                en: "Thank you for signing up with FreshGoGo."
+            },
+            reg_success_lan2:{
+                zh: "新注册客户礼包已经发到您得账户",
+                en: " New Signup vouchers have been added to your account"
+            },
+            reg_success_lan3:{
+                zh: "祝您购物愉快！",
+                en: "Happy Shopping!"
+            },
+            cart_coupon_title: {
+                zh: "优惠明细",
+                en: "Discount Details"
+            },
+            cart_cgoods_total: {
+                zh: "商品合计",
+                en: "Item Total"
+            },
+            cart_cdiscount_total: {
+                zh: "优惠合计",
+                en: "Total Discount"
+            },
+            cart_cdiscount_notice: {
+                zh: "（以下单为准）",
+                en: "<br>(Actual saved amount vary on orders)"
+            },
+            c_heji2:{
+                zh: "支付金额：",
+                en: "Pay Amount: "
+            },
+            plus_Voucher:{
+                 zh: "PLUS会员券",
+                 en: "PLUS Voucher"
+             },
+            cur_hongbao:{
+                 zh: "本周红包",
+                 en: "Weekly Cash Bonus"
+            },
+            pay_total_price2:{
+                zh: "合计：",
+                en: "Grand Total: "
+            },
+            waived_lan:{
+                 zh: "免收",
+                 en: "Waived"
+             },
+            vipLevel_lan:{
+                 zh: "*白金/金的GoGoVIP级别客户也能自动享受此会员折扣 >>",
+                 en: "GoGo VIP Level with Platinum/Gold can also enjoy the Plus member additional savings >>"
+            },
+            history_search: {
+                zh: "搜索历史",
+                en: "Search History"
+            },
+            msg_center_lan:{
+                zh: "消息中心",
+                en: "Message Center"
+            },
+            msg_type_lan1:{
+                zh: "订单信息",
+                en: "Order Notice"
+            },
+            msg_type_lan2:{
+                zh: "到货提醒",
+                en: "Products"
+            },
+            msg_type_lan3:{
+                zh: "售后服务",
+                en: "After Service"
+            },
+            msg_type_lan4:{
+                zh: "客服消息",
+                en: "Service Alert"
+            },
+            msg_type_lan5:{
+                zh: "优惠促销",
+                en: "Promotion"
+            },
+            not_notice: {
+                zh: "暂无通知",
+                en: "No notice yet."
+            },
+            load_success:{
+                zh: "加载成功",
+                en: "Loaded"
+            },
+            to_see_more: {
+                zh: "查看更多> ",
+                en: "More> "
+            },
+            notice_lang2: {
+            	zh: "通知语言",
+            	en: "Notice Language"
+            },
+            reviews: {
+            	zh: "客户买家秀",
+            	en: "Show & Tell from Customers"
+            },
+            add_cart_succ: {
+                zh:'加入购物车成功！',
+                en:'Added to cart.'
+            },
+            str_search_commodity:{
+                zh:"搜索商品",
+                en:"Search"
+            },
+            consume_records_title: {
+                zh: "消费记录",
+                en: "Records"
+            },
+            consume_records_date:{
+                  zh: "日期",
+                  en: "Date"
+             },
+            cart_username_notice:{
+                 zh: "您提供的配送信息没有收货人姓名，请提供完整姓名以方便收货和安全配送！",
+                 en: "Please provide the full name to facilitate receipt and safe delivery!"
+            },
+            cart_empty_h4:{
+                zh: "购物车里暂无商品",
+                en: "Cart is empty."
+            },
+            cart_empty_p:{
+                zh: "快去挑选正宗亚洲商品吧，满额减免配送费。",
+                en: "Go shopping for authentic Asian products & enjoy free delivery over minimum."
+            }, 
+            share_step:{
+                zh:"参与步骤",
+                en:"Steps"
+            },
+            share_rules:{
+                zh: "规则说明",
+                en: "Rules"
+            },
+            share_record:{
+                zh: "邀请记录",
+                en: "Referral Record"
+            },
+            none_users:{
+                zh: "暂无记录",
+                en: "No Record"
+            },
+            share_to_gift:{
+            	zh: "邀请有礼",
+            	en: "Refer a Friend"
+            },
+            share_list:{
+            	zh: "邀请记录",
+            	en: "Referral History"
+            },
+            reg_user_tel:{
+            	zh: "被邀请人手机号",
+            	en: "Mobile Number"
+            },
+            reg_user_status:{
+            	zh: "被邀请人状态",
+            	en: "Status"
+            },
+            cancle: {
+                zh: "取消",
+                en: "Cancel"
+            },
+            wechat_text:{
+                zh: "分享给好友",
+                en: "WeChat"
+            },
+            moments_text:{
+                zh: "朋友圈",
+                en: "Moments"
+            },
+            copy_success:{
+                zh: "复制成功！",
+                en: "Copied."
+            },
+            faq_h4:{
+                zh: "其他问题",
+                en: "Have any questions?"
+            },
+            faq_title1:{
+                zh: "FreshGoGo如何收取佣金？",
+                en: "What is FreshGoGo's commission structure?"
+            },
+            faq_content1:{
+                zh: "我们不收取任何入驻费，订阅费或月租费。如您在我们网站上交易成功，我们只收取合理的销售佣金。",
+                en: "There are no setup, subscription, or monthly fees. We simply deduct a reasonable commission fee once a sale occurs on our site."
+            },
+            faq_title2:{
+                zh: "加入FreshGoGo是否有库存要求和最低SKU要求？",
+                en: "Are there inventory requirements or a SKU minimum to participate in FreshGoGo?"
+            },
+            faq_content2:{
+                zh: "目前没有最低要求。我们建议您至少设置50个SKU并不断补充库存，来和我们共同实现价值和GMV增长。",
+                en: "At this time, there are no minimum requirements. We recommend that you set up at least 50 SKUs with continual inventory replenishment to see the full value and GMV growth we hope to build with you."
+            },
+            faq_title3:{
+                zh: "理想的商品组合是什么样的？",
+                en: "What does the ideal assortment look like?"
+            },
+            faq_content3:{
+                zh: "- 热卖的商品 </br>- 目前在FreshGoGo平台招商类目中的热卖品牌或单品  </br>- 符合FreshGoGo全球购的准则与要求，可上架贩售的商品",
+                en: "- Best-selling items </br>- Premium brands and items under or complimentary to the FreshGoGo current taxonomy </br>- Items that meet the Weee! Marketplace guidelines for prohibited and restricted products"
+            },
+            faq_table_title:{
+                zh: "个人讯息",
+                en: "Personal info"
+            },
+            faq_table_name:{
+                zh: "全名",
+                en: "Full name"
+            },
+            faq_table_job:{
+                zh: "职位 (选填)",
+                en: "Title (optional)"
+            },
+            faq_table_number:{
+                zh: "电话号码, Wechat, Line, 或者Whatsapp",
+                en: "Phone, Wechat, Line, Whatsapp"
+            },
+            faq_table_mail:{
+                zh: "邮箱",
+                en: "E-mail"
+            },
+            faq_table_binfo:{
+                zh: "企业信息",
+                en: "Business info"
+            },
+            faq_table_blegalname:{
+                zh: "企业法定名称",
+                en: "Business legal name"
+            },
+            faq_table_pcurl:{
+                zh: "产品目录链接",
+                en: "Product catalog URL"
+            },
+            faq_table_website:{
+                zh: "网址 (选填)",
+                en: "Website (optional)"
+            },
+            faq_table_address:{
+                zh: "地址",
+                en: "Address"
+            },
+            faq_table_country:{
+                zh: "国家",
+                en: "Country"
+            },
+            faq_table_taxid:{
+                zh: "企业税号 (选填)",
+                en: "Business Tax ID (optional)"
+            },
+            faq_table_addinfo:{
+                zh: "其他信息 (选填)",
+                en: "Additional information(optional)"
+            },
+            faq_table_submit:{
+                zh: "立即入驻",
+                en: "Submit"
+            },
+            faq_table_submit2:{
+                zh: "提交申请",
+                en: "Submit"
+            },
+            faq_drivers_title1:{
+                zh: "资格要求",
+                en: "Requirements for eligibility"
+            },
+            faq_drivers_needt1:{
+                zh: "车辆要求",
+                en: "Vehicle requirements"
+            },
+            faq_drivers_needc1:{
+                zh: "你必须拥有并驾驶私人小型面包车、配送车或大型SUV进行杂货配送。对于餐厅配送，你也可以拥有并驾驶轿车、自行车、摩托车以及中小型SUV。",
+                en: "You must own and drive a personal Minivan, Delivery Van, or Large SUV for grocery deliveries. For Restaurant deliveries, you can also own and drive a sedan, bicycle, motorcycle as well as Small-Midsized SUVs."
+            },
+            faq_drivers_needt2:{
+                zh: "年龄要求",
+                en: "Age requirements"
+            },
+            faq_drivers_needc2:{
+                zh: "你必须年满21岁。",
+                en: "You must be over 21 years of age."
+            },
+            faq_drivers_needt3:{
+                zh: "驾照、授权和保险要求",
+                en: "License, authorization, and insurance requirements"
+            },
+            faq_drivers_needc3:{
+                zh: "您还必须持有有效的驾照以及汽车保险证明。最后，您需要获得为任何美国雇主工作的授权。",
+                en: "You must also have a valid driver’s license as well as proof of Auto-Insurance. Lastly, you need authorization to work for any US Employer."
+            },
+            faq_drivers_needt4:{
+                zh: "背景调查",
+                en: "Background check"
+            },
+            faq_drivers_needc4:{
+                zh: "你必须拥有无不良记录的背景及驾驶记录。",
+                en: "You must have a clear background and MVR record."
+            },
+            faq_drivers_needt5:{
+                zh: "其他要求",
+                en: "Other requirements"
+            },
+            faq_drivers_needc5:{
+                zh: "你必须具备至少 6 个月的送货司机工作经验，需能够阅读地图或使用 GPS 导航，且需具备举起 50 磅重物的能力。此外，还需要有良好的态度以及更出色的客户服务技能。",
+                en: "You must have 6 months minimum of previous delivery driver experience required. You must have the ability to read a map or use GPS directions. You must be able to lift 50 lbs. A great attitude with even better customer service skills is required."
+            },
+            
+            
+            faq_drivers_title2:{
+                zh: "更多信息",
+                en: "More information"
+            },
+            faq_drivers_fneedt1:{
+                zh: "工作时间、日程安排和轮班",
+                en: "Hours, schedule, and shifts."
+            },
+            faq_drivers_fneedc1:{
+                zh: "我们的送货司机每周工作 40 小时。我们有多个第一班和第二班的空缺，包括工作日和周末。",
+                en: "Our delivery drivers work 40 hours a week. We have multiple openings available for first and second shifts including both the workweek and weekends."
+            },
+            faq_drivers_fneedt2:{
+                zh: "薪酬与报酬",
+                en: "Compensation & pay"
+            },
+            faq_drivers_fneedc2:{
+                zh: "我们的全职工作工资为每小时 16.40 美元起。加上小费，我们的司机每小时可以拿到 25 至 30 美元。</br>每周工作 40 小时后，我们还会支付 1 倍半的加班费。",
+                en: "Our full-time employment rates start at $16.40 an hour. With tips our drivers can take home as much as $25 to $30 an hour. </br>We also pay time and half overtime after 40 hours a week."
+            },
+            faq_drivers_fneedt2:{
+                zh: "薪酬与报酬",
+                en: "Compensation & pay"
+            },
+            faq_drivers_title3:{
+                zh: "立即申请",
+                en: "Sign up today"
+            },
+            faq_tdrivers_country:{
+                zh: "申请工作的城市和州",
+                en: "Preferred location, City and State or Zip code"
+            },
+            faq_tdrivers_time:{
+                zh: "期望工作时间段",
+                en: "Preferred Working time period"
+            },
+            faq_tdrivers_car:{
+                zh: "是否有车",
+                en: "Do you own a car/van?"
+            },
+            faq_tdrivers_ctype:{
+                zh: "车类型",
+                en: "Car Type?"
+            },
+            
+            
+            faq_table_name1:{
+                zh: "请输入您的名字",
+                en: "Enter your Full name"
+            },
+            faq_table_number1:{
+                zh: "请输入您的电话号码, Wechat, Line, 或者Whatsapp",
+                en: "Enter your Phone, Wechat, Line, Whatsapp"
+            },
+            faq_table_mail1:{
+                zh: "请输入您的邮箱",
+                en: "Enter your E-mail"
+            },
+            faq_table_blegalname1:{
+                zh: "请输入您的企业法定名称",
+                en: "Enter your Business legal name"
+            },
+            faq_table_pcurl1:{
+                zh: "请输入您的产品目录链接",
+                en: "Enter your Product catalog URL"
+            },
+            faq_table_address1:{
+                zh: "请输入您的地址",
+                en: "Enter your Address"
+            },
+            faq_table_country1:{
+                zh: "请输入您的国家",
+                en: "Enter your Country"
+            },
+            faq_tdrivers_country1:{
+                zh: "请输入您申请工作的城市和州",
+                en: "Enter your preferred location, City and State or Zip code"
+            },
+            faq_tdrivers_time1:{
+                zh: "请输入您期望工作时间段",
+                en: "Enter your preferred Working time period"
+            },
+            faq_tdrivers_car1:{
+                zh: "请选择您是否有车",
+                en: "Do you have a car? Please select yes or no."
+            },
+            faq_tdrivers_ctype1:{
+                zh: "请输入车类型",
+                en: "Enter your Car Type"
+            },
+           
+            
+            
+}

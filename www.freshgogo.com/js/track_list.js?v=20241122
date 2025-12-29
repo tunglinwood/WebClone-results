@@ -1,0 +1,265 @@
+//mixpanel list
+
+
+function mixpanel_track_list(key,params){
+    
+    var url_ps = GetRequest();
+    if(url_ps && url_ps.hasOwnProperty('channelid')){
+        params.channelid = url_ps.channelid;
+    }
+    //loginout
+    if(key=='loginout'){
+        mixpanel_reset();
+    }
+    //注册
+    if(key == 'register'){
+        var user_id = params.user_id;
+        var account_tel = params.account_tel;
+        var temp_user_id = params.temp_user_id;
+        mixpanel_alias(user_id,temp_user_id);
+        var mixparams = params;
+        mixparams.user_id = user_id;
+        mixparams.name = user_id;
+        mixparams.account_tel = account_tel;
+        
+        mixpanel_people_set(mixparams);
+        mixpanel_track(key,mixparams);
+    }
+    //登录 
+    if(key=='login'){
+        var user_id = params.user_id;
+        var account_tel = params.account_tel;
+        mixpanel_identify(user_id);
+        var mixparams = params;
+        mixparams.user_id = user_id;
+        mixparams.name = user_id;
+        mixparams.account_tel = account_tel;
+        
+        mixpanel_people_set(mixparams);
+        mixpanel_track(key,mixparams);
+    }
+
+    //弹窗邮编输入页面
+    if(key == 'zipcode_submit'){
+        mixpanel_track(key,params);
+    }
+    //打开pc首页
+    if(key == 'index_pc'){
+        var user_id = params.user_id;
+        var name = params.name;
+        mixpanel_identify(user_id);
+        var mixparams = {
+            user_id : user_id,
+            name : name
+        };
+        mixpanel_people_set(mixparams);
+        mixpanel_track(key,params);
+    }
+    
+    //我的
+    if(key == 'my'){
+        mixpanel_track(key,params);
+    }
+    //首页
+    if(key == 'home'){
+        mixpanel_track(key,params);
+    }
+    //分类
+    if(key == 'category'){
+        mixpanel_track(key,params);
+    }
+    //购物车
+    if(key == 'cart'){
+        mixpanel_track(key,params);
+    }
+    //订单
+    if(key == 'order'){
+        mixpanel_track(key,params);
+    }
+    //搜索
+    if(key == 'click_search'){
+        mixpanel_track(key,params);
+    }
+    //加入购物车
+    if(key == 'addcart'){
+        mixpanel_track(key,params);
+    }
+    //首页点击专题详情
+    if(key == 'click_home_topic_detail'){
+        mixpanel_track(key,params);
+    }
+    //首页点击专题商户详情
+    if(key == 'click_home_topic_brand_detail'){
+        mixpanel_track(key,params);
+    }
+    //首页点击图文专题
+    if(key == 'click_home_pic_special_list'){
+        mixpanel_track(key,params);
+    }
+    //首页点击分类
+    if(key == 'click_home_category'){
+        mixpanel_track(key,params);
+    }
+    //首页点击抢购
+    if(key == 'click_home_tdeal'){
+        mixpanel_track(key,params);
+    }
+    //首页点击团购
+    if(key == 'click_home_gdeal'){
+        mixpanel_track(key,params);
+    }
+    //首页美食榜
+    if(key == 'click_home_topicRanking'){
+        mixpanel_track(key,params);
+    }
+    //首页快手榜
+    if(key == 'click_home_picSpecialList'){
+        mixpanel_track(key,params);
+    }
+    //首页点击菜谱
+    if(key == 'click_home_cookbook'){
+        mixpanel_track(key,params);
+    }
+    //点击分类列表
+    if(key == 'click_category_list'){
+        mixpanel_track(key,params);
+    }
+    //点击分类商品
+    if(key == 'click_cate_skuid'){
+        mixpanel_track(key,params);
+    }
+    //点击收藏商品
+    if(key == 'click_like'){
+        mixpanel_track(key,params);
+    }
+    //点击去购物车
+    if(key == 'click_cart'){
+        mixpanel_track(key,params);
+    }
+    //点击去结算
+    if(key == 'checkoutnext'){
+        mixpanel_track(key,params);
+    }
+    //点击结算页面加入会员
+    if(key == 'checkoutplusm'){
+        mixpanel_track(key,params);
+    }
+    //点击结算页面优惠券
+    if(key == 'checkoutvoucher'){
+        mixpanel_track(key,params);
+    }
+    //点击结算页面提交订单
+    if(key == 'checkoutsubmit'){
+        mixpanel_track(key,params);
+    }
+    //下单成功
+    if(key == 'checkoutsuccess'){
+        mixpanel_track(key,params);
+    }
+    //跟买
+    if(key == 'click_buywithme'){
+        mixpanel_track(key,params);
+    }
+    //再次购买
+    if(key == 'click_reorder'){
+        mixpanel_track(key,params);
+    }
+    //首页全部菜谱
+    if(key == 'click_home_cookbook_nav'){
+        mixpanel_track(key,params);
+    }
+    //首页滚动专题
+    if(key == 'click_home_rotator'){
+        mixpanel_track(key,params);
+    }
+    //菜谱列表页面
+    if(key == 'click_menulist_cookbook'){
+        mixpanel_track(key,params);
+    }
+    //菜谱详情页面
+    if(key == 'click_cookbook'){
+        mixpanel_track(key,params);
+    }
+    //点击商品
+    if(key == 'click_skuid'){
+        mixpanel_track(key,params);
+    }
+    //点击抢购商品
+    if(key == 'click_qianggou_skuid'){
+        mixpanel_track(key,params);
+    }
+    //点击回购榜
+    if(key == 'click_ranklist'){
+        mixpanel_track(key,params);
+    }
+    //点击去分享
+    if(key == 'click_faf'){
+        mixpanel_track(key,params);
+    }
+    //分享成功
+    if(key == 'fafsuccess'){
+        mixpanel_track(key,params);
+    }
+    //购买会员
+    if(key == 'click_memberplus'){
+        mixpanel_track(key,params);
+    }
+    //购买会员成功
+    if(key == 'membersuccess'){
+        mixpanel_track(key,params);
+    }
+    //评价
+    if(key == 'orderreview_open'){
+        mixpanel_track(key,params);
+    }
+    //评价提交
+    if(key == 'orderreview_submit'){
+        mixpanel_track(key,params);
+    }
+    //点击商户列表
+    if(key == 'click_topic_brand_list'){
+        mixpanel_track(key,params);
+    }
+    //点击图文专题
+    if(key == 'click_pic_special_list'){
+        mixpanel_track(key,params);
+    }
+    //点击商户
+    if(key == 'click_topic_brand'){
+        mixpanel_track(key,params);
+    }
+    //点击专题详情
+    if(key == 'click_topic_detail'){
+        mixpanel_track(key,params);
+    }
+    //点击优惠券
+    if(key == 'click_voucher_center'){
+        mixpanel_track(key,params);
+    }
+    //点击gogovip
+    if(key == 'gogovip'){
+        mixpanel_track(key,params);
+    }
+    //点击gogovip
+    if(key == 'buyagain'){
+        mixpanel_track(key,params);
+    }
+    //点击gogopoint
+    if(key == 'gogopoint'){
+        mixpanel_track(key,params);
+    }
+    
+}
+
+function GetRequest() {
+    var url = location.search; //获取url中"?"符后的字串
+    var theRequest = new Object();
+    if (url.indexOf("?") != -1) {
+        var str = url.substr(1);
+        strs = str.split("&");
+        for(var i = 0; i < strs.length; i ++) {
+            theRequest[strs[i].split("=")[0]]=unescape(strs[i].split("=")[1]);
+        }
+    }
+    return theRequest;
+}

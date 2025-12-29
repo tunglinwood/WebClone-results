@@ -1,0 +1,88 @@
+function init_cart_head(lang_type){
+    if(lang_type == 'en'){
+        var blank_str = '';
+    }else{
+        var blank_str='';
+    }
+    $(".welcomeMsg").html(lang.welcomeMsg[lang_type]);
+    $(".loginLang").html(lang.loginLang[lang_type]);
+    $(".regLang").html(lang.regLang[lang_type]);
+    $(".mobile").html(lang.mobile[lang_type]+'<i class="fa fa-chevron-down"></i>');
+    $(".my_FreshGoGo").html(lang.my_FreshGoGo[lang_type]);
+    $(".helpInfo").html(lang.helpInfo[lang_type]);
+    $(".welcome").html(lang.welcome[lang_type]);
+    $(".loginOut").html(lang.loginOut[lang_type]);
+    $(".category_text").html(lang.category_text[lang_type]);
+    $(".mainIndex").html(blank_str+lang.mainIndex[lang_type]+blank_str);
+    $(".mainCategory").html(blank_str+lang.allGoods[lang_type]+blank_str);
+    $(".mainCard").html(blank_str+lang.mainCard[lang_type]+blank_str);
+    $(".mainNewUser").html(blank_str+lang.how_work[lang_type]+blank_str);
+    $(".pickup").html(blank_str+lang.delivery_region[lang_type]+blank_str);
+    // $(".myCollect").html(blank_str+lang.myCollect[lang_type]+blank_str);
+//    $(".category_text").html(lang.category_text[lang_type]);
+//    $(".category_text").html(lang.category_text[lang_type]);
+    $('.allSub').html(blank_str+lang.all_subjects[lang_type]+blank_str);
+    
+    // $(".hotSelling").html(blank_str+lang.hotSelling[lang_type]+blank_str);
+    $(".chinaDirect").html(blank_str+lang.china_direct[lang_type]+blank_str);
+    $(".plus").html(blank_str+lang.plus_t[lang_type]+blank_str);
+    $(".menuAll").html(blank_str+lang.gogoRecipe3[lang_type]+blank_str);
+    $(".foodStore").html(blank_str+lang.shopping_tit[lang_type]+blank_str);
+    $(".how_it_works").html(blank_str+lang.how_work[lang_type]+blank_str)
+    $(".preparedFood").html(blank_str+lang.prepared_food[lang_type]+blank_str)
+    $(".gogoVipJs a").html(blank_str+'GoGo VIP'+blank_str)
+    
+    
+//  
+    
+}
+
+function init_index_head(lang_type){
+    if(lang_type == 'en'){
+        var blank_str = '';
+    }else{
+        var blank_str='';
+    }
+    $(".welcomeMsg").html(lang.welcomeMsg[lang_type]);
+    $(".loginLang").html(lang.loginLang[lang_type]);
+    $(".regLang").html(lang.regLang[lang_type]);
+    $(".mobile > i").before(lang.mobile[lang_type]);
+    $(".my_FreshGoGo").html(lang.my_FreshGoGo[lang_type]);
+    $(".helpInfo").html(lang.helpInfo[lang_type]);
+    $(".welcome").html(lang.welcome[lang_type]);
+    $("#loginOut").html(lang.loginOut[lang_type]);
+    $(".category_text").html(lang.category_text[lang_type]);
+    $(".mainIndex").html(blank_str+lang.mainIndex[lang_type]+blank_str);
+    $(".mainCategory").html(blank_str+lang.allGoods[lang_type]+blank_str);
+    $(".mainCard").html(blank_str+lang.mainCard[lang_type]+blank_str);
+    $(".mainNewUser").html(blank_str+lang.how_work[lang_type]+blank_str);
+    $(".pickup").html(blank_str+lang.delivery_region[lang_type]+blank_str);
+    // $(".myCollect").html(blank_str+lang.myCollect[lang_type]+blank_str);
+    $(".mod_cart .mod_cart_lan").html('&nbsp;'+lang.headCart[lang_type]);
+    $(".goToSettle").html(lang.goToSettle[lang_type]);
+    $(".goOnShopping").html(lang.goOnShopping[lang_type]);
+    $(".priceTotal").html(lang.priceTotal[lang_type]);
+    $(".goodsTotal").html(lang.goodsTotal[lang_type]);
+    $(".addToCart").html(lang.addToCart[lang_type]);
+    $('.overflow_cate').html(lang.see_more[lang_type]);
+    $('.allSub').html(blank_str+lang.all_subjects[lang_type]+blank_str);
+    $('.brandTopic').html(blank_str+lang.brandTopic[lang_type]+blank_str);
+    $('#bigny').html(lang.bigny[lang_type]);
+    $('#bigbsd').html(lang.bigbsd[lang_type]);
+    $('.bigny_click').html(lang.bigny[lang_type]);
+    $('.bigbsd_click').html(lang.bigbsd[lang_type]);
+    $('#others').html(lang.others[lang_type]);
+    $('.others_click').html(lang.others[lang_type]);
+    $('#dc').html(lang.dc[lang_type]);
+    $('.dc_click').html(lang.dc[lang_type]);
+    
+     // $(".hotSelling").html(blank_str+lang.hotSelling[lang_type]+blank_str);
+     $(".chinaDirect").html(blank_str+lang.china_direct[lang_type]+blank_str);
+     $(".plus").html(blank_str+lang.plus_t[lang_type]+blank_str);
+     $(".menuAll").html(blank_str+lang.gogoRecipe3[lang_type]+blank_str);
+
+     $(".foodStore").html(blank_str+lang.shopping_tit[lang_type]+blank_str);
+     $(".how_it_works").html(blank_str+lang.how_work[lang_type]+blank_str);
+     $(".preparedFood").html(blank_str+lang.prepared_food[lang_type]+blank_str)
+     $(".gogoVipJs a").html(blank_str+'GoGo VIP'+blank_str)
+}

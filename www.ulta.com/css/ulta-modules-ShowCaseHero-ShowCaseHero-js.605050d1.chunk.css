@@ -1,0 +1,1 @@
+.ShowCaseHero{display:flex;flex-direction:column;margin:1.5rem 0;position:relative}.ShowCaseHero__heroSlot{height:100%;position:relative;z-index:1}.ShowCaseHero__railSlot{margin-top:-4rem;position:relative;width:100%;z-index:2}

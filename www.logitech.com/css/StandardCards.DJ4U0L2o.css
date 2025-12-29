@@ -1,0 +1,1 @@
+.standard-card-grid.svelte-7qxidc{--cols: 1.3}@media (min-width: 600px){.standard-card-grid.svelte-7qxidc{--cols: 3}.three-col-peek.svelte-7qxidc .standard-card-grid:where(.svelte-7qxidc){--cols: 3.2}}.standard-card-grid.svelte-7qxidc{grid-auto-columns:calc((100% + var(--gutter)) / var(--cols) - var(--gutter))}

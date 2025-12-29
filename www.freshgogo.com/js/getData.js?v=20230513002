@@ -1,0 +1,55 @@
+
+(function($,window){
+     var agetData = {
+         // lcf中国直邮相关
+         // 判断显示购物车还是跳转中间页接口
+         cartJudgeChinaPost:function(callback){
+             var address_zipcode = $ls('order').get('address_zipcode'); 
+             var homearea_id = $ls('order').get('homearea_id'); 
+             $.ajax({
+                   url: '/interface/index/getProviderCartCommodity?homearea_id='+homearea_id+'&zipcode='+address_zipcode,
+                   dataType: 'json',
+                   type: 'GET',
+                   async:false,
+                   success: function(res){
+                      if(res.status == 1){
+                          callback(res);
+                      }
+                   }
+               });
+         },
+         
+         // 获取中国直邮的用户地址(购物车显示地址)
+         getChinaPostAddress:function(id,callback){
+             var address_zipcode = $ls('order').get('address_zipcode'); 
+             var homearea_id = $ls('order').get('homearea_id'); 
+             $.ajax({
+                   url: '/interface/user/getUserSingleAddress?postProviderId='+id+'&zipcode='+address_zipcode,
+                   dataType: 'json',
+                   type: 'GET',
+                   async:false,
+                   success: function(res){
+                      if(res.status == 1){
+                          callback(res);
+                      }
+                   }
+             });
+         },
+         //中国直邮获取商户名称和logo
+         getcPostStoreInfo:function(id,callback){
+             var address_zipcode = $ls('order').get('address_zipcode'); 
+             $.ajax({
+                   url: '/interface/index/getPostProvider?providerId='+id+'&zipcode='+address_zipcode,
+                   dataType: 'json',
+                   type: 'GET',
+                   async:false,
+                   success: function(res){
+                      if(res.status == 1){
+                          callback(res);
+                      }
+                   }
+             });
+         },
+     }
+    window.agetData = agetData;
+})(jQuery,window);

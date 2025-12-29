@@ -1,0 +1,438 @@
+Downloading main HTML from: https://www.yamibuy.com
+Extracting HTML from -->  https://www.yamibuy.com
+Css found --> https://cdn.yamibuy.net/statics/libraries/swiper/3.4.2/swiper.min.css
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/swiper/3.4.2/swiper.min.css
+Css found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/css/app.d8255317114853b98bbf.css
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/css/app.d8255317114853b98bbf.css
+Css found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/css/shortcut-menu.76c0b41413171bf73223.css
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/css/shortcut-menu.76c0b41413171bf73223.css
+Css found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/css/index.e22255c0afc1579187ff.css
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/css/index.e22255c0afc1579187ff.css
+Css found --> //cdn.yamibuy.net/statics/libraries/yamibuy/plugins/saleforce/index_v3.css
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/saleforce/index_v3.css
+Js found --> https://cdn-cookieyes.com/client_data/1693be50c9b18efd90202107/script.js
+Extracting -->  https://cdn-cookieyes.com/client_data/1693be50c9b18efd90202107/script.js
+Js found --> //cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/yamibuy-expose-track-v12.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/yamibuy-expose-track-v12.min.js
+Js found --> //cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/component-exposure-track.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/component-exposure-track.min.js
+Js found --> https://www.googletagmanager.com/gtag/js?id=UA-39051355-1
+Extracting -->  https://www.googletagmanager.com/gtag/js?id=UA-39051355-1
+Js found --> //cdn.yamibuy.net/statics/libraries/plugins/vue-lazyload.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/plugins/vue-lazyload.min.js
+Js found --> //cdn.yamibuy.net/statics/libraries/plugins/babel-polyfill.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/plugins/babel-polyfill.min.js
+Js found --> //cdn.yamibuy.net/statics/libraries/plugins/intersection-observer.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/plugins/intersection-observer.min.js
+Js found --> //cdn.yamibuy.net/statics/libraries/swiper/3.4.2/swiper.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/swiper/3.4.2/swiper.min.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/manifest.6a732982274c8cc5d25d.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/manifest.6a732982274c8cc5d25d.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/vendor.2d94aae7cae4f5c5c234.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/vendor.2d94aae7cae4f5c5c234.c500b.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/yamibuy-analytics.4ff73b40eb13155ffdad.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/yamibuy-analytics.4ff73b40eb13155ffdad.c500b.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/shortcut-menu.5fc925d2bebd2e43c3a0.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/shortcut-menu.5fc925d2bebd2e43c3a0.c500b.js
+Js found --> //cdn.yamibuy.net/statics/libraries/plugins/lazyload-v1.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/plugins/lazyload-v1.min.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/laroute.64669ef8158f4494a3c9.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/laroute.64669ef8158f4494a3c9.c500b.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/app.45dca1963c3390c3df82.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/app.45dca1963c3390c3df82.c500b.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/track.661544b84a4071c1231e.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/track.661544b84a4071c1231e.c500b.js
+Js found --> https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/sensorsdata.min.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/sensorsdata.min.js
+Js found --> https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/yamidata-1.0.3.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/yamidata-1.0.3.js
+Js found --> https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/vue-infinite-loading.js
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/plugins/track/vue-infinite-loading.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/index.462da349090efe476723.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/index.462da349090efe476723.c500b.js
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/cms-banner.4394b851f314bb1065ad.c500b.js?cid=componentId
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/cms-banner.4394b851f314bb1065ad.c500b.js?cid=componentId
+Js found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/cms-header-new.133487e8e77916ba1ebb.c500b.js
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/js/cms-header-new.133487e8e77916ba1ebb.c500b.js
+Js found --> //service.force.com/embeddedservice/5.0/esw.min.js
+Extracting -->  https://service.force.com/embeddedservice/5.0/esw.min.js
+Img found --> https://cdn.yamibuy.net/mkt/37e5b3da685afe2acc946418dc4f6982_0x0.gif?_t=1766986878
+Extracting -->  https://cdn.yamibuy.net/mkt/37e5b3da685afe2acc946418dc4f6982_0x0.gif?_t=1766986878
+Img found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/loading.gif
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/loading.gif
+Img found --> https://cdn.yamibuy.net/mkt/3cabeb1e99b3fb142913350a3b70c962_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkt/3cabeb1e99b3fb142913350a3b70c962_0x0.png
+Img found --> https://cdn.yamibuy.net/mkt/5f35c187fb125feb3f331f6f7a0596b4_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkt/5f35c187fb125feb3f331f6f7a0596b4_0x0.png
+Img found --> //cdn.yamibuy.net/itemdescription/824f2686b153b916dd3f9c2a3d303300_48x48.png
+Extracting -->  https://cdn.yamibuy.net/itemdescription/824f2686b153b916dd3f9c2a3d303300_48x48.png
+Img found --> //cdn.yamibuy.net/item/26f9896085ce352e0e27ef2137b50544_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/26f9896085ce352e0e27ef2137b50544_48x48.png
+Img found --> //cdn.yamibuy.net/item/4b0932ed6c7420f604b3ce472060c57f_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/4b0932ed6c7420f604b3ce472060c57f_48x48.png
+Img found --> //cdn.yamibuy.net/item/afca0a4d14aeabe0646619ffb9339843_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/afca0a4d14aeabe0646619ffb9339843_48x48.png
+Img found --> //cdn.yamibuy.net/itemdescription/949813a42baa9ebbeb08cda7118e0683_48x48.png
+Extracting -->  https://cdn.yamibuy.net/itemdescription/949813a42baa9ebbeb08cda7118e0683_48x48.png
+Img found --> //cdn.yamibuy.net/itemdescription/ef92c9fe1c188f42cbfb5664599a1d70_48x48.png
+Extracting -->  https://cdn.yamibuy.net/itemdescription/ef92c9fe1c188f42cbfb5664599a1d70_48x48.png
+Img found --> //cdn.yamibuy.net/item/234b239b0b9e51400d367f00e63f57be_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/234b239b0b9e51400d367f00e63f57be_48x48.png
+Img found --> //cdn.yamibuy.net/item/f54bfc7ce11b23799f4f393bec9ac3b2_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/f54bfc7ce11b23799f4f393bec9ac3b2_48x48.png
+Img found --> //cdn.yamibuy.net/item/d7c44f84c58573f53485decf8c2eba18_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/d7c44f84c58573f53485decf8c2eba18_48x48.png
+Img found --> //cdn.yamibuy.net/item/16dcd22e48a1516dabfd9a2e2cd5c8fa_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/16dcd22e48a1516dabfd9a2e2cd5c8fa_48x48.png
+Img found --> //cdn.yamibuy.net/item/067aad3319dd7d576f0f54a55cd45da5_48x48.png
+Extracting -->  https://cdn.yamibuy.net/item/067aad3319dd7d576f0f54a55cd45da5_48x48.png
+Img found --> //cdn.yamibuy.net/itemdescription/d7f0fd2071faa06b9d50f73dcefca25a_48x48.png
+Extracting -->  https://cdn.yamibuy.net/itemdescription/d7f0fd2071faa06b9d50f73dcefca25a_48x48.png
+Img found --> https://cdn.yamibuy.net/mkpl/d3cfb02a1e408353cfabdba28441be09_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/d3cfb02a1e408353cfabdba28441be09_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/57ed813d3857323ea14cc93a19743e85_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/57ed813d3857323ea14cc93a19743e85_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/5a81e5c8f5fd02edfa920f7033ccda66_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/5a81e5c8f5fd02edfa920f7033ccda66_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkt/5076b933f27333a0cd0da7fd8ede0558_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkt/5076b933f27333a0cd0da7fd8ede0558_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/cc46f48fb706889f9f06a1e80bb584cb_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/cc46f48fb706889f9f06a1e80bb584cb_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/2b57d4d6692749a588e9a03ef2307b8a_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/2b57d4d6692749a588e9a03ef2307b8a_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/c350b8be1e8cf600734b260d0dec9f36_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/c350b8be1e8cf600734b260d0dec9f36_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/7f1faf6651d190ab3c568c72c21ecde3_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/7f1faf6651d190ab3c568c72c21ecde3_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/c19e7bda578dd00e5fef8bde8158d451_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/c19e7bda578dd00e5fef8bde8158d451_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/6a785f185c13e5421da5089d5346e9ba_0x0.png?imgScale=1.00
+Extracting -->  https://cdn.yamibuy.net/mkpl/6a785f185c13e5421da5089d5346e9ba_0x0.png?imgScale=1.00
+Img found --> https://cdn.yamibuy.net/mkpl/c245c36e8c1c51f90697e81c2a8cb22f_768x512.jpg
+Extracting -->  https://cdn.yamibuy.net/mkpl/c245c36e8c1c51f90697e81c2a8cb22f_768x512.jpg
+Img found --> https://cdn.yamibuy.net/mkpl/adf5cfafa038dc40ba73ddd0919fd15d_768x512.jpg
+Extracting -->  https://cdn.yamibuy.net/mkpl/adf5cfafa038dc40ba73ddd0919fd15d_768x512.jpg
+Img found --> https://cdn.yamibuy.net/mkpl/12e6ba421acd8d029cfa065b872c60d9_768x512.jpg
+Extracting -->  https://cdn.yamibuy.net/mkpl/12e6ba421acd8d029cfa065b872c60d9_768x512.jpg
+Img found --> https://cdn.yamibuy.net/mkpl/b136854346e4cdf5dcf2bc68bfc79f6a_1585x160.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/b136854346e4cdf5dcf2bc68bfc79f6a_1585x160.png
+Img found --> https://cdn.yamibuy.net/mkpl/2c224f0502aa60ad96cd56ed0aba0822_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/2c224f0502aa60ad96cd56ed0aba0822_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/6172f2345016d660092750302761ad95_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/6172f2345016d660092750302761ad95_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/1fa908657b6bd580897a16a1ae5b2020_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/1fa908657b6bd580897a16a1ae5b2020_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/3edbb0cbcda641947ba37e45e6bee359_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/3edbb0cbcda641947ba37e45e6bee359_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/eacd85d29a01bb04f06074ab9bf0926f_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/eacd85d29a01bb04f06074ab9bf0926f_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/53b43470fa6c15033ea2558e5e931232_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/53b43470fa6c15033ea2558e5e931232_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/ae755e3cb2a3bf5296ebdf162662fd4a_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/ae755e3cb2a3bf5296ebdf162662fd4a_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/718147fc117ac932e60df557b5641b1e_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/718147fc117ac932e60df557b5641b1e_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/73becac125329dbe4d3aa5caf0d6c562_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/73becac125329dbe4d3aa5caf0d6c562_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/48b8bb4906207fd897eec1525673abcd_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/48b8bb4906207fd897eec1525673abcd_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/02399a1d47d607a530fc20bb4a74e341_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/02399a1d47d607a530fc20bb4a74e341_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/18d82ca2ecc151100f9508f5865769fe_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/18d82ca2ecc151100f9508f5865769fe_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/721a0d8c34978a3469c2fcc1bfa244dc_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/721a0d8c34978a3469c2fcc1bfa244dc_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/422ae16cd6ad6294b854f41d943446cd_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/422ae16cd6ad6294b854f41d943446cd_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/68bbd084711c22d36b87e6627dfb0eb7_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/68bbd084711c22d36b87e6627dfb0eb7_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/7a5e0054a0c050fb62ea7a968d7517ea_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/7a5e0054a0c050fb62ea7a968d7517ea_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/ac5788737c85b080c162ef3c76d128ec_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/ac5788737c85b080c162ef3c76d128ec_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/3b09aadfd6c0e2f33d46bdf78da38dbd_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/3b09aadfd6c0e2f33d46bdf78da38dbd_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/ce116ca6c7205e1082d5c172881032e2_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/ce116ca6c7205e1082d5c172881032e2_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/b0540c400ea6baec1f162075f99a79da_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/b0540c400ea6baec1f162075f99a79da_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/a0f42434af20c880840956c171195cf9_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/a0f42434af20c880840956c171195cf9_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/932c4aa39f82264474d1be2931a10301_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/932c4aa39f82264474d1be2931a10301_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/24bf63a8e9e80bea07bc3de665058b81_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/24bf63a8e9e80bea07bc3de665058b81_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/5b990c74b2ded1870c000497375cf5c4_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/5b990c74b2ded1870c000497375cf5c4_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/b62add13c33a97db889be0b0679a0153_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/b62add13c33a97db889be0b0679a0153_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/ed6306e707025257f9e3833ee46abe3b_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/ed6306e707025257f9e3833ee46abe3b_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/00a1918229760d66f78ba8618ee02f19_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/00a1918229760d66f78ba8618ee02f19_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/cfa34923d1fe2aec9c570097035fbcde_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/cfa34923d1fe2aec9c570097035fbcde_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/bd3a9aa326e3820ca9e5548c1e7cf3d2_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/bd3a9aa326e3820ca9e5548c1e7cf3d2_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/64650ee7d7e8965799cf9d2789c90daa_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/64650ee7d7e8965799cf9d2789c90daa_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/94a69e993dd4d3c2ea7d70da2130485f_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/94a69e993dd4d3c2ea7d70da2130485f_0x0.png
+Img found --> https://cdn.yamibuy.net/mkpl/00a1918229760d66f78ba8618ee02f19_0x0.png
+Extracting -->  https://cdn.yamibuy.net/mkpl/00a1918229760d66f78ba8618ee02f19_0x0.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/vvip.png
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/vvip.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/1d666f46a48d47beed9614e090a01208_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/1d666f46a48d47beed9614e090a01208_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/1d666f46a48d47beed9614e090a01208_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/1d666f46a48d47beed9614e090a01208_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Extracting -->  https://cdn.yamibuy.net/mkt/a753b6455e7221db66ceceb452215f9b_52x40.png
+Img found --> //cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/lazy.svg
+Img found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/loading.gif
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/loading.gif
+Img found --> //cdn.yamibuy.net/images/cn/common/inc-500-logo-gray.png
+Extracting -->  https://cdn.yamibuy.net/images/cn/common/inc-500-logo-gray.png
+Img found --> https://cdn.yamibuy.net/statics/libraries/yamibuy/images/ccpa-optout-icon.svg
+Extracting -->  https://cdn.yamibuy.net/statics/libraries/yamibuy/images/ccpa-optout-icon.svg
+Img found --> https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/yami_download.png
+Extracting -->  https://cdn.yamibuy.net/statics/prd-k8s/ec-website-nb/website/nb/images/yami_download.png

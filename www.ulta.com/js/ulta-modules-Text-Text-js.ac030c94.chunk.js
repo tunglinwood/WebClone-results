@@ -1,0 +1,2 @@
+"use strict";(self.__LOADABLE_LOADED_CHUNKS__=self.__LOADABLE_LOADED_CHUNKS__||[]).push([[5487],{98290:(_,A,s)=>{s.r(A),s.d(A,{default:()=>D});const D=s(88205).Ay}}]);
+//# sourceMappingURL=ulta-modules-Text-Text-js.ac030c94.chunk.js.map

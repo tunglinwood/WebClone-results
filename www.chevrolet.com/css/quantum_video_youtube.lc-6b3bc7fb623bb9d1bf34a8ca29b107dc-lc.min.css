@@ -1,0 +1,24 @@
+/*!
+ * 
+ * date: Wed Dec 03 2025 20:04:24 GMT+0000 (Coordinated Universal Time)
+ * brand: chevrolet-2023
+ *
+ * Copyright (c) 2025 General Motors Corp. All Rights Reserved.
+ * This material is solely and exclusively owned by General Motors and may not
+ * be reproduced elsewhere without prior written approval.
+ */
+/*!
+ * 
+ * name: @gbds/quantum
+ * version: 1.6.25
+ * @gbds/core dependency version: 6.8.0
+ * date: Wed Dec 03 2025 19:54:00 GMT+0000 (Coordinated Universal Time)
+ * Copyright 2020 GM Global Technology Operations LLC
+ * All Rights Reserved.
+ * This software is proprietary to GM Global Technology Operations LLC
+ * and is protected by intellectual property laws and international
+ * intellectual property treaties. Your access to this software is governed
+ * by the terms of your license agreement with GM Global Technology Operations LLC.
+ * Any other use of the software is strictly prohibited.
+ *
+ */gb-video-youtube{display:block;height:auto;width:100%}gb-video-youtube .gb-autosize{background-position:center;background-repeat:no-repeat;background-size:cover;cursor:pointer;height:0;overflow:hidden;padding-block-end:56.25%;position:relative}gb-video-youtube .gb-autosize .gb-yt-posterframe img{width:100%}gb-video-youtube .youtube-iframe-target,.reveal-modal.gb-video .gb-video-player{height:100%;inset-block-start:0;inset-inline-start:0;position:absolute;width:100%;z-index:3}gb-video-youtube .gb-video-info-container{color:#262626;font-family:ChevySans,Arial,sans-serif;font-size:16px;font-weight:500;line-height:1.4}gb-video-youtube .gb-video-info-container a{color:#262626;cursor:pointer;text-decoration:underline}gb-video-youtube .gb-video-info-container a:hover,gb-video-youtube .gb-video-info-container a:focus{color:#262626}gb-video-youtube .invert.gb-video-info-container{color:#fff}gb-video-youtube .invert.gb-video-info-container a{color:#fff;text-decoration:underline}gb-video-youtube .invert.gb-video-info-container a:hover,gb-video-youtube .invert.gb-video-info-container a:focus{color:#fff}gb-video-youtube .gb-video-info-container strong,gb-video-youtube .gb-video-info-container b,gb-video-youtube .heavy.gb-video-info-container{font-weight:600}gb-video-youtube .gb-autosize.has-play-button::after{background-image:url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTAiIGhlaWdodD0iOTAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiA8IS0tIENyZWF0ZWQgd2l0aCBNZXRob2QgRHJhdyAtIGh0dHA6Ly9naXRodWIuY29tL2R1b3BpeGVsL01ldGhvZC1EcmF3LyAtLT4KCiA8Zz4KICA8dGl0bGU+YmFja2dyb3VuZDwvdGl0bGU+CiAgPHJlY3QgZmlsbD0ibm9uZSIgaWQ9ImNhbnZhc19iYWNrZ3JvdW5kIiBoZWlnaHQ9IjkyIiB3aWR0aD0iOTIiIHk9Ii0xIiB4PSItMSIvPgogIDxnIGRpc3BsYXk9Im5vbmUiIG92ZXJmbG93PSJ2aXNpYmxlIiB5PSIwIiB4PSIwIiBoZWlnaHQ9IjEwMCUiIHdpZHRoPSIxMDAlIiBpZD0iY2FudmFzR3JpZCI+CiAgIDxyZWN0IGZpbGw9InVybCgjZ3JpZHBhdHRlcm4pIiBzdHJva2Utd2lkdGg9IjAiIHk9IjAiIHg9IjAiIGhlaWdodD0iMTAwJSIgd2lkdGg9IjEwMCUiLz4KICA8L2c+CiA8L2c+CiA8Zz4KICA8dGl0bGU+TGF5ZXIgMTwvdGl0bGU+CiAgPGVsbGlwc2Ugcnk9IjQwIiByeD0iNDAiIGlkPSJzdmdfMSIgY3k9IjQ1IiBjeD0iNDUiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlPSIjZmZmZmZmIiBmaWxsPSJub25lIi8+CiAgPHBhdGggc3Ryb2tlPSIjZmZmZmZmIiB0cmFuc2Zvcm09InJvdGF0ZSg5MCA0OSw0NS4wMDAwMDM4MTQ2OTcyNykgIiBpZD0ic3ZnXzMiIGQ9Im0zNC4wNzE0Myw1OC4wNjI1MDFsMTQuOTI4NTcxLC0yNi4xMjQ5OTlsMTQuOTI4NTcxLDI2LjEyNDk5OWwtMjkuODU3MTQxLDB6IiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiLz4KIDwvZz4KPC9zdmc+);background-repeat:no-repeat;background-size:100%;content:"";display:inline-block;height:4rem;inset-block-start:50%;inset-inline-start:50%;position:absolute;transform:translate(-50%, -50%) scale(1);width:4rem;opacity:.75;transition:opacity .25s ease-out}html[dir=rtl] gb-video-youtube .gb-autosize.has-play-button::after{transform:translate(50%, -50%) scale(1)}gb-video-youtube .gb-autosize.has-play-button .youtube-iframe-target{display:none}gb-video-youtube .gb-autosize.has-play-button:hover::after{opacity:1}gb-video-youtube .gb-video-info-container{font-size:18px;padding-block-start:16px;padding-inline-start:16px}gb-video-youtube .gb-video-info-container .gb-video-info-title{font-weight:700;margin-inline-end:16px}@media only screen and (min-width: 800px){gb-video-youtube .gb-video-info-container{font-size:20px;padding-inline-start:32px}gb-video-youtube .gb-video-info-container .gb-video-info-title{margin-inline-end:24px}}html[dir=rtl] .gb-video-info-container .gb-video-info-title{font-family:Arial,sans-serif}

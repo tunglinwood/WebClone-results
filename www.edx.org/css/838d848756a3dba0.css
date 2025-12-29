@@ -1,0 +1,2 @@
+.embla.social-proof{--slide-spacing:24px;--slide-size:100%}.embla.social-proof .embla__container{touch-action:pan-y pinch-zoom;margin-left:calc(var(--slide-spacing) * -1)}.embla.social-proof .embla__slide{transform:translateZ(0);flex:0 0 var(--slide-size);min-width:0;padding-left:var(--slide-spacing)}@media (min-width:768px){.embla.social-proof{--slide-size:50%}}@media (min-width:1024px){.embla.social-proof{--slide-size:33.333%}.embla.social-proof.side-rail-shown{--slide-size:50%}}
+/*# sourceMappingURL=838d848756a3dba0.css.map*/
